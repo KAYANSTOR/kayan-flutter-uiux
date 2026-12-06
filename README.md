@@ -7,6 +7,7 @@
 - [التقرير الكامل مع صور محلية](reports/REPORT_AR.md)
 - [نسخة التقرير الأصلية كما وردت](reports/REPORT_ORIGINAL_AR.txt)
 - [صور التقرير الـ18 — معرض معاينة](assets/report-previews/README.md)
+- [معاينات حقيقية لمكوّنات وأمثلة المصادر الـ71](assets/component-previews/README.md)
 - [المصادر العشرة ذات الأولوية والتراخيص](catalogs/top-10-sources.md)
 - [كتالوج جميع الموارد الـ71 المذكورة](catalogs/flutter-libraries.json)
 - [المهارات الـ40](skills/flutter/README.md)
@@ -20,6 +21,7 @@
 
 - `reports/`: التقرير كاملاً، بما في ذلك نسخة أصلية ونسخة Markdown مرتبطة بالصور المحلية.
 - `assets/report-previews/`: صور المعاينة الـ18، مع سجل نسبة/مصدر وبصمة.
+- `assets/component-previews/`: معرض منفصل للقطات وGIFs الحقيقية من أمثلة المصادر، مع صفحات تصنيف وفهرس حالة لكل مورد من الموارد الـ71.
 - `skills/flutter/`: أربعون مهارة متخصصة مستقلة بملف `SKILL.md` لكل مهارة.
 - `upstream/`: لقطات شجرية كاملة لمستودعات/حزم Flutter المرخصة التي أدرجها التقرير، مع LICENSE ومعلومات المصدر والإصدار.
 - `catalogs/`: فهارس JSON وCSV وسجل تنزيل وتراخيص واكتمال.

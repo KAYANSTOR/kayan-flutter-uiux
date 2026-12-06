@@ -1,0 +1,1059 @@
+{
+  "title": "فهرس المعاينات الحقيقية لموارد Flutter",
+  "resource_count": 71,
+  "local_preview_resources": 25,
+  "external_preview_resources": 7,
+  "no_preview_resources": 39,
+  "resources": [
+    {
+      "name": "Flutter Agent Plugins",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/flutter/agent-plugins",
+      "inclusion_status": "snapshot:upstream/flutter-agent-plugins",
+      "archive_path": "upstream/flutter-agent-plugins",
+      "license_path": "upstream/flutter-agent-plugins/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Dart Skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/flutter/agent-plugins/tree/main/skills/dart",
+      "inclusion_status": "included-in:upstream/flutter-agent-plugins",
+      "archive_path": "upstream/flutter-agent-plugins",
+      "license_path": "upstream/flutter-agent-plugins/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "thienqo/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/thienqo/flutter-skills",
+      "inclusion_status": "snapshot:upstream/thienqo-flutter-skills",
+      "archive_path": "upstream/thienqo-flutter-skills",
+      "license_path": "upstream/thienqo-flutter-skills/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "ariaramin/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/ariaramin/flutter-skills",
+      "inclusion_status": "snapshot:upstream/community-skills/ariaramin__flutter-skills; MIT",
+      "archive_path": "upstream/community-skills/ariaramin__flutter-skills",
+      "license_path": "upstream/community-skills/ariaramin__flutter-skills/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "ChunkyTofu Flutter Skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": null,
+      "inclusion_status": "link-not-specified-in-report",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "alisheraxmedov/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/alisheraxmedov/flutter-skills",
+      "inclusion_status": "snapshot:upstream/community-skills/alisheraxmedov__flutter-skills; MIT",
+      "archive_path": "upstream/community-skills/alisheraxmedov__flutter-skills",
+      "license_path": "upstream/community-skills/alisheraxmedov__flutter-skills/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "zakariaf/Flutter-Skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/zakariaf/Flutter-Skills",
+      "inclusion_status": "snapshot:upstream/community-skills/zakariaf__flutter-skills; MIT",
+      "archive_path": "upstream/community-skills/zakariaf__flutter-skills",
+      "license_path": "upstream/community-skills/zakariaf__flutter-skills/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "gen2-eslam/flutter_skills",
+      "category": "مهارات ومستودعات Skills",
+      "official_url": "https://github.com/gen2-eslam/flutter_skills",
+      "inclusion_status": "link-only-license-unconfirmed",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Forui",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://forui.dev/",
+      "inclusion_status": "snapshot:upstream/forui",
+      "archive_path": "upstream/forui",
+      "license_path": "upstream/forui/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/forui/forui/screenshots/banner-text-130226.png",
+          "alt": "Forui — banner text 130226"
+        },
+        {
+          "path": "upstream/forui/docs/public/banners/banner-text-160724.png",
+          "alt": "Forui — banner text 160724"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Mix",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://pub.dev/packages/mix",
+      "inclusion_status": "snapshot:upstream/flutter-mix",
+      "archive_path": "upstream/flutter-mix",
+      "license_path": "upstream/flutter-mix/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/flutter-mix/packages/mix/screenshots/grid_animation_demo.gif",
+          "alt": "Mix — grid animation demo"
+        },
+        {
+          "path": "upstream/flutter-mix/packages/mix_chart/example/screenshots/pie-gallery-dark.png",
+          "alt": "Mix — pie gallery dark"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Remix",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://fluttermix.com/remix/docs/",
+      "inclusion_status": "snapshot:upstream/flutter-remix",
+      "archive_path": "upstream/flutter-remix",
+      "license_path": "upstream/flutter-remix/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/flutter-remix/apps/dashboard/screenshots/overview-compact.png",
+          "alt": "Remix — overview compact"
+        },
+        {
+          "path": "upstream/flutter-remix/apps/dashboard/screenshots/overview-desktop.png",
+          "alt": "Remix — overview desktop"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Naked UI",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://pub.dev/packages/naked_ui",
+      "inclusion_status": "included-in:upstream/flutter-remix/packages/naked_ui",
+      "archive_path": "upstream/flutter-remix/packages/naked_ui",
+      "license_path": "upstream/flutter-remix/packages/naked_ui/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "shadcn_flutter",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://pub.dev/packages/shadcn_flutter",
+      "inclusion_status": "snapshot:upstream/pub-packages/shadcn_flutter-0.0.55; BSD-3-Clause (verified from LICENSE)",
+      "archive_path": "upstream/pub-packages/shadcn_flutter-0.0.55",
+      "license_path": "upstream/pub-packages/shadcn_flutter-0.0.55/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://raw.githubusercontent.com/sunarya-thito/shadcn_flutter/master/packages/shadcn_flutter/docs_images/repeatedanimationbuilder.png",
+          "alt": "RepeatedAnimationBuilder",
+          "document_path": "upstream/pub-packages/shadcn_flutter-0.0.55/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sunarya-thito/shadcn_flutter/master/packages/shadcn_flutter/docs_images/card.png",
+          "alt": "Card",
+          "document_path": "upstream/pub-packages/shadcn_flutter-0.0.55/README.md"
+        }
+      ]
+    },
+    {
+      "name": "GetWidget",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "official_url": "https://github.com/ionicfirebaseapp/getwidget",
+      "inclusion_status": "link-catalog",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Animate",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/flutter_animate",
+      "inclusion_status": "snapshot:upstream/flutter-animate",
+      "archive_path": "upstream/flutter-animate",
+      "license_path": "upstream/flutter-animate/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://raw.githubusercontent.com/gskinner/flutter_animate/assets/infoView.gif",
+          "alt": "Basic Animations",
+          "document_path": "upstream/flutter-animate/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gskinner/flutter_animate/assets/visualView.gif",
+          "alt": "Visual Effects",
+          "document_path": "upstream/flutter-animate/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Rive Flutter Runtime",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://github.com/rive-app/rive-flutter",
+      "inclusion_status": "snapshot:upstream/rive-flutter",
+      "archive_path": "upstream/rive-flutter",
+      "license_path": "upstream/rive-flutter/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Lottie",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/lottie",
+      "inclusion_status": "snapshot:upstream/pub-packages/lottie-3.8.2; MIT",
+      "archive_path": "upstream/pub-packages/lottie-3.8.2",
+      "license_path": "upstream/pub-packages/lottie-3.8.2/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Animations — Flutter الرسمي",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/animations",
+      "inclusion_status": "snapshot:upstream/pub-packages/animations-3.0.0; BSD-3-Clause (verified from LICENSE)",
+      "archive_path": "upstream/pub-packages/animations-3.0.0",
+      "license_path": "upstream/pub-packages/animations-3.0.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/animations-3.0.0/example/screenshots/fade_lineup.webp",
+          "alt": "Animations — Flutter الرسمي — fade lineup"
+        },
+        {
+          "path": "upstream/pub-packages/animations-3.0.0/example/demo_gifs/fade_lineup.gif",
+          "alt": "Animations — Flutter الرسمي — fade lineup"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Motor",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/motor",
+      "inclusion_status": "snapshot:upstream/pub-packages/motor-1.1.0; MIT",
+      "archive_path": "upstream/pub-packages/motor-1.1.0",
+      "license_path": "upstream/pub-packages/motor-1.1.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/motor-1.1.0/doc/1d_hover.gif",
+          "alt": "Motor — 1d hover"
+        },
+        {
+          "path": "upstream/pub-packages/motor-1.1.0/doc/title.gif",
+          "alt": "Motor — title"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Physics",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/flutter_physics",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_physics-0.2.3; MIT",
+      "archive_path": "upstream/pub-packages/flutter_physics-0.2.3",
+      "license_path": "upstream/pub-packages/flutter_physics-0.2.3/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://raw.githubusercontent.com/sangddn/flutter_physics/main/images/physics_grid.gif",
+          "alt": "Physics Grid Demo",
+          "document_path": "upstream/pub-packages/flutter_physics-0.2.3/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sangddn/flutter_physics/main/images/container_comparison.gif",
+          "alt": "AnimatedContainer vs. AContainer",
+          "document_path": "upstream/pub-packages/flutter_physics-0.2.3/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Fluid Motions",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/fluid_motions",
+      "inclusion_status": "snapshot:upstream/pub-packages/fluid_motions-0.0.5; MIT",
+      "archive_path": "upstream/pub-packages/fluid_motions-0.0.5",
+      "license_path": "upstream/pub-packages/fluid_motions-0.0.5/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Animate Plus",
+      "category": "محركات الأنيميشن والحركة",
+      "official_url": "https://pub.dev/packages/flutter_animate_plus",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_animate_plus-5.1.0; BSD-3-Clause",
+      "archive_path": "upstream/pub-packages/flutter_animate_plus-5.1.0",
+      "license_path": "upstream/pub-packages/flutter_animate_plus-5.1.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/flutter_animate_plus-5.1.0/doc/media/overview.gif",
+          "alt": "Flutter Animate Plus — overview"
+        },
+        {
+          "path": "upstream/pub-packages/flutter_animate_plus-5.1.0/doc/media/overview.png",
+          "alt": "Flutter Animate Plus — overview"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Liquid Glass Renderer",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://pub.dev/packages/liquid_glass_renderer",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3; Apache-2.0",
+      "archive_path": "upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3",
+      "license_path": "upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3/doc/readme/controls-dark.jpg",
+          "alt": "Liquid Glass Renderer — controls dark"
+        },
+        {
+          "path": "upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3/doc/readme/bottom-bar-fake-dark.jpg",
+          "alt": "Liquid Glass Renderer — bottom bar fake dark"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Mesh",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://pub.dev/packages/mesh",
+      "inclusion_status": "snapshot:upstream/pub-packages/mesh-0.5.3; MPL-2.0",
+      "archive_path": "upstream/pub-packages/mesh-0.5.3",
+      "license_path": "upstream/pub-packages/mesh-0.5.3/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/mesh-0.5.3/doc/assets/intrinsic_example_2.png",
+          "alt": "Mesh — intrinsic example 2"
+        },
+        {
+          "path": "upstream/pub-packages/mesh-0.5.3/doc/assets/intrinsic_example_1.png",
+          "alt": "Mesh — intrinsic example 1"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Generative Shader UI",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://pub.dev/packages/generative_shader_ui",
+      "inclusion_status": "snapshot:upstream/generative-shader-ui",
+      "archive_path": "upstream/generative-shader-ui",
+      "license_path": "upstream/generative-shader-ui/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/generative-shader-ui/doc/screenshots/gallery.png",
+          "alt": "Generative Shader UI — gallery"
+        },
+        {
+          "path": "upstream/generative-shader-ui/doc/screenshots/controls.png",
+          "alt": "Generative Shader UI — controls"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Shader Kit",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://pub.dev/packages/flutter_shader_kit",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_shader_kit-0.1.1; MIT",
+      "archive_path": "upstream/pub-packages/flutter_shader_kit-0.1.1",
+      "license_path": "upstream/pub-packages/flutter_shader_kit-0.1.1/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Liquid Glass Toolkit",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://pub.dev/packages/liquid_glass_toolkit",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_toolkit-1.0.0; MIT",
+      "archive_path": "upstream/pub-packages/liquid_glass_toolkit-1.0.0",
+      "license_path": "upstream/pub-packages/liquid_glass_toolkit-1.0.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/liquid_glass_toolkit-1.0.0/screenshots/gallery.png",
+          "alt": "Liquid Glass Toolkit — gallery"
+        },
+        {
+          "path": "upstream/pub-packages/liquid_glass_toolkit-1.0.0/screenshots/dark.png",
+          "alt": "Liquid Glass Toolkit — dark"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Rive Interactive Characters",
+      "category": "التأثيرات البصرية المتقدمة",
+      "official_url": "https://github.com/rive-app/rive-flutter",
+      "inclusion_status": "snapshot:upstream/rive-flutter",
+      "archive_path": "upstream/rive-flutter",
+      "license_path": "upstream/rive-flutter/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Micro Interactions",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/flutter_micro_interactions",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_micro_interactions-0.3.2; MIT",
+      "archive_path": "upstream/pub-packages/flutter_micro_interactions-0.3.2",
+      "license_path": "upstream/pub-packages/flutter_micro_interactions-0.3.2/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://raw.githubusercontent.com/dvxlabs520/flutter_micro_interactions/develop/doc/ai_widgets.gif",
+          "alt": "AI and agent widgets: BorderBeam, ThinkingOrb, ThinkingSteps, ToolCallChip, StreamingText, VoiceGlow and VoicePill",
+          "document_path": "upstream/pub-packages/flutter_micro_interactions-0.3.2/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Transition Lab",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/transition_lab",
+      "inclusion_status": "snapshot:upstream/pub-packages/transition_lab-0.3.0; MIT",
+      "archive_path": "upstream/pub-packages/transition_lab-0.3.0",
+      "license_path": "upstream/pub-packages/transition_lab-0.3.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/transition_lab-0.3.0/doc/demo.gif",
+          "alt": "Transition Lab — demo"
+        },
+        {
+          "path": "upstream/pub-packages/transition_lab-0.3.0/doc/gifs/page_curl.gif",
+          "alt": "Transition Lab — page curl"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Skeletonizer",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/skeletonizer",
+      "inclusion_status": "snapshot:upstream/pub-packages/skeletonizer-3.0.0; MIT",
+      "archive_path": "upstream/pub-packages/skeletonizer-3.0.0",
+      "license_path": "upstream/pub-packages/skeletonizer-3.0.0/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://github.com/Milad-Akarie/skeletonizer/blob/main/art/text_config_demo.gif?raw=true",
+          "alt": "Skeletonizer official example",
+          "document_path": "upstream/pub-packages/skeletonizer-3.0.0/README.md"
+        },
+        {
+          "url": "https://github.com/Milad-Akarie/skeletonizer/blob/main/art/kept_skeleton_demo.gif?raw=true",
+          "alt": "Skeletonizer official example",
+          "document_path": "upstream/pub-packages/skeletonizer-3.0.0/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Smooth Sheets",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/smooth_sheets",
+      "inclusion_status": "snapshot:upstream/pub-packages/smooth_sheets-1.4.0; MIT",
+      "archive_path": "upstream/pub-packages/smooth_sheets-1.4.0",
+      "license_path": "upstream/pub-packages/smooth_sheets-1.4.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/smooth_sheets-1.4.0/art/cookbook-imperative-modal-sheet.gif",
+          "alt": "Smooth Sheets — cookbook imperative modal sheet"
+        },
+        {
+          "path": "upstream/pub-packages/smooth_sheets-1.4.0/art/cookbook-declerative-modal-sheet.gif",
+          "alt": "Smooth Sheets — cookbook declerative modal sheet"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Wolt Modal Sheet",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/wolt_modal_sheet",
+      "inclusion_status": "snapshot:upstream/pub-packages/wolt_modal_sheet-0.12.0; MIT",
+      "archive_path": "upstream/pub-packages/wolt_modal_sheet-0.12.0",
+      "license_path": "upstream/pub-packages/wolt_modal_sheet-0.12.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/wolt_modal_sheet-0.12.0/doc/basic_app_screenshot.png",
+          "alt": "Wolt Modal Sheet — basic app screenshot"
+        },
+        {
+          "path": "upstream/pub-packages/wolt_modal_sheet-0.12.0/doc/bottom_sheet_example.jpeg",
+          "alt": "Wolt Modal Sheet — bottom sheet example"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Toastification",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/toastification",
+      "inclusion_status": "snapshot:upstream/pub-packages/toastification-3.2.2; BSD-3-Clause",
+      "archive_path": "upstream/pub-packages/toastification-3.2.2",
+      "license_path": "upstream/pub-packages/toastification-3.2.2/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/toastification-3.2.2/doc/image/intro.png",
+          "alt": "Toastification — intro"
+        },
+        {
+          "path": "upstream/pub-packages/toastification-3.2.2/doc/image/types.png",
+          "alt": "Toastification — types"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Snacktoast",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/snacktoast",
+      "inclusion_status": "snapshot:upstream/pub-packages/snacktoast-0.1.0; MIT",
+      "archive_path": "upstream/pub-packages/snacktoast-0.1.0",
+      "license_path": "upstream/pub-packages/snacktoast-0.1.0/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Slidable",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/flutter_slidable",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_slidable-5.2.0; MIT",
+      "archive_path": "upstream/pub-packages/flutter_slidable-5.2.0",
+      "license_path": "upstream/pub-packages/flutter_slidable-5.2.0/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Fluid Side Menu",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/fluid_side_menu",
+      "inclusion_status": "snapshot:upstream/pub-packages/fluid_side_menu-1.1.0; BSD-3-Clause",
+      "archive_path": "upstream/pub-packages/fluid_side_menu-1.1.0",
+      "license_path": "upstream/pub-packages/fluid_side_menu-1.1.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/fluid_side_menu-1.1.0/assets/fluid_side_menu_demo.gif",
+          "alt": "Fluid Side Menu — fluid side menu demo"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flare Bottom Bar",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/flare_bottom_bar",
+      "inclusion_status": "snapshot:upstream/pub-packages/flare_bottom_bar-1.0.0; MIT",
+      "archive_path": "upstream/pub-packages/flare_bottom_bar-1.0.0",
+      "license_path": "upstream/pub-packages/flare_bottom_bar-1.0.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/flare_bottom_bar-1.0.0/assets/demo.gif",
+          "alt": "Flare Bottom Bar — demo"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Liquid Glass Bottom Nav",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/liquid_glass_bottom_nav",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_bottom_nav-0.0.14; MIT",
+      "archive_path": "upstream/pub-packages/liquid_glass_bottom_nav-0.0.14",
+      "license_path": "upstream/pub-packages/liquid_glass_bottom_nav-0.0.14/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/liquid_glass_bottom_nav-0.0.14/assets/demo.png",
+          "alt": "Liquid Glass Bottom Nav — demo"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Confetti",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/confetti",
+      "inclusion_status": "snapshot:upstream/pub-packages/confetti-0.8.0; MIT",
+      "archive_path": "upstream/pub-packages/confetti-0.8.0",
+      "license_path": "upstream/pub-packages/confetti-0.8.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/confetti-0.8.0/display/Confetti Screenshot.png",
+          "alt": "Flutter Confetti — Confetti Screenshot"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "FL Chart",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/fl_chart",
+      "inclusion_status": "snapshot:upstream/pub-packages/fl_chart-1.3.2; MIT",
+      "archive_path": "upstream/pub-packages/fl_chart-1.3.2",
+      "license_path": "upstream/pub-packages/fl_chart-1.3.2/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/fl_chart-1.3.2/pub_screenshots/scatter_chart_sample_2.gif",
+          "alt": "FL Chart — scatter chart sample 2"
+        },
+        {
+          "path": "upstream/pub-packages/fl_chart-1.3.2/pub_screenshots/bar_chart_sample_7.gif",
+          "alt": "FL Chart — bar chart sample 7"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Portal Labs",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "official_url": "https://pub.dev/packages/portal",
+      "inclusion_status": "snapshot:upstream/pub-packages/portal-1.0.0+3; Apache-2.0",
+      "archive_path": "upstream/pub-packages/portal-1.0.0+3",
+      "license_path": "upstream/pub-packages/portal-1.0.0+3/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/portal-1.0.0+3/docs/portal.jpg",
+          "alt": "Portal Labs — portal"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Lucide Animated",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://pub.dev/packages/flutter_lucide_animated",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_lucide_animated-0.0.4; MIT",
+      "archive_path": "upstream/pub-packages/flutter_lucide_animated-0.0.4",
+      "license_path": "upstream/pub-packages/flutter_lucide_animated-0.0.4/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/flutter_lucide_animated-0.0.4/screenshots/og.png",
+          "alt": "Flutter Lucide Animated — og"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Phosphor Flutter",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://pub.dev/packages/phosphor_flutter",
+      "inclusion_status": "snapshot:upstream/pub-packages/phosphor_flutter-2.1.0; MIT",
+      "archive_path": "upstream/pub-packages/phosphor_flutter-2.1.0",
+      "license_path": "upstream/pub-packages/phosphor_flutter-2.1.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/phosphor_flutter-2.1.0/meta/screenshot_fill.png",
+          "alt": "Phosphor Flutter — screenshot fill"
+        },
+        {
+          "path": "upstream/pub-packages/phosphor_flutter-2.1.0/meta/screenshot_thin.png",
+          "alt": "Phosphor Flutter — screenshot thin"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Rive Animated Icons",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://pub.dev/packages/rive_animated_icon",
+      "inclusion_status": "snapshot:upstream/pub-packages/rive_animated_icon-2.1.1; MIT",
+      "archive_path": "upstream/pub-packages/rive_animated_icon-2.1.1",
+      "license_path": "upstream/pub-packages/rive_animated_icon-2.1.1/LICENSE",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://github.com/user-attachments/assets/ac29afa5-af93-4633-a736-d8a9659c008d",
+          "alt": "rac-demo",
+          "document_path": "upstream/pub-packages/rive_animated_icon-2.1.1/README.md"
+        },
+        {
+          "url": "https://github.com/nikkieke/rive_animated_icons/assets/95222620/0467daca-3c9d-425a-92ca-6ef1976749cf",
+          "alt": "InShot_20240613_203645913",
+          "document_path": "upstream/pub-packages/rive_animated_icon-2.1.1/README.md"
+        }
+      ]
+    },
+    {
+      "name": "LottieFiles",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://lottiefiles.com/",
+      "inclusion_status": "reference-only; asset-specific rights",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Not Static Icons",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://pub.dev/packages/not_static_icons",
+      "inclusion_status": "snapshot:upstream/pub-packages/not_static_icons-0.54.0; MIT",
+      "archive_path": "upstream/pub-packages/not_static_icons-0.54.0",
+      "license_path": "upstream/pub-packages/not_static_icons-0.54.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/not_static_icons-0.54.0/screenshots/web_demo.png",
+          "alt": "Not Static Icons — web demo"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Iconoir",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://iconoir.com/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Lucide",
+      "category": "الأيقونات والرسوم",
+      "official_url": "https://lucide.dev/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "FlutterFX",
+      "category": "مستودعات ومعارض كود Flutter",
+      "official_url": "https://github.com/flutterfx/flutterfx_widgets",
+      "inclusion_status": "link-only-license-unverified",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Wonderous",
+      "category": "مستودعات ومعارض كود Flutter",
+      "official_url": "https://github.com/gskinnerTeam/flutter-wonderous-app",
+      "inclusion_status": "snapshot:upstream/wonderous",
+      "archive_path": "upstream/wonderous",
+      "license_path": "upstream/wonderous/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/wonderous/web/screenshots/screen1.png",
+          "alt": "Wonderous — screen1"
+        },
+        {
+          "path": "upstream/wonderous/web/screenshots/screen2.png",
+          "alt": "Wonderous — screen2"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Vignettes",
+      "category": "مستودعات ومعارض كود Flutter",
+      "official_url": "https://github.com/gskinnerTeam/flutter_vignettes",
+      "inclusion_status": "snapshot:upstream/flutter-vignettes",
+      "archive_path": "upstream/flutter-vignettes",
+      "license_path": "upstream/flutter-vignettes/LICENSE.md",
+      "preview_status": "external",
+      "local_previews": [],
+      "external_previews": [
+        {
+          "url": "https://flutter.gskinner.com/vignettes/previews/bubble_tab_edited.gif?",
+          "alt": "Flutter Vignettes official example",
+          "document_path": "upstream/flutter-vignettes/vignettes/bubble_tab_bar/README.md"
+        },
+        {
+          "url": "https://flutter.gskinner.com/vignettes/previews/dog_slider_edited.gif?",
+          "alt": "Flutter Vignettes official example",
+          "document_path": "upstream/flutter-vignettes/vignettes/dog_slider/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Flutter Animations Gallery",
+      "category": "مستودعات ومعارض كود Flutter",
+      "official_url": "https://github.com/bizz84/flutter_animations_gallery",
+      "inclusion_status": "link-catalog",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Gems",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://fluttergems.dev/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Awesome Flutter",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://github.com/Solido/awesome-flutter",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Awesome Open Source Flutter Apps",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://github.com/tortuvshin/open-source-flutter-apps",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Trends",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://fluttertrends.dev/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "BiDev",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://bidev.dev/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter Samples",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://github.com/flutter/samples",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Skills.sh",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://skills.sh/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Rive Community",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://rive.app/community/",
+      "inclusion_status": "reference-only; asset-specific rights",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Mobbin",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://mobbin.com/",
+      "inclusion_status": "reference-only; commercial content",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Material Design",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://m3.material.io/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Apple HIG",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://developer.apple.com/design/human-interface-guidelines/",
+      "inclusion_status": "reference-only",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Figma Community",
+      "category": "مواقع وموسوعات مرجعية",
+      "official_url": "https://www.figma.com/community",
+      "inclusion_status": "reference-only; community asset-specific rights",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Widgetbook",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://pub.dev/packages/widgetbook",
+      "inclusion_status": "snapshot:upstream/pub-packages/widgetbook-3.25.0; MIT",
+      "archive_path": "upstream/pub-packages/widgetbook-3.25.0",
+      "license_path": "upstream/pub-packages/widgetbook-3.25.0/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Alchemist",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://pub.dev/packages/alchemist",
+      "inclusion_status": "snapshot:upstream/pub-packages/alchemist-0.15.0; Apache-2.0",
+      "archive_path": "upstream/pub-packages/alchemist-0.15.0",
+      "license_path": "upstream/pub-packages/alchemist-0.15.0/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Flex Color Scheme",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://pub.dev/packages/flex_color_scheme",
+      "inclusion_status": "snapshot:upstream/pub-packages/flex_color_scheme-9.0.0; BSD-3-Clause",
+      "archive_path": "upstream/pub-packages/flex_color_scheme-9.0.0",
+      "license_path": "upstream/pub-packages/flex_color_scheme-9.0.0/LICENSE",
+      "preview_status": "local",
+      "local_previews": [
+        {
+          "path": "upstream/pub-packages/flex_color_scheme-9.0.0/example/screenshots/fcs_login_light.png",
+          "alt": "Flex Color Scheme — fcs login light"
+        },
+        {
+          "path": "upstream/pub-packages/flex_color_scheme-9.0.0/example/screenshots/fcs_login_dark.png",
+          "alt": "Flex Color Scheme — fcs login dark"
+        }
+      ],
+      "external_previews": []
+    },
+    {
+      "name": "Flutter DevTools",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://docs.flutter.dev/tools/devtools",
+      "inclusion_status": "reference-only; Flutter SDK tool",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Accessibility Tools",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://docs.flutter.dev/ui/accessibility",
+      "inclusion_status": "reference-only; umbrella category in report",
+      "archive_path": null,
+      "license_path": null,
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    },
+    {
+      "name": "Patrol",
+      "category": "أدوات ضمان الجودة البصرية",
+      "official_url": "https://pub.dev/packages/patrol",
+      "inclusion_status": "snapshot:upstream/pub-packages/patrol-4.12.0; Apache-2.0",
+      "archive_path": "upstream/pub-packages/patrol-4.12.0",
+      "license_path": "upstream/pub-packages/patrol-4.12.0/LICENSE",
+      "preview_status": "none",
+      "local_previews": [],
+      "external_previews": []
+    }
+  ]
+}
