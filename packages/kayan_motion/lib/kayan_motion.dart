@@ -2,7 +2,7 @@ library;
 export 'src/advanced.dart';
 export 'src/rive_asset.dart';
 export 'src/lottie_asset.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class KayanMotion {
   static const fast = Duration(milliseconds: 140);
