@@ -1,27 +1,38 @@
 ---
 name: loading-skeletons
-description: التحميل والهياكل المؤقتة. استخدم هذه المهارة عندما تتطلب المهمة: تصميم التحميل والهيكل المؤقت والفراغ والخطأ بما يعكس المحتوى المتوقع.
+description: Loading states. Use for Flutter loading skeletons implementation, review, and testing.
 ---
 
-# التحميل والهياكل المؤقتة
+# Loading states
 
-## الهدف
-تصميم التحميل والهيكل المؤقت والفراغ والخطأ بما يعكس المحتوى المتوقع.
+## Implementation procedure
+1. Inspect the host app's architecture, existing components, theme, and dependencies. Preserve business logic and branding.
+2. Reserve final layout footprint; use semantics for loading state; replace shimmer with static placeholder when reduced motion.
+3. Integrate the smallest applicable implementation. Keep host state and async effects outside presentation widgets.
+4. Verify the acceptance test below before reporting success.
 
-## سير العمل
-استخدم skeleton فقط عندما يحسن فهم الصفحة، وحدد مدة وبدائل، واستخدم shimmer بشكل محدود.
+## Implementation reference
+Read [kayan_ui source](../../../packages/kayan_ui/lib/kayan_ui.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
-## قواعد ثابتة
-- اجعل دعم العربية وRTL جزءاً من التصميم والاختبار، لا خطوة لاحقة.
-- دعم الثيمين الفاتح والداكن وتكبير النص وإمكانية الوصول متطلبات أساسية.
-- اختبر على Android متوسط الإمكانات، وراعِ reduced motion عند وجود حركة.
-- استخدم المكتبات والمراجع من `catalogs/flutter-libraries.json` واحتفظ بتراخيصها وإصداراتها.
-- لا تنسخ شيفرة أو صوراً أو خطوطاً من مصدر خارجي إلا بعد مراجعة ترخيصها؛ أضف المصدر والإصدار.
+```dart
+KayanButton(label: 'حفظ', loading: true)
+```
 
-## معايير القبول
-محتوى التحميل لا يتداخل مع قارئ الشاشة؛ تظهر حالة الانتهاء؛ Reduced motion يوقف shimmer؛ الأخطاء قابلة للتصرف.
+Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
-## مراجع المستودع
-- [التقرير الأصلي الكامل](../../../reports/REPORT_ORIGINAL_AR.txt)
-- [الفهرس الرئيسي](../../../README.md)
-- [كتالوج مكتبات Flutter](../../../catalogs/flutter-libraries.json)
+## Acceptance and verification
+- Check no duplicate input and no layout jump.
+- Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
+- Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
+
+## Sources
+- [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
+- [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
+
+
+## Implemented toolkit option
+```dart
+const KayanSkeleton(height: 48)
+```
+Keep an accessible loading label at the parent level.
+

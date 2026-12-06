@@ -1,27 +1,31 @@
 ---
 name: accessibility
-description: إمكانية الوصول لواجهات Flutter. استخدم هذه المهارة عندما تتطلب المهمة: جعل الواجهة قابلة للاستخدام مع قارئات الشاشة والتنقل البديل وتكبير النص وتقليل الحركة.
+description: Accessible interaction. Use for Flutter accessibility implementation, review, and testing.
 ---
 
-# إمكانية الوصول لواجهات Flutter
+# Accessible interaction
 
-## الهدف
-جعل الواجهة قابلة للاستخدام مع قارئات الشاشة والتنقل البديل وتكبير النص وتقليل الحركة.
+## Implementation procedure
+1. Inspect the host app's architecture, existing components, theme, and dependencies. Preserve business logic and branding.
+2. Use native buttons and Semantics for custom controls; preserve keyboard focus, reduce motion, 48px targets.
+3. Integrate the smallest applicable implementation. Keep host state and async effects outside presentation widgets.
+4. Verify the acceptance test below before reporting success.
 
-## سير العمل
-أضف تسميات دلالية واضحة، ترتيب تركيز منطقي، أهداف لمس كافية، تبايناً مناسباً، وحالات بديلة للحركة.
+## Implementation reference
+Read [kayan_ui source](../../../packages/kayan_ui/lib/kayan_ui.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
-## قواعد ثابتة
-- اجعل دعم العربية وRTL جزءاً من التصميم والاختبار، لا خطوة لاحقة.
-- دعم الثيمين الفاتح والداكن وتكبير النص وإمكانية الوصول متطلبات أساسية.
-- اختبر على Android متوسط الإمكانات، وراعِ reduced motion عند وجود حركة.
-- استخدم المكتبات والمراجع من `catalogs/flutter-libraries.json` واحتفظ بتراخيصها وإصداراتها.
-- لا تنسخ شيفرة أو صوراً أو خطوطاً من مصدر خارجي إلا بعد مراجعة ترخيصها؛ أضف المصدر والإصدار.
+```dart
+Semantics(label: 'حفظ', button: true, child: child)
+```
 
-## معايير القبول
-تُختبر عناصر الواجهة بقارئ شاشة؛ لا يعتمد المعنى على اللون وحده؛ كل إجراء قابل للوصول؛ لا يحجب تكبير النص المحتوى.
+Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
-## مراجع المستودع
-- [التقرير الأصلي الكامل](../../../reports/REPORT_ORIGINAL_AR.txt)
-- [الفهرس الرئيسي](../../../README.md)
-- [كتالوج مكتبات Flutter](../../../catalogs/flutter-libraries.json)
+## Acceptance and verification
+- Check TalkBack, focus order and large text.
+- Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
+- Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
+
+## Sources
+- [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
+- [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
+

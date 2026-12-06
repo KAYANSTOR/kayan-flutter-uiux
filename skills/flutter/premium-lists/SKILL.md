@@ -1,27 +1,31 @@
 ---
 name: premium-lists
-description: القوائم وعناصرها. استخدم هذه المهارة عندما تتطلب المهمة: إنشاء قوائم قابلة للقراءة والأداء مع تقسيم وبحث وفراغ وتحميل وحذف أو إجراءات.
+description: Efficient lists. Use for Flutter premium lists implementation, review, and testing.
 ---
 
-# القوائم وعناصرها
+# Efficient lists
 
-## الهدف
-إنشاء قوائم قابلة للقراءة والأداء مع تقسيم وبحث وفراغ وتحميل وحذف أو إجراءات.
+## Implementation procedure
+1. Inspect the host app's architecture, existing components, theme, and dependencies. Preserve business logic and branding.
+2. Use ListView.builder with stable keys; paginate data outside build; expose empty and retry states.
+3. Integrate the smallest applicable implementation. Keep host state and async effects outside presentation widgets.
+4. Verify the acceptance test below before reporting success.
 
-## سير العمل
-اختر ListView.builder للقوائم الطويلة، قلل بناء العناصر، ووفر مؤشرات تحميل وفراغ وخطأ.
+## Implementation reference
+Read [kayan_ui source](../../../packages/kayan_ui/lib/kayan_ui.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
-## قواعد ثابتة
-- اجعل دعم العربية وRTL جزءاً من التصميم والاختبار، لا خطوة لاحقة.
-- دعم الثيمين الفاتح والداكن وتكبير النص وإمكانية الوصول متطلبات أساسية.
-- اختبر على Android متوسط الإمكانات، وراعِ reduced motion عند وجود حركة.
-- استخدم المكتبات والمراجع من `catalogs/flutter-libraries.json` واحتفظ بتراخيصها وإصداراتها.
-- لا تنسخ شيفرة أو صوراً أو خطوطاً من مصدر خارجي إلا بعد مراجعة ترخيصها؛ أضف المصدر والإصدار.
+```dart
+ListView.builder(itemCount: items.length, itemBuilder: buildItem)
+```
 
-## معايير القبول
-لا تظهر قفزات غير مبررة؛ الأداء مقبول؛ الإجراءات لا تلتبس مع فتح العنصر؛ تعمل RTL والتمرير.
+Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
-## مراجع المستودع
-- [التقرير الأصلي الكامل](../../../reports/REPORT_ORIGINAL_AR.txt)
-- [الفهرس الرئيسي](../../../README.md)
-- [كتالوج مكتبات Flutter](../../../catalogs/flutter-libraries.json)
+## Acceptance and verification
+- Scroll 1000 items and verify stable selection.
+- Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
+- Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
+
+## Sources
+- [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
+- [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
+

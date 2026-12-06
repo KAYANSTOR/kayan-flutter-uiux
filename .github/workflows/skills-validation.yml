@@ -1,0 +1,23 @@
+name: Skills validation
+on:
+  push:
+    paths: ['skills/**','catalogs/**','scripts/**','packages/**','.github/workflows/skills-validation.yml']
+  pull_request:
+    paths: ['skills/**','catalogs/**','scripts/**','packages/**','.github/workflows/skills-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            skills
+            catalogs
+            packages
+            scripts
+      - run: python3 scripts/validate_skills.py
+      - run: python3 scripts/select_skills.py 'rtl buttons'
+

@@ -1,0 +1,1050 @@
+[
+  {
+    "name": "design-system",
+    "category": "design",
+    "path": "skills/flutter/design-system/SKILL.md",
+    "description": "Compose themes and component contracts",
+    "package": "kayan_ui",
+    "keywords": [
+      "design",
+      "system",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "design-tokens",
+    "category": "design",
+    "path": "skills/flutter/design-tokens/SKILL.md",
+    "description": "Semantic design tokens",
+    "package": "kayan_ui",
+    "keywords": [
+      "design",
+      "tokens",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "typography",
+    "category": "design",
+    "path": "skills/flutter/typography/SKILL.md",
+    "description": "Arabic and Latin type systems",
+    "package": "kayan_ui",
+    "keywords": [
+      "typography",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "premium-ui",
+    "category": "design",
+    "path": "skills/flutter/premium-ui/SKILL.md",
+    "description": "Premium UI composition",
+    "package": "kayan_ui",
+    "keywords": [
+      "premium",
+      "ui",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "responsive-layout",
+    "category": "design",
+    "path": "skills/flutter/responsive-layout/SKILL.md",
+    "description": "Adaptive layout",
+    "package": "kayan_ui",
+    "keywords": [
+      "responsive",
+      "layout",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "dark-light-themes",
+    "category": "design",
+    "path": "skills/flutter/dark-light-themes/SKILL.md",
+    "description": "Light and dark themes",
+    "package": "kayan_ui",
+    "keywords": [
+      "dark",
+      "light",
+      "themes",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "arabic-rtl",
+    "category": "design",
+    "path": "skills/flutter/arabic-rtl/SKILL.md",
+    "description": "Arabic RTL",
+    "package": "kayan_ui",
+    "keywords": [
+      "arabic",
+      "rtl",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "accessibility",
+    "category": "design",
+    "path": "skills/flutter/accessibility/SKILL.md",
+    "description": "Accessible interaction",
+    "package": "kayan_ui",
+    "keywords": [
+      "accessibility",
+      "design"
+    ],
+    "existing": true
+  },
+  {
+    "name": "premium-visual-polish",
+    "category": "design",
+    "path": "skills/flutter/premium-visual-polish/SKILL.md",
+    "description": "Visual polish",
+    "package": "kayan_ui",
+    "keywords": [
+      "premium",
+      "visual",
+      "polish",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "visual-hierarchy",
+    "category": "design",
+    "path": "skills/flutter/visual-hierarchy/SKILL.md",
+    "description": "Information hierarchy",
+    "package": "kayan_ui",
+    "keywords": [
+      "visual",
+      "hierarchy",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "bento-grid",
+    "category": "design",
+    "path": "skills/flutter/bento-grid/SKILL.md",
+    "description": "Adaptive bento layout",
+    "package": "kayan_ui",
+    "keywords": [
+      "bento",
+      "grid",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "adaptive-ui",
+    "category": "design",
+    "path": "skills/flutter/adaptive-ui/SKILL.md",
+    "description": "Platform adaptation",
+    "package": "kayan_ui",
+    "keywords": [
+      "adaptive",
+      "ui",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "app-design-audit",
+    "category": "design",
+    "path": "skills/flutter/app-design-audit/SKILL.md",
+    "description": "Design audit",
+    "package": "kayan_ui",
+    "keywords": [
+      "app",
+      "design",
+      "audit",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "native-platform-feel",
+    "category": "design",
+    "path": "skills/flutter/native-platform-feel/SKILL.md",
+    "description": "Native platform feel",
+    "package": "kayan_ui",
+    "keywords": [
+      "native",
+      "platform",
+      "feel",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "arabic-typography",
+    "category": "design",
+    "path": "skills/flutter/arabic-typography/SKILL.md",
+    "description": "Arabic typography",
+    "package": "kayan_ui",
+    "keywords": [
+      "arabic",
+      "typography",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "design-to-code",
+    "category": "design",
+    "path": "skills/flutter/design-to-code/SKILL.md",
+    "description": "Design to Flutter code",
+    "package": "kayan_ui",
+    "keywords": [
+      "design",
+      "to",
+      "code",
+      "design"
+    ],
+    "existing": false
+  },
+  {
+    "name": "premium-buttons",
+    "category": "components",
+    "path": "skills/flutter/premium-buttons/SKILL.md",
+    "description": "Premium buttons",
+    "package": "kayan_ui",
+    "keywords": [
+      "premium",
+      "buttons",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "advanced-cards",
+    "category": "components",
+    "path": "skills/flutter/advanced-cards/SKILL.md",
+    "description": "Interactive cards",
+    "package": "kayan_ui",
+    "keywords": [
+      "advanced",
+      "cards",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "animated-navigation",
+    "category": "components",
+    "path": "skills/flutter/animated-navigation/SKILL.md",
+    "description": "Adaptive navigation",
+    "package": "kayan_ui",
+    "keywords": [
+      "animated",
+      "navigation",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "bottom-sheets",
+    "category": "components",
+    "path": "skills/flutter/bottom-sheets/SKILL.md",
+    "description": "Modal sheets",
+    "package": "kayan_ui",
+    "keywords": [
+      "bottom",
+      "sheets",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "dialogs-popovers",
+    "category": "components",
+    "path": "skills/flutter/dialogs-popovers/SKILL.md",
+    "description": "Dialogs and popovers",
+    "package": "kayan_ui",
+    "keywords": [
+      "dialogs",
+      "popovers",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "forms-inputs",
+    "category": "components",
+    "path": "skills/flutter/forms-inputs/SKILL.md",
+    "description": "Forms and validation",
+    "package": "kayan_ui",
+    "keywords": [
+      "forms",
+      "inputs",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "premium-lists",
+    "category": "components",
+    "path": "skills/flutter/premium-lists/SKILL.md",
+    "description": "Efficient lists",
+    "package": "kayan_ui",
+    "keywords": [
+      "premium",
+      "lists",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "dashboard-charts",
+    "category": "components",
+    "path": "skills/flutter/dashboard-charts/SKILL.md",
+    "description": "Dashboard charts",
+    "package": "kayan_ui",
+    "keywords": [
+      "dashboard",
+      "charts",
+      "components"
+    ],
+    "existing": true
+  },
+  {
+    "name": "optimistic-ui",
+    "category": "components",
+    "path": "skills/flutter/optimistic-ui/SKILL.md",
+    "description": "Optimistic interaction",
+    "package": "kayan_ui",
+    "keywords": [
+      "optimistic",
+      "ui",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "empty-states",
+    "category": "components",
+    "path": "skills/flutter/empty-states/SKILL.md",
+    "description": "Empty states",
+    "package": "kayan_ui",
+    "keywords": [
+      "empty",
+      "states",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "error-recovery",
+    "category": "components",
+    "path": "skills/flutter/error-recovery/SKILL.md",
+    "description": "Error recovery",
+    "package": "kayan_ui",
+    "keywords": [
+      "error",
+      "recovery",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "drag-drop",
+    "category": "components",
+    "path": "skills/flutter/drag-drop/SKILL.md",
+    "description": "Drag and drop",
+    "package": "kayan_ui",
+    "keywords": [
+      "drag",
+      "drop",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "swipe-actions",
+    "category": "components",
+    "path": "skills/flutter/swipe-actions/SKILL.md",
+    "description": "Swipe actions",
+    "package": "kayan_ui",
+    "keywords": [
+      "swipe",
+      "actions",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "onboarding-experience",
+    "category": "components",
+    "path": "skills/flutter/onboarding-experience/SKILL.md",
+    "description": "Onboarding",
+    "package": "kayan_ui",
+    "keywords": [
+      "onboarding",
+      "experience",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "command-palette",
+    "category": "components",
+    "path": "skills/flutter/command-palette/SKILL.md",
+    "description": "Command palette",
+    "package": "kayan_ui",
+    "keywords": [
+      "command",
+      "palette",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "contextual-menus",
+    "category": "components",
+    "path": "skills/flutter/contextual-menus/SKILL.md",
+    "description": "Contextual menus",
+    "package": "kayan_ui",
+    "keywords": [
+      "contextual",
+      "menus",
+      "components"
+    ],
+    "existing": false
+  },
+  {
+    "name": "micro-interactions",
+    "category": "motion",
+    "path": "skills/flutter/micro-interactions/SKILL.md",
+    "description": "Micro interactions",
+    "package": "kayan_motion",
+    "keywords": [
+      "micro",
+      "interactions",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "spring-physics",
+    "category": "motion",
+    "path": "skills/flutter/spring-physics/SKILL.md",
+    "description": "Spring physics",
+    "package": "kayan_motion",
+    "keywords": [
+      "spring",
+      "physics",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "page-transitions",
+    "category": "motion",
+    "path": "skills/flutter/page-transitions/SKILL.md",
+    "description": "Page transitions",
+    "package": "kayan_motion",
+    "keywords": [
+      "page",
+      "transitions",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "hero-animations",
+    "category": "motion",
+    "path": "skills/flutter/hero-animations/SKILL.md",
+    "description": "Hero transitions",
+    "package": "kayan_motion",
+    "keywords": [
+      "hero",
+      "animations",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "gesture-animations",
+    "category": "motion",
+    "path": "skills/flutter/gesture-animations/SKILL.md",
+    "description": "Gesture motion",
+    "package": "kayan_motion",
+    "keywords": [
+      "gesture",
+      "animations",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "rive-integration",
+    "category": "motion",
+    "path": "skills/flutter/rive-integration/SKILL.md",
+    "description": "Rive integration",
+    "package": "kayan_motion",
+    "keywords": [
+      "rive",
+      "integration",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "lottie-integration",
+    "category": "motion",
+    "path": "skills/flutter/lottie-integration/SKILL.md",
+    "description": "Lottie integration",
+    "package": "kayan_motion",
+    "keywords": [
+      "lottie",
+      "integration",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "animated-icons",
+    "category": "motion",
+    "path": "skills/flutter/animated-icons/SKILL.md",
+    "description": "Animated icons",
+    "package": "kayan_icons",
+    "keywords": [
+      "animated",
+      "icons",
+      "motion"
+    ],
+    "existing": true
+  },
+  {
+    "name": "morphing-widgets",
+    "category": "motion",
+    "path": "skills/flutter/morphing-widgets/SKILL.md",
+    "description": "Morphing widgets",
+    "package": "kayan_motion",
+    "keywords": [
+      "morphing",
+      "widgets",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "magnetic-buttons",
+    "category": "motion",
+    "path": "skills/flutter/magnetic-buttons/SKILL.md",
+    "description": "Magnetic buttons",
+    "package": "kayan_motion",
+    "keywords": [
+      "magnetic",
+      "buttons",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "animated-borders",
+    "category": "motion",
+    "path": "skills/flutter/animated-borders/SKILL.md",
+    "description": "Animated borders",
+    "package": "kayan_motion",
+    "keywords": [
+      "animated",
+      "borders",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "parallax-effects",
+    "category": "motion",
+    "path": "skills/flutter/parallax-effects/SKILL.md",
+    "description": "Parallax",
+    "package": "kayan_motion",
+    "keywords": [
+      "parallax",
+      "effects",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "shared-element-motion",
+    "category": "motion",
+    "path": "skills/flutter/shared-element-motion/SKILL.md",
+    "description": "Shared element motion",
+    "package": "kayan_motion",
+    "keywords": [
+      "shared",
+      "element",
+      "motion",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "staggered-animation",
+    "category": "motion",
+    "path": "skills/flutter/staggered-animation/SKILL.md",
+    "description": "Staggered animation",
+    "package": "kayan_motion",
+    "keywords": [
+      "staggered",
+      "animation",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "interactive-particles",
+    "category": "motion",
+    "path": "skills/flutter/interactive-particles/SKILL.md",
+    "description": "Interactive particles",
+    "package": "kayan_effects",
+    "keywords": [
+      "interactive",
+      "particles",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "animated-backgrounds",
+    "category": "motion",
+    "path": "skills/flutter/animated-backgrounds/SKILL.md",
+    "description": "Animated backgrounds",
+    "package": "kayan_effects",
+    "keywords": [
+      "animated",
+      "backgrounds",
+      "motion"
+    ],
+    "existing": false
+  },
+  {
+    "name": "liquid-glass",
+    "category": "effects",
+    "path": "skills/flutter/liquid-glass/SKILL.md",
+    "description": "Glass surfaces",
+    "package": "kayan_effects",
+    "keywords": [
+      "liquid",
+      "glass",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "gpu-shaders",
+    "category": "effects",
+    "path": "skills/flutter/gpu-shaders/SKILL.md",
+    "description": "GPU shaders",
+    "package": "kayan_effects",
+    "keywords": [
+      "gpu",
+      "shaders",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "mesh-gradients",
+    "category": "effects",
+    "path": "skills/flutter/mesh-gradients/SKILL.md",
+    "description": "Mesh gradients",
+    "package": "kayan_effects",
+    "keywords": [
+      "mesh",
+      "gradients",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "particle-effects",
+    "category": "effects",
+    "path": "skills/flutter/particle-effects/SKILL.md",
+    "description": "Particle effects",
+    "package": "kayan_effects",
+    "keywords": [
+      "particle",
+      "effects",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "glow-shadows",
+    "category": "effects",
+    "path": "skills/flutter/glow-shadows/SKILL.md",
+    "description": "Glow and shadows",
+    "package": "kayan_effects",
+    "keywords": [
+      "glow",
+      "shadows",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "custom-painter",
+    "category": "effects",
+    "path": "skills/flutter/custom-painter/SKILL.md",
+    "description": "Custom painting",
+    "package": "kayan_effects",
+    "keywords": [
+      "custom",
+      "painter",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "3d-perspective",
+    "category": "effects",
+    "path": "skills/flutter/3d-perspective/SKILL.md",
+    "description": "3D perspective",
+    "package": "kayan_effects",
+    "keywords": [
+      "3d",
+      "perspective",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "scroll-effects",
+    "category": "effects",
+    "path": "skills/flutter/scroll-effects/SKILL.md",
+    "description": "Scroll effects",
+    "package": "kayan_motion",
+    "keywords": [
+      "scroll",
+      "effects",
+      "effects"
+    ],
+    "existing": true
+  },
+  {
+    "name": "ai-assistant-ui",
+    "category": "ai-ui",
+    "path": "skills/flutter/ai-assistant-ui/SKILL.md",
+    "description": "Assistant UI",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "ai",
+      "assistant",
+      "ui",
+      "ai-ui"
+    ],
+    "existing": true
+  },
+  {
+    "name": "floating-assistant",
+    "category": "ai-ui",
+    "path": "skills/flutter/floating-assistant/SKILL.md",
+    "description": "Floating assistant",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "floating",
+      "assistant",
+      "ai-ui"
+    ],
+    "existing": true
+  },
+  {
+    "name": "voice-visualization",
+    "category": "ai-ui",
+    "path": "skills/flutter/voice-visualization/SKILL.md",
+    "description": "Voice visualization",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "voice",
+      "visualization",
+      "ai-ui"
+    ],
+    "existing": true
+  },
+  {
+    "name": "streaming-text",
+    "category": "ai-ui",
+    "path": "skills/flutter/streaming-text/SKILL.md",
+    "description": "Streaming text",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "streaming",
+      "text",
+      "ai-ui"
+    ],
+    "existing": true
+  },
+  {
+    "name": "thinking-orb",
+    "category": "ai-ui",
+    "path": "skills/flutter/thinking-orb/SKILL.md",
+    "description": "Thinking orb",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "thinking",
+      "orb",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "voice-waveforms",
+    "category": "ai-ui",
+    "path": "skills/flutter/voice-waveforms/SKILL.md",
+    "description": "Voice waveforms",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "voice",
+      "waveforms",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "streaming-markdown",
+    "category": "ai-ui",
+    "path": "skills/flutter/streaming-markdown/SKILL.md",
+    "description": "Streaming Markdown",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "streaming",
+      "markdown",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "agent-activity",
+    "category": "ai-ui",
+    "path": "skills/flutter/agent-activity/SKILL.md",
+    "description": "Agent activity",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "agent",
+      "activity",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "interactive-avatars",
+    "category": "ai-ui",
+    "path": "skills/flutter/interactive-avatars/SKILL.md",
+    "description": "Interactive avatars",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "interactive",
+      "avatars",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "smart-notifications",
+    "category": "ai-ui",
+    "path": "skills/flutter/smart-notifications/SKILL.md",
+    "description": "Smart notifications",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "smart",
+      "notifications",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "ai-tool-cards",
+    "category": "ai-ui",
+    "path": "skills/flutter/ai-tool-cards/SKILL.md",
+    "description": "AI tool cards",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "ai",
+      "tool",
+      "cards",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "floating-overlays",
+    "category": "ai-ui",
+    "path": "skills/flutter/floating-overlays/SKILL.md",
+    "description": "Floating overlays",
+    "package": "kayan_ai_ui",
+    "keywords": [
+      "floating",
+      "overlays",
+      "ai-ui"
+    ],
+    "existing": false
+  },
+  {
+    "name": "loading-skeletons",
+    "category": "quality",
+    "path": "skills/flutter/loading-skeletons/SKILL.md",
+    "description": "Loading states",
+    "package": "kayan_ui",
+    "keywords": [
+      "loading",
+      "skeletons",
+      "quality"
+    ],
+    "existing": true
+  },
+  {
+    "name": "haptic-feedback",
+    "category": "quality",
+    "path": "skills/flutter/haptic-feedback/SKILL.md",
+    "description": "Haptics",
+    "package": "kayan_motion",
+    "keywords": [
+      "haptic",
+      "feedback",
+      "quality"
+    ],
+    "existing": true
+  },
+  {
+    "name": "rendering-performance",
+    "category": "quality",
+    "path": "skills/flutter/rendering-performance/SKILL.md",
+    "description": "Rendering performance",
+    "package": "kayan_effects",
+    "keywords": [
+      "rendering",
+      "performance",
+      "quality"
+    ],
+    "existing": true
+  },
+  {
+    "name": "visual-golden-testing",
+    "category": "quality",
+    "path": "skills/flutter/visual-golden-testing/SKILL.md",
+    "description": "Golden testing",
+    "package": "kayan_ui",
+    "keywords": [
+      "visual",
+      "golden",
+      "testing",
+      "quality"
+    ],
+    "existing": true
+  },
+  {
+    "name": "animation-benchmarking",
+    "category": "quality",
+    "path": "skills/flutter/animation-benchmarking/SKILL.md",
+    "description": "Animation benchmarking",
+    "package": "kayan_motion",
+    "keywords": [
+      "animation",
+      "benchmarking",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "dependency-selection",
+    "category": "quality",
+    "path": "skills/flutter/dependency-selection/SKILL.md",
+    "description": "Dependency selection",
+    "package": "kayan_ui",
+    "keywords": [
+      "dependency",
+      "selection",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "component-composition",
+    "category": "quality",
+    "path": "skills/flutter/component-composition/SKILL.md",
+    "description": "Component composition",
+    "package": "kayan_ui",
+    "keywords": [
+      "component",
+      "composition",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "skill-auto-discovery",
+    "category": "quality",
+    "path": "skills/flutter/skill-auto-discovery/SKILL.md",
+    "description": "Skill discovery",
+    "package": "kayan_ui",
+    "keywords": [
+      "skill",
+      "auto",
+      "discovery",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "visual-regression",
+    "category": "quality",
+    "path": "skills/flutter/visual-regression/SKILL.md",
+    "description": "Visual regression",
+    "package": "kayan_ui",
+    "keywords": [
+      "visual",
+      "regression",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "gpu-optimization",
+    "category": "quality",
+    "path": "skills/flutter/gpu-optimization/SKILL.md",
+    "description": "GPU optimization",
+    "package": "kayan_effects",
+    "keywords": [
+      "gpu",
+      "optimization",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "memory-optimization",
+    "category": "quality",
+    "path": "skills/flutter/memory-optimization/SKILL.md",
+    "description": "Memory optimization",
+    "package": "kayan_ui",
+    "keywords": [
+      "memory",
+      "optimization",
+      "quality"
+    ],
+    "existing": false
+  },
+  {
+    "name": "production-readiness",
+    "category": "quality",
+    "path": "skills/flutter/production-readiness/SKILL.md",
+    "description": "Production readiness",
+    "package": "kayan_ui",
+    "keywords": [
+      "production",
+      "readiness",
+      "quality"
+    ],
+    "existing": false
+  }
+]

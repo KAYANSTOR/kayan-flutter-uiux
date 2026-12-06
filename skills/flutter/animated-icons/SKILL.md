@@ -1,27 +1,31 @@
 ---
 name: animated-icons
-description: الأيقونات المتحركة. استخدم هذه المهارة عندما تتطلب المهمة: استخدام أيقونات متحركة لإظهار حالة فعل أو نتيجة مع الحفاظ على قابلية القراءة.
+description: Animated icons. Use for Flutter animated icons implementation, review, and testing.
 ---
 
-# الأيقونات المتحركة
+# Animated icons
 
-## الهدف
-استخدام أيقونات متحركة لإظهار حالة فعل أو نتيجة مع الحفاظ على قابلية القراءة.
+## Implementation procedure
+1. Inspect the host app's architecture, existing components, theme, and dependencies. Preserve business logic and branding.
+2. Use semantic labels that describe action, not shape; switch between two stable glyph keys; disable movement when requested.
+3. Integrate the smallest applicable implementation. Keep host state and async effects outside presentation widgets.
+4. Verify the acceptance test below before reporting success.
 
-## سير العمل
-تحقق من الترخيص والحجم، واربط الحركة بتغير حالة حقيقي مع أيقونة ثابتة بديلة.
+## Implementation reference
+Read [kayan_icons source](../../../packages/kayan_icons/lib/kayan_icons.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
-## قواعد ثابتة
-- اجعل دعم العربية وRTL جزءاً من التصميم والاختبار، لا خطوة لاحقة.
-- دعم الثيمين الفاتح والداكن وتكبير النص وإمكانية الوصول متطلبات أساسية.
-- اختبر على Android متوسط الإمكانات، وراعِ reduced motion عند وجود حركة.
-- استخدم المكتبات والمراجع من `catalogs/flutter-libraries.json` واحتفظ بتراخيصها وإصداراتها.
-- لا تنسخ شيفرة أو صوراً أو خطوطاً من مصدر خارجي إلا بعد مراجعة ترخيصها؛ أضف المصدر والإصدار.
+```dart
+KayanAnimatedIcon(selected: selected, label: 'حفظ', inactive: Icons.favorite_border, active: Icons.favorite)
+```
 
-## معايير القبول
-المعنى واضح قبل وبعد الحركة؛ الحركة قصيرة؛ الأيقونة موسومة لقارئ الشاشة؛ reduced motion متاح.
+Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
-## مراجع المستودع
-- [التقرير الأصلي الكامل](../../../reports/REPORT_ORIGINAL_AR.txt)
-- [الفهرس الرئيسي](../../../README.md)
-- [كتالوج مكتبات Flutter](../../../catalogs/flutter-libraries.json)
+## Acceptance and verification
+- Check focus, toggle and screen reader label.
+- Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
+- Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
+
+## Sources
+- [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
+- [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
+
