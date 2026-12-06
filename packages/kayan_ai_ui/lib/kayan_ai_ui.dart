@@ -3,6 +3,7 @@ export 'src/advanced.dart';
 export 'src/streaming_markdown.dart';
 export 'src/chat_composer.dart';
 export 'src/voice_controls.dart';
+export 'src/voice_recorder.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:kayan_motion/kayan_motion.dart';
 import 'package:kayan_ui/kayan_ui.dart';

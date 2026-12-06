@@ -25,7 +25,9 @@ class KayanStreamingMarkdown extends StatefulWidget {
     }
     final uri = Uri.tryParse(href);
     if (uri == null || uri.scheme != 'https' || uri.host.isEmpty ||
-        uri.userInfo.isNotEmpty) return null;
+        uri.userInfo.isNotEmpty) {
+      return null;
+    }
     return uri;
   }
 
