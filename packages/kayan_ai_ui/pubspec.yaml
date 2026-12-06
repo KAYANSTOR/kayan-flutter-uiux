@@ -9,6 +9,7 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: 1.12.0
+  flutter_markdown_plus: 1.0.12
   kayan_motion:
     path: ../kayan_motion
   kayan_ui:
