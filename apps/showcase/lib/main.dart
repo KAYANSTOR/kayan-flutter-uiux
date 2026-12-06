@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:kayan_ui/kayan_ui.dart';
 import 'package:kayan_motion/kayan_motion.dart';
 import 'package:kayan_effects/kayan_effects.dart';
