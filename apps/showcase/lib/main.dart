@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:kayan_ui/kayan_ui.dart';
 import 'package:kayan_motion/kayan_motion.dart';
 import 'package:kayan_effects/kayan_effects.dart';
@@ -39,6 +38,9 @@ class ShowcasePage extends StatefulWidget {
 }
 class _ShowcasePageState extends State<ShowcasePage> {
   int index = 0;
+  int motionReplay = 0;
+  double springTarget = .5;
+  double rating = 3;
   bool loading = false, selected = false, visible = true, glass = true;
   KayanAgentState state = KayanAgentState.idle;
   String tr(String ar, String en) => widget.arabic ? ar : en;
@@ -71,13 +73,49 @@ class _ShowcasePageState extends State<ShowcasePage> {
         KayanPress(label: tr('اضغط','Press'), onTap: () => setState(() => visible = !visible),
           child: KayanCard(child: Text(tr('تفاعل الضغط','Press interaction')))),
         SizedBox(height: 100, child: KayanMesh(enabled: glass, a: s.primaryContainer, b: s.secondaryContainer, c: s.tertiaryContainer, child: Center(child: Text(tr('تدرج GPU','GPU gradient'))))),
+        Center(child: KayanLottieAsset(key: ValueKey(motionReplay),
+          asset: 'assets/kayan_success.json', label: tr('نجاح','Success'),
+          width: 128, height: 128, fallback: Icon(Icons.check_circle_outline,
+            size: 64, color: s.primary))),
+        TextButton(onPressed: () => setState(() => motionReplay++),
+          child: Text(tr('إعادة الحركة','Replay animation'))),
+        KayanCard(child: Column(children: [
+          Text(tr('تقييم تفاعلي — Rive','Interactive rating — Rive')),
+          KayanRiveAsset(
+            asset: 'assets/rive_rating.riv',
+            label: tr('نجوم التقييم التجريبية','Demo rating stars'),
+            width: 280, height: 120,
+            fallback: Wrap(children: List.generate(5, (i) => Icon(
+              i < rating ? Icons.star : Icons.star_border,
+              color: s.primary))),
+          ),
+          Slider(value: rating, min: 1, max: 5, divisions: 4,
+            label: rating.round().toString(),
+            onChanged: (value) => setState(() => rating = value)),
+          Text(tr('التقييم الرقمي مستقل عن الرسم التجريبي',
+            'Numeric rating is independent of the demo artwork')),
+        ])),
+        KayanInteractiveTilt(child: KayanCard(child: Padding(
+          padding: const EdgeInsets.all(24), child: Column(children: [
+            Icon(Icons.layers_outlined, size: 48, color: s.primary),
+            Text(tr('بطاقة ثلاثية الأبعاد','3D interactive card')),
+            Text(tr('المس البطاقة أو حرك المؤشر','Touch or hover the card')),
+          ])))),
+        KayanCard(child: Column(children: [
+          Text(tr('استجابة نابضية','Spring response')),
+          KayanSpringValue(value: springTarget, builder: (context, value) =>
+            LinearProgressIndicator(value: value)),
+          Slider(value: springTarget, onChanged: (value) =>
+            setState(() => springTarget = value)),
+        ])),
         SwitchListTile(title: Text(tr('الزجاج','Glass')), value: glass,
           onChanged: (v) => setState(() => glass = v)),
         SizedBox(height: 140, child: KayanGradient(colors: [s.primaryContainer,s.tertiaryContainer],
           child: Stack(fit: StackFit.expand, children: [
             KayanParticles(progress: 0, color: s.primary),
-            Center(child: KayanGlass(enabled: glass, child: Padding(
-              padding: const EdgeInsets.all(24), child: Text(tr('زجاج','Glass'))))),
+            Center(child: KayanLiquidGlassLayer(enabled: glass,
+              child: KayanLiquidGlassSurface(enabled: glass, child: Padding(
+                padding: const EdgeInsets.all(24), child: Text(tr('زجاج سائل','Liquid glass')))))),
           ]))),
       ]),
       Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [

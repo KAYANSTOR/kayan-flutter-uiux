@@ -3,12 +3,12 @@ description: Interactive showcase of the Kayan Flutter toolkit.
 publish_to: none
 version: 0.1.0+1
 environment:
-  sdk: '>=3.5.0 <4.0.0'
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.1'
 dependencies:
   flutter:
     sdk: flutter
-  flutter_localizations:
-    sdk: flutter
+  material_ui: 1.12.0
   kayan_ui:
     path: ../../packages/kayan_ui
   kayan_motion:
@@ -25,4 +25,8 @@ dev_dependencies:
   flutter_lints: ^5.0.0
 flutter:
   uses-material-design: true
+  assets:
+    - assets/kayan_success.json
+    - assets/rive_rating.riv
+    - assets/RIVE_LICENSE.txt
 
