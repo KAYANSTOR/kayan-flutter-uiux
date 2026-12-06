@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../kayan_ai_ui.dart' show KayanToolCard;
 
 /// Visualizes real normalized amplitude samples supplied by the host.
