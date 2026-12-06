@@ -95,6 +95,12 @@ class _ShowcasePageState extends State<ShowcasePage> {
           Text(tr('التقييم الرقمي مستقل عن الرسم التجريبي',
             'Numeric rating is independent of the demo artwork')),
         ])),
+        KayanInteractiveTilt(child: KayanCard(child: Padding(
+          padding: const EdgeInsets.all(24), child: Column(children: [
+            Icon(Icons.layers_outlined, size: 48, color: s.primary),
+            Text(tr('بطاقة ثلاثية الأبعاد','3D interactive card')),
+            Text(tr('المس البطاقة أو حرك المؤشر','Touch or hover the card')),
+          ])))),
         KayanCard(child: Column(children: [
           Text(tr('استجابة نابضية','Spring response')),
           KayanSpringValue(value: springTarget, builder: (context, value) =>

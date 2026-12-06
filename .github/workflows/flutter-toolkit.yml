@@ -6,6 +6,9 @@ on:
   pull_request:
     paths: ['packages/**', 'apps/**', 'skills/**', 'scripts/**', 'catalogs/**', '.github/workflows/flutter-toolkit.yml']
   workflow_dispatch:
+concurrency:
+  group: flutter-toolkit-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

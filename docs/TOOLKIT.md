@@ -5,7 +5,7 @@ Five private packages, original implementation without copying upstream code. CI
 |---|---|
 | kayan_ui | KayanTokens, kayanTheme, KayanButton, KayanAsyncButton, KayanCard, KayanField, KayanStatePanel, KayanAdaptiveNavigation, showKayanSheet, KayanSkeleton, KayanMetricCard, KayanSwipeConfirm, KayanAdaptiveGrid |
 | kayan_motion | KayanMotion, KayanPress, KayanReveal, kayanRoute, KayanSpringValue, KayanMorph, KayanStagger, KayanMagnetic, KayanLottieAsset, KayanRiveAsset |
-| kayan_effects | KayanGlass (frosted blur, not true refraction), KayanGlow, KayanGradient, KayanParticles, KayanMesh (runtime fragment shader with fallback), KayanPerspective, KayanAnimatedBorder, KayanLiquidGlassLayer, KayanLiquidGlassSurface |
+| kayan_effects | KayanGlass (frosted blur, not true refraction), KayanGlow, KayanGradient, KayanParticles, KayanMesh (runtime fragment shader with fallback), KayanPerspective, KayanAnimatedBorder, KayanLiquidGlassLayer, KayanLiquidGlassSurface, KayanInteractiveTilt |
 | kayan_ai_ui | KayanAgentOrb, KayanStreamingText (plain text), KayanToolCard, KayanFloatingAssistant, KayanWaveform (host samples), KayanAgentActivity |
 | kayan_icons | KayanIcons, KayanAnimatedIcon |
 

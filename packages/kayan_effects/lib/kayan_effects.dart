@@ -1,6 +1,7 @@
 library;
 export 'src/advanced.dart';
 export 'src/liquid_glass.dart';
+export 'src/interactive_tilt.dart';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 import 'package:material_ui/material_ui.dart';
