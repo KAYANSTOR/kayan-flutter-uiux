@@ -28,7 +28,7 @@ KayanLottieAsset(
 Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
 ## Acceptance and verification
-- Test invalid JSON and reduced motion; the host must register its licensed local asset and control visibility using active. The toolkit pins Lottie 3.3.1 (Flutter 3.27 minimum).
+- Test invalid JSON and reduced motion; the host must register its licensed local asset and control visibility using active. The toolkit pins Lottie 3.8.2 (toolkit Flutter 3.50.1 minimum).
 - Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
 - Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
 
