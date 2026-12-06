@@ -1,6 +1,6 @@
 library;
 export 'src/advanced.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class KayanSpace {
   static const double xs = 4, sm = 8, md = 16, lg = 24, xl = 32;
