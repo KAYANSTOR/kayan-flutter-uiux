@@ -36,3 +36,5 @@ KayanWaveform(samples: amplitudes, label: 'صوت')
 ```
 Host provides authorized real samples; package does not request or capture microphone data.
 
+
+Use KayanVoiceControls for explicit start, stop, cancel, permission and error states. Keep recorder ownership and audio upload in the host.

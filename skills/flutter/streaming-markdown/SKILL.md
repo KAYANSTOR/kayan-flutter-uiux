@@ -15,13 +15,13 @@ description: Streaming Markdown. Use for Flutter streaming markdown implementati
 Read [kayan_ai_ui source](../../../packages/kayan_ai_ui/lib/kayan_ai_ui.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
 ```dart
-KayanStreamingText(text: text, streaming: pending)
+KayanStreamingMarkdown(text: text, streaming: pending, onOpenLink: confirmAndOpenHttps)
 ```
 
 Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
 ## Acceptance and verification
-- Test partial code fence and malicious link; renderer currently plain text.
+- Test partial code fence and malicious link; the renderer buffers open fences while streaming, blocks automatic image requests and delegates HTTPS navigation to the host.
 - Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
 - Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
 
