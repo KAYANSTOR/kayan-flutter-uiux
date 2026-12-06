@@ -1,6 +1,7 @@
 name: Flutter toolkit
 on:
   push:
+    branches: [main]
     paths: ['packages/**', 'apps/**', 'skills/**', 'scripts/**', 'catalogs/**', '.github/workflows/flutter-toolkit.yml']
   pull_request:
     paths: ['packages/**', 'apps/**', 'skills/**', 'scripts/**', 'catalogs/**', '.github/workflows/flutter-toolkit.yml']
@@ -33,6 +34,12 @@ jobs:
       - if: matrix.path == 'apps/showcase'
         working-directory: apps/showcase
         run: |
-          flutter create --platforms=web --project-name kayan_showcase .
+          flutter create --platforms=web,android --project-name kayan_showcase --org com.kayan .
           flutter build web --release
-
+          flutter build apk --release
+      - if: matrix.path == 'apps/showcase'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kayan-showcase-android-apk
+          path: apps/showcase/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
