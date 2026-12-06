@@ -1,0 +1,30 @@
+name: Golden candidate images
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'packages/kayan_ui/**'
+      - '.github/workflows/golden-candidates.yml'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: packages/kayan_ui
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+        working-directory: packages/kayan_ui
+      - run: flutter test --update-goldens tool/golden/design_system_golden_test.dart
+        working-directory: packages/kayan_ui
+      - uses: actions/upload-artifact@v4
+        with:
+          name: golden-candidates-not-approved
+          path: packages/kayan_ui/tool/golden/baselines/*.png
+          if-no-files-found: error
