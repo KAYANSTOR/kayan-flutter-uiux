@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rive/rive.dart' as rive;
 
 /// A bounded local Rive asset with lifecycle-owned loading and state-machine
@@ -29,7 +29,7 @@ class KayanRiveAsset extends StatelessWidget {
       child: SizedBox(
         width: width, height: height,
         child: ClipRect(
-          child: active && !reduced && TickerMode.of(context)
+          child: active && !reduced && TickerMode.valuesOf(context).enabled
             ? _RivePlayer(
                 key: ValueKey((asset, artboard, stateMachine, useRiveRenderer)),
                 config: this)
