@@ -6,6 +6,7 @@ import 'package:kayan_ai_ui/kayan_ai_ui.dart';
 import 'package:kayan_icons/kayan_icons.dart';
 
 import 'template_gallery.dart';
+import 'ai_chat_demo.dart';
 
 void main() => runApp(const ShowcaseApp());
 class ShowcaseApp extends StatefulWidget {
@@ -124,8 +125,7 @@ class _ShowcasePageState extends State<ShowcasePage> {
         Wrap(spacing: 8, runSpacing: 8, children: KayanAgentState.values.map((v) =>
           ChoiceChip(label: Text(v.name), selected: state == v, onSelected: (_) => setState(() => state = v))).toList()),
         KayanToolCard(title: tr('أداة البحث','Search tool'), status: state.name),
-        KayanStreamingText(text: tr('مرحبًا بك في كيان','Welcome to Kayan'), streaming: state == KayanAgentState.writing,
-          statusLabel: tr('جارٍ الكتابة','Writing')),
+        KayanChatDemo(arabic: widget.arabic),
         SizedBox(height: 160, child: KayanFloatingAssistant(state: state,
           label: tr('المساعد','Assistant'), onTap: () => setState(() => state = KayanAgentState.thinking))),
         KayanWaveform(samples: const [0,.3,.6,.9,.5,.2,0], label: tr('موجة تجريبية','Demo waveform')),
