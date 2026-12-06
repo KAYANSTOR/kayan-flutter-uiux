@@ -34,7 +34,7 @@ Do not claim features unsupported by this package; when the fragment references 
 ```dart
 KayanWaveform(samples: amplitudes, label: 'صوت')
 ```
-Host provides authorized real samples; package does not request or capture microphone data.
+Host provides authorized real samples; KayanVoiceRecorder optionally captures real microphone data after explicit permission.
 
 
-Use KayanVoiceControls for explicit start, stop, cancel, permission and error states. Keep recorder ownership and audio upload in the host.
+Use KayanVoiceControls for explicit start, stop, cancel, permission and error states. Use KayanVoiceRecorder with KayanVoiceControls, cancel on background or route disposal, await close when possible, and only take or upload recording bytes after explicit user action. Configure platform microphone permissions; never start automatically.

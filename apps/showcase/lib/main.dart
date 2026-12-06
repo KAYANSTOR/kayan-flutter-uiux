@@ -7,6 +7,7 @@ import 'package:kayan_icons/kayan_icons.dart';
 
 import 'template_gallery.dart';
 import 'ai_chat_demo.dart';
+import 'voice_demo.dart';
 
 void main() => runApp(const ShowcaseApp());
 class ShowcaseApp extends StatefulWidget {
@@ -128,7 +129,7 @@ class _ShowcasePageState extends State<ShowcasePage> {
         KayanChatDemo(arabic: widget.arabic),
         SizedBox(height: 160, child: KayanFloatingAssistant(state: state,
           label: tr('المساعد','Assistant'), onTap: () => setState(() => state = KayanAgentState.thinking))),
-        KayanWaveform(samples: const [0,.3,.6,.9,.5,.2,0], label: tr('موجة تجريبية','Demo waveform')),
+        KayanCard(child: KayanVoiceDemo(arabic: widget.arabic)),
       ]),
       KayanTemplateGallery(arabic: widget.arabic),
     ];

@@ -44,6 +44,7 @@ jobs:
         run: |
           flutter create --platforms=web,android --project-name kayan_showcase --org com.kayan .
           python3 -c "from pathlib import Path; p=Path('android/app/src/main/AndroidManifest.xml'); s=p.read_text(); marker='<meta-data android:name=\"io.flutter.embedding.android.EnableFlutterGPU\" android:value=\"true\" />'; assert '</application>' in s; p.write_text(s.replace('</application>', marker + '</application>') if 'io.flutter.embedding.android.EnableFlutterGPU' not in s else s)"
+          python3 -c "from pathlib import Path; p=Path('android/app/src/main/AndroidManifest.xml'); s=p.read_text(); marker='<uses-permission android:name=\"android.permission.RECORD_AUDIO\" />'; assert '<application' in s; p.write_text(s.replace('<application', marker + '<application', 1) if 'android.permission.RECORD_AUDIO' not in s else s)"
           flutter build web --release
           flutter build apk --release
       - if: matrix.path == 'apps/showcase'
