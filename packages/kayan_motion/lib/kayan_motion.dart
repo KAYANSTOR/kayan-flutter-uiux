@@ -1,5 +1,6 @@
 library;
 export 'src/advanced.dart';
+export 'src/rive_asset.dart';
 export 'src/lottie_asset.dart';
 import 'package:flutter/material.dart';
 
