@@ -3,12 +3,13 @@ description: Kayan reusable Flutter motion toolkit.
 version: 0.1.0
 publish_to: none
 environment:
-  sdk: '>=3.5.0 <4.0.0'
-  flutter: '>=3.27.0'
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.1'
 dependencies:
   flutter:
     sdk: flutter
-  lottie: 3.3.1
+  lottie: 3.8.2
+  rive: 0.14.11
 dev_dependencies:
   flutter_test:
     sdk: flutter
