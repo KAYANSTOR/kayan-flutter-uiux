@@ -1,6 +1,11 @@
-name: Golden candidate images
+name: Golden visual regression
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/kayan_ui/**'
+      - '.github/workflows/golden-candidates.yml'
   pull_request:
     paths:
       - 'packages/kayan_ui/**'
@@ -9,7 +14,7 @@ permissions:
   contents: read
 jobs:
   capture:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,8 +28,12 @@ jobs:
         working-directory: packages/kayan_ui
       - run: flutter test --update-goldens tool/golden/design_system_golden_test.dart
         working-directory: packages/kayan_ui
+      - name: Compare to reviewed image digests
+        run: sha256sum --strict --check approved.sha256
+        working-directory: packages/kayan_ui/tool/golden
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: golden-candidates-not-approved
+          name: golden-rendered-images
           path: packages/kayan_ui/tool/golden/baselines/*.png
           if-no-files-found: error
