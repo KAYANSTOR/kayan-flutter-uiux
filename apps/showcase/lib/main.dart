@@ -39,6 +39,7 @@ class ShowcasePage extends StatefulWidget {
 }
 class _ShowcasePageState extends State<ShowcasePage> {
   int index = 0;
+  int motionReplay = 0;
   bool loading = false, selected = false, visible = true, glass = true;
   KayanAgentState state = KayanAgentState.idle;
   String tr(String ar, String en) => widget.arabic ? ar : en;
@@ -71,13 +72,20 @@ class _ShowcasePageState extends State<ShowcasePage> {
         KayanPress(label: tr('اضغط','Press'), onTap: () => setState(() => visible = !visible),
           child: KayanCard(child: Text(tr('تفاعل الضغط','Press interaction')))),
         SizedBox(height: 100, child: KayanMesh(enabled: glass, a: s.primaryContainer, b: s.secondaryContainer, c: s.tertiaryContainer, child: Center(child: Text(tr('تدرج GPU','GPU gradient'))))),
+        Center(child: KayanLottieAsset(key: ValueKey(motionReplay),
+          asset: 'assets/kayan_success.json', label: tr('نجاح','Success'),
+          width: 128, height: 128, fallback: Icon(Icons.check_circle_outline,
+            size: 64, color: s.primary))),
+        TextButton(onPressed: () => setState(() => motionReplay++),
+          child: Text(tr('إعادة الحركة','Replay animation'))),
         SwitchListTile(title: Text(tr('الزجاج','Glass')), value: glass,
           onChanged: (v) => setState(() => glass = v)),
         SizedBox(height: 140, child: KayanGradient(colors: [s.primaryContainer,s.tertiaryContainer],
           child: Stack(fit: StackFit.expand, children: [
             KayanParticles(progress: 0, color: s.primary),
-            Center(child: KayanGlass(enabled: glass, child: Padding(
-              padding: const EdgeInsets.all(24), child: Text(tr('زجاج','Glass'))))),
+            Center(child: KayanLiquidGlassLayer(enabled: glass,
+              child: KayanLiquidGlassSurface(enabled: glass, child: Padding(
+                padding: const EdgeInsets.all(24), child: Text(tr('زجاج سائل','Liquid glass')))))),
           ]))),
       ]),
       Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
