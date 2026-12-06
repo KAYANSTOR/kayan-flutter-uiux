@@ -7,7 +7,7 @@ description: Glass surfaces. Use for Flutter liquid glass implementation, review
 
 ## Implementation procedure
 1. Inspect the host app's architecture, existing components, theme, and dependencies. Preserve business logic and branding.
-2. Use clipped BackdropFilter for frosted glass; reserve true refraction for a separately verified shader package; fallback to opaque surface.
+2. Use KayanLiquidGlassLayer for shared GPU refraction and KayanLiquidGlassSurface for shapes. Enable Flutter GPU and Impeller in the host; unsupported platforms use the renderer fallback. High contrast uses an opaque surface.
 3. Integrate the smallest applicable implementation. Keep host state and async effects outside presentation widgets.
 4. Verify the acceptance test below before reporting success.
 
@@ -15,7 +15,8 @@ description: Glass surfaces. Use for Flutter liquid glass implementation, review
 Read [kayan_effects source](../../../packages/kayan_effects/lib/kayan_effects.dart) before use. The following is a usage/API fragment, not a standalone app; identifiers not defined here belong to the host.
 
 ```dart
-KayanGlass(enabled: allowBlur, child: child)
+KayanLiquidGlassLayer(enabled: allowGlass,
+  child: KayanLiquidGlassSurface(enabled: allowGlass, child: child))
 ```
 
 Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
