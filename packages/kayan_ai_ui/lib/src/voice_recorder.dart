@@ -146,7 +146,9 @@ class KayanVoiceRecorder extends ChangeNotifier {
 
   Future<void> _finish({required bool discard, bool failed = false}) async {
     if (_state != KayanVoiceState.recording &&
-        _state != KayanVoiceState.stopping) return;
+        _state != KayanVoiceState.stopping) {
+      return;
+    }
     _acceptTail = !discard;
     _set(KayanVoiceState.stopping);
     _timer?.cancel();
