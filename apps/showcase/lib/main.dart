@@ -8,6 +8,7 @@ import 'package:kayan_icons/kayan_icons.dart';
 import 'template_gallery.dart';
 import 'ai_chat_demo.dart';
 import 'voice_demo.dart';
+import 'performance_probe.dart';
 
 void main() => runApp(const ShowcaseApp());
 class ShowcaseApp extends StatefulWidget {
@@ -144,6 +145,7 @@ class _ShowcasePageState extends State<ShowcasePage> {
           IconButton(tooltip: tr('اللغة','Language'), onPressed: widget.onLocale, icon: const Icon(Icons.language)),
           IconButton(tooltip: tr('الثيم','Theme'), onPressed: widget.onDark,
             icon: Icon(widget.dark ? Icons.light_mode : Icons.dark_mode))]),
+        KayanFrameProbe(arabic: widget.arabic),
         Expanded(child: ListView(padding: const EdgeInsets.all(16), children: [pages[index]])),
       ])));
   }
