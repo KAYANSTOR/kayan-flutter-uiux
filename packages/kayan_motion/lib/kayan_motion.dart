@@ -1,7 +1,6 @@
 library;
 export 'src/advanced.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/physics.dart';
 
 abstract final class KayanMotion {
   static const fast = Duration(milliseconds: 140);
@@ -62,5 +61,4 @@ Route<T> kayanRoute<T>(BuildContext context, WidgetBuilder builder) => PageRoute
   transitionsBuilder: (context, animation, _, child) => FadeTransition(opacity: animation,
     child: SlideTransition(position: Tween(begin: const Offset(0, .04), end: Offset.zero)
       .chain(CurveTween(curve: KayanMotion.curve)).animate(animation), child: child)));
-
 

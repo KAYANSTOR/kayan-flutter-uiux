@@ -87,11 +87,12 @@ class _KayanMagneticState extends State<KayanMagnetic> {
         final limit = widget.maxOffset.clamp(0, 12).toDouble();
         final dx = ((event.localPosition.dx / constraints.maxWidth) - .5) * 2;
         final dy = ((event.localPosition.dy / constraints.maxHeight) - .5) * 2;
-        if (dx.isFinite && dy.isFinite) setState(() => offset = Offset(
-          dx.clamp(-1, 1).toDouble() * limit, dy.clamp(-1, 1).toDouble() * limit));
+        if (dx.isFinite && dy.isFinite) {
+          setState(() => offset = Offset(
+            dx.clamp(-1, 1).toDouble() * limit, dy.clamp(-1, 1).toDouble() * limit));
+        }
       }, child: Transform.translate(offset: reduced ? Offset.zero : offset,
         transformHitTests: false, child: widget.child));
   });
 }
-
 
