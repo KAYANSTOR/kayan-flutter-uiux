@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lottie/lottie.dart';
 
 /// Plays a host-owned, licensed local Lottie composition.
@@ -34,7 +34,7 @@ class KayanLottieAsset extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reduced = MediaQuery.maybeOf(context)?.disableAnimations ?? false;
-    final play = active && !reduced && TickerMode.of(context);
+    final play = active && !reduced && TickerMode.valuesOf(context).enabled;
     return Semantics(
       label: label,
       image: true,
