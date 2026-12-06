@@ -29,3 +29,10 @@ Do not claim features unsupported by this package; when the fragment references 
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
 
+
+## Implemented toolkit option
+```dart
+KayanWaveform(samples: amplitudes, label: 'الصوت')
+```
+Samples are clamped and capped. Host owns capture, buffering and permissions.
+

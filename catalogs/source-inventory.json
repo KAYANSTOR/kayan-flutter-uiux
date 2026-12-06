@@ -1,0 +1,87 @@
+{
+  "sourceCommit": "8496851c6cf0502447fed4c08e34ce0e2cd778e6",
+  "archive": {
+    "files": 24906,
+    "bytes": 818541368,
+    "duplicateBlobGroups": 1207,
+    "duplicateLogicalBytes": 89322520,
+    "groups": {
+      "upstream/README.md": {
+        "files": 1,
+        "bytes": 1279,
+        "licenseCandidates": 0
+      },
+      "upstream/community-skills": {
+        "files": 948,
+        "bytes": 9550413,
+        "licenseCandidates": 3
+      },
+      "upstream/flutter-agent-plugins": {
+        "files": 115,
+        "bytes": 645796,
+        "licenseCandidates": 1
+      },
+      "upstream/flutter-animate": {
+        "files": 213,
+        "bytes": 557235,
+        "licenseCandidates": 1
+      },
+      "upstream/flutter-mix": {
+        "files": 1037,
+        "bytes": 15251080,
+        "licenseCandidates": 9
+      },
+      "upstream/flutter-remix": {
+        "files": 4766,
+        "bytes": 47120959,
+        "licenseCandidates": 15
+      },
+      "upstream/flutter-vignettes": {
+        "files": 1458,
+        "bytes": 49915274,
+        "licenseCandidates": 1
+      },
+      "upstream/flutterfx": {
+        "files": 1,
+        "bytes": 651,
+        "licenseCandidates": 0
+      },
+      "upstream/forui": {
+        "files": 5581,
+        "bytes": 277483020,
+        "licenseCandidates": 62
+      },
+      "upstream/generative-shader-ui": {
+        "files": 186,
+        "bytes": 8273445,
+        "licenseCandidates": 1
+      },
+      "upstream/pub-packages": {
+        "files": 8783,
+        "bytes": 324124881,
+        "licenseCandidates": 43
+      },
+      "upstream/rive-flutter": {
+        "files": 294,
+        "bytes": 20742461,
+        "licenseCandidates": 1
+      },
+      "upstream/thienqo-flutter-skills": {
+        "files": 497,
+        "bytes": 5144634,
+        "licenseCandidates": 1
+      },
+      "upstream/wonderous": {
+        "files": 1026,
+        "bytes": 59730240,
+        "licenseCandidates": 1
+      }
+    }
+  },
+  "workingTree": {
+    "files": 25161,
+    "logicalBytes": 820524089,
+    "skillFiles": 80
+  },
+  "notes": "Logical sizes are not Git pack size; identical blobs are already deduplicated by Git. License filename counts are not legal review."
+}

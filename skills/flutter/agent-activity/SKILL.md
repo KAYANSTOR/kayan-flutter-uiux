@@ -29,3 +29,10 @@ Do not claim features unsupported by this package; when the fragment references 
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
 
+
+## Implemented toolkit option
+```dart
+KayanAgentActivity(events: events, emptyLabel: 'لا توجد أنشطة')
+```
+The host must deduplicate and sanitize authoritative events.
+

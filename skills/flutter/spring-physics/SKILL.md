@@ -29,3 +29,10 @@ Do not claim features unsupported by this package; when the fragment references 
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
 
+
+## Implemented toolkit option
+```dart
+KayanSpringValue(value: expanded ? 1 : 0, builder: (context, value) => Transform.scale(scale: .96 + .04 * value, child: child))
+```
+The package provides damped spring simulation and reduced-motion snapping.
+

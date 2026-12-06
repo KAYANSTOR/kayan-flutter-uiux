@@ -29,3 +29,10 @@ Do not claim features unsupported by this package; when the fragment references 
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
 
+
+## Implemented toolkit option
+```dart
+KayanMagnetic(child: child)
+```
+Pointer offset is bounded; hit tests remain stable and reduced motion is supported.
+

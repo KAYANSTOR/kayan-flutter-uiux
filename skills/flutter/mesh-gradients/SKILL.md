@@ -21,11 +21,18 @@ KayanGradient(colors: colors, child: child)
 Do not claim features unsupported by this package; when the fragment references a Flutter SDK or external API, verify its version and implement the missing host integration. Use the [catalog](../../../catalogs/flutter-libraries.json) to select external dependencies only when needed.
 
 ## Acceptance and verification
-- Test contrast across every gradient region; true mesh implementation not provided.
+- Test contrast across every gradient region.
 - Run flutter analyze and the relevant widget tests. Test Arabic RTL and LTR, dark/light, increased text scale, keyboard/focus, and reduced motion as applicable.
 - Keep interaction and accessibility intact; no fabricated test results. For GPU/animation changes, record profile-mode device measurements.
 
 ## Sources
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
+
+
+## Implemented toolkit option
+```dart
+KayanMesh(a: a, b: b, c: c, phase: progress, child: child)
+```
+Runtime shader asset is included; test load and fallback on every target platform.
 

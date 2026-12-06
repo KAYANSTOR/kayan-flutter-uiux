@@ -29,3 +29,10 @@ Do not claim features unsupported by this package; when the fragment references 
 - [Official Flutter agent references](../../../upstream/flutter-agent-plugins/README.md) (optional archive; read only relevant guidance).
 - [Toolkit status and boundaries](../../../docs/TOOLKIT.md).
 
+
+## Implemented toolkit option
+```dart
+KayanAdaptiveGrid(children: cards)
+```
+Responsive wrap adjusts to width and text scale; use lazy slivers for very large data.
+

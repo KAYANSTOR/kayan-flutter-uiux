@@ -63,7 +63,7 @@ class KayanStagger extends StatelessWidget {
   Widget build(BuildContext context) {
     if (KayanMotion.reduced(context) || count <= 1) return child;
     final start = .5 * (index.clamp(0, count - 1) / (count - 1));
-    final phase = CurvedAnimation(parent: progress, curve: Interval(start, start + .5, curve: Curves.easeOut));
+    final phase = progress.drive(CurveTween(curve: Interval(start, start + .5, curve: Curves.easeOut)));
     return FadeTransition(opacity: phase, child: SlideTransition(
       position: Tween(begin: const Offset(0, .05), end: Offset.zero).animate(phase), child: child));
   }
@@ -93,4 +93,5 @@ class _KayanMagneticState extends State<KayanMagnetic> {
         transformHitTests: false, child: widget.child));
   });
 }
+
 
