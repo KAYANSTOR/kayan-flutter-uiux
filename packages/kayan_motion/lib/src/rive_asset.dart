@@ -48,21 +48,35 @@ class _RivePlayer extends StatefulWidget {
 }
 
 class _RivePlayerState extends State<_RivePlayer> {
-  late final loader = rive.FileLoader.fromAsset(widget.config.asset,
-    riveFactory: widget.config.useRiveRenderer
-      ? rive.Factory.rive : rive.Factory.flutter);
+  late final Future<bool> initialized = _initialize();
+  rive.FileLoader? loader;
+
+  Future<bool> _initialize() async {
+    try {
+      return await rive.RiveNative.init();
+    } catch (_) {
+      return false;
+    }
+  }
 
   @override
   void dispose() {
-    loader.dispose();
+    loader?.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     final config = widget.config;
-    return rive.RiveWidgetBuilder(
-      fileLoader: loader,
+    return FutureBuilder<bool>(
+      future: initialized,
+      builder: (context, snapshot) {
+        if (snapshot.data != true) return config.fallback;
+        loader ??= rive.FileLoader.fromAsset(config.asset,
+          riveFactory: config.useRiveRenderer && rive.Factory.rive.isSupported
+              ? rive.Factory.rive : rive.Factory.flutter);
+        return rive.RiveWidgetBuilder(
+      fileLoader: loader!,
       artboardSelector: config.artboard == null
         ? const rive.ArtboardDefault() : rive.ArtboardNamed(config.artboard!),
       stateMachineSelector: config.stateMachine == null
@@ -73,6 +87,8 @@ class _RivePlayerState extends State<_RivePlayer> {
         rive.RiveLoaded() => rive.RiveWidget(
           controller: state.controller, fit: rive.Fit.contain),
         _ => config.fallback,
+      },
+    );
       },
     );
   }
