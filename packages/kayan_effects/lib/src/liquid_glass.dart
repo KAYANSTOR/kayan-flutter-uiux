@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:liquid_glass_renderer/liquid_glass_renderer.dart';
 
 /// Real GPU refraction on supported renderers; the upstream renderer chooses
