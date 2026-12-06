@@ -1,5 +1,5 @@
 # Kayan Flutter Toolkit — 0.1.0 development preview
-Five private packages, original implementation without copying upstream code. CI and package baseline: Flutter 3.50.1 stable / Dart 3.14.0. Phase 2 changes require fresh CI and real-device verification.
+Five private packages, original implementation without copying upstream code. CI and package baseline: Flutter 3.50.1 stable / Dart 3.14.0. Material UI 1.12.0 is the standalone Material implementation; host apps must migrate their Material imports and localization delegates before consuming these APIs. Phase 2 changes require fresh CI and real-device verification.
 
 | Package | Implemented APIs |
 |---|---|
