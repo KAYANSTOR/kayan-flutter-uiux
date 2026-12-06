@@ -1,0 +1,38 @@
+name: Flutter toolkit
+on:
+  push:
+    paths: ['packages/**', 'apps/**', 'skills/**', 'scripts/**', 'catalogs/**', '.github/workflows/flutter-toolkit.yml']
+  pull_request:
+    paths: ['packages/**', 'apps/**', 'skills/**', 'scripts/**', 'catalogs/**', '.github/workflows/flutter-toolkit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  flutter:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        path: [packages/kayan_ui, packages/kayan_motion, packages/kayan_effects, packages/kayan_ai_ui, packages/kayan_icons, apps/showcase]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            packages
+            apps
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.29.3'
+          cache: true
+      - run: flutter pub get
+        working-directory: ${{ matrix.path }}
+      - run: flutter analyze
+        working-directory: ${{ matrix.path }}
+      - run: flutter test
+        working-directory: ${{ matrix.path }}
+      - if: matrix.path == 'apps/showcase'
+        working-directory: apps/showcase
+        run: |
+          flutter create --platforms=web --project-name kayan_showcase .
+          flutter build web --release
+

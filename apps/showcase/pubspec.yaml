@@ -1,0 +1,28 @@
+name: kayan_showcase
+description: Interactive showcase of the Kayan Flutter toolkit.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  kayan_ui:
+    path: ../../packages/kayan_ui
+  kayan_motion:
+    path: ../../packages/kayan_motion
+  kayan_effects:
+    path: ../../packages/kayan_effects
+  kayan_ai_ui:
+    path: ../../packages/kayan_ai_ui
+  kayan_icons:
+    path: ../../packages/kayan_icons
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+
