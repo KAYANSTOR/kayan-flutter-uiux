@@ -50,6 +50,9 @@ class KayanVoiceRecorder extends ChangeNotifier {
   Timer? _timer;
   KayanVoiceState _state = KayanVoiceState.idle;
   bool _closed = false;
+  int _generation = 0;
+  bool _acceptTail = false;
+  Completer<void>? _streamDone;
   Future<void> _queue = Future<void>.value();
   KayanVoiceState get state => _state;
   List<double> get samples => List.unmodifiable(_samples);
@@ -71,8 +74,10 @@ class KayanVoiceRecorder extends ChangeNotifier {
     if (!_closed) notifyListeners();
   }
 
-  Future<void> start() => _serialize(() async {
-    if (_closed || _state == KayanVoiceState.recording) return;
+  Future<void> start() {
+    final generation = _generation;
+    return _serialize(() async {
+    if (_closed || generation != _generation || _state == KayanVoiceState.recording) return;
     _result = null;
     _bytes.clear();
     _samples.clear();
@@ -82,16 +87,23 @@ class KayanVoiceRecorder extends ChangeNotifier {
         _set(KayanVoiceState.denied);
         return;
       }
-      if (_closed) return;
+      if (_closed || generation != _generation) {
+        _set(KayanVoiceState.idle);
+        return;
+      }
       final stream = await _input.start();
-      if (_closed) {
+      if (_closed || generation != _generation) {
         await _input.cancel();
+        _set(KayanVoiceState.idle);
         return;
       }
       _set(KayanVoiceState.recording);
+      _streamDone = Completer<void>();
       _subscription = stream.listen(_accept, onError: (Object _, StackTrace __) {
+        if (!(_streamDone?.isCompleted ?? true)) _streamDone!.complete();
         unawaited(_serialize(() => _finish(discard: true, failed: true)));
       }, onDone: () {
+        if (!(_streamDone?.isCompleted ?? true)) _streamDone!.complete();
         unawaited(stop());
       });
       _timer = Timer(maxDuration, () { unawaited(stop()); });
@@ -99,10 +111,11 @@ class KayanVoiceRecorder extends ChangeNotifier {
       try { await _input.cancel(); } catch (_) {}
       _set(KayanVoiceState.error);
     }
-  });
+    });
+  }
 
   void _accept(Uint8List data) {
-    if (_state != KayanVoiceState.recording || _closed) return;
+    if ((_state != KayanVoiceState.recording && !_acceptTail) || _closed) return;
     final limit = maxDuration.inMilliseconds * 32;
     final remaining = limit - _bytes.length;
     final count = data.length < remaining ? data.length : remaining;
@@ -116,21 +129,25 @@ class KayanVoiceRecorder extends ChangeNotifier {
     _samples.add((peak / 32768).clamp(0.0, 1.0).toDouble());
     if (_samples.length > 64) _samples.removeAt(0);
     notifyListeners();
-    if (_bytes.length >= limit) {
+    if (_bytes.length >= limit && _state == KayanVoiceState.recording) {
       _set(KayanVoiceState.stopping);
       unawaited(stop());
     }
   }
 
   Future<void> stop() => _serialize(() => _finish(discard: false));
-  Future<void> cancel() => _serialize(() async {
-    _result = null;
-    await _finish(discard: true);
-  });
+  Future<void> cancel() {
+    _generation++;
+    return _serialize(() async {
+      _result = null;
+      await _finish(discard: true);
+    });
+  }
 
   Future<void> _finish({required bool discard, bool failed = false}) async {
     if (_state != KayanVoiceState.recording &&
         _state != KayanVoiceState.stopping) return;
+    _acceptTail = !discard;
     _set(KayanVoiceState.stopping);
     _timer?.cancel();
     _timer = null;
@@ -139,6 +156,7 @@ class KayanVoiceRecorder extends ChangeNotifier {
         await _input.cancel();
       } else {
         await _input.stop();
+        await _streamDone?.future.timeout(const Duration(seconds: 2));
       }
       if (!discard && !_closed) _result = _bytes.takeBytes();
       _set(failed ? KayanVoiceState.error : KayanVoiceState.idle);
@@ -147,7 +165,9 @@ class KayanVoiceRecorder extends ChangeNotifier {
       try { await _input.cancel(); } catch (_) {}
       _set(KayanVoiceState.error);
     } finally {
+      _acceptTail = false;
       await _subscription?.cancel();
+      _streamDone = null;
       _subscription = null;
       _bytes.clear();
       _samples.clear();

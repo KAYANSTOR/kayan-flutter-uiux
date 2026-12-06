@@ -16,11 +16,11 @@ class FakeInput implements KayanAudioInput {
     return controller.stream;
   }
   @override
-  Future<void> stop() async { stops++; }
+  Future<void> stop() async { stops++; await controller.close(); }
   @override
   Future<void> cancel() async { cancels++; }
   @override
-  Future<void> dispose() async { unawaited(controller.close()); }
+  Future<void> dispose() async { if (!controller.isClosed) unawaited(controller.close()); }
 }
 
 void main() {
