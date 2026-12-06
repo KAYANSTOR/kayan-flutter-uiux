@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../kayan_ui.dart' show KayanButton, KayanButtonKind, KayanCard;
 
 /// An operation is invoked at most once until its Future settles.
