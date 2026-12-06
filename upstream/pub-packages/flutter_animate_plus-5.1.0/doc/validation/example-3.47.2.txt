@@ -1,0 +1,8 @@
+00:00 +0: loading <checkout>/example/test/example_test.dart
+00:00 +0: navigation adapts and replay recreates the selected demo
+00:06 +1: adapter value survives a parent rebuild
+00:06 +2: catalog supports narrow constraints
+00:06 +3: all demos fit 320.0 by 640.0
+00:08 +4: all demos fit 844.0 by 390.0
+00:09 +5: all demos fit 768.0 by 1024.0
+00:12 +6: All tests passed!

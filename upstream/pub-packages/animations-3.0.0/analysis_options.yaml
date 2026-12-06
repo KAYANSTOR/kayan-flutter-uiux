@@ -1,0 +1,19 @@
+# This custom rule set only exists to allow opting out of the repository
+# default of enabling unawaited_futures. Please do NOT add more changes
+# here without consulting with #hackers-ecosystem on Discord.
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+include: ../../analysis_options.yaml
+
+linter:
+  rules:
+    # Matches flutter/flutter, which disables this rule due to false positives.
+    unawaited_futures: false

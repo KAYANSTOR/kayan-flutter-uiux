@@ -1,0 +1,726 @@
+---
+title: TextField
+description: A text input component for collecting user text input with labels, hints, and validation support
+keywords: [flutter, remix, textfield, input, form, text-input, entry]
+---
+
+A text input component for collecting user text input with labels, hints, and helper text.
+
+The Vanilla, Fortal, and HeroUI recipes draw the focus ring with `onFocused`, so a click shows it. Other controls use `onFocusVisible`, which hides the ring after a pointer press until the next keyboard input.
+
+## When to use this
+
+- **Form inputs**: Collect text data in forms (names, emails, addresses)
+- **Search fields**: Enable users to enter search queries
+- **Comments**: Allow users to enter text comments or feedback
+- **Data entry**: Capture any text-based user input
+
+## Basic implementation
+
+<CodeGroup title="Basic implementation" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'package:remix/remix.dart';
+
+class TextfieldExample extends StatefulWidget {
+  const TextfieldExample({super.key});
+
+  @override
+  State<TextfieldExample> createState() => _TextfieldExampleState();
+}
+
+class _TextfieldExampleState extends State<TextfieldExample> {
+  final controller = TextEditingController();
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: 300,
+      child: RemixTextField(
+        controller: controller,
+        hintText: 'Placeholder',
+        label: 'Label',
+        helperText: 'Required field',
+        style: style,
+      ),
+    );
+  }
+
+  TextFieldStyler get style {
+    return TextFieldStyler()
+        .color(Colors.grey.shade800)
+        .color(Colors.white)
+        .borderRadius(.all(const Radius.circular(8.0)))
+        .height(44)
+        .padding(.horizontal(12))
+        .spacing(8)
+        .label(
+          TextStyler()
+              .color(Colors.blueGrey.shade900)
+              .fontWeight(FontWeight.w500),
+        )
+        .helperText(
+          TextStyler()
+              .fontWeight(FontWeight.w300)
+              .color(Colors.blueGrey.shade600),
+        )
+        .hintColor(Colors.blueGrey.shade500)
+        .shadow(
+          BoxShadowMix()
+              .blurRadius(1)
+              .color(Colors.black12)
+              .offset(x: 0, y: 1),
+        )
+        .border(
+          BoxBorderMix.all(BorderSideMix(color: Colors.grey.shade300)),
+        )
+        .onFocused(
+          TextFieldStyler().border(
+            BoxBorderMix.all(
+              BorderSideMix()
+                  .color(Colors.deepPurpleAccent)
+                  .width(3)
+                  .strokeAlign(BorderSide.strokeAlignCenter),
+            ),
+          ),
+        );
+  }
+}
+```
+</CodeGroup>
+
+## Fortal widgets
+
+The application-owned Fortal preset provides a themed widget for this component:
+
+<CodeGroup title="Fortal variants" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'ui/ui.dart';
+
+class FortalTextFieldExample extends StatefulWidget {
+  const FortalTextFieldExample({super.key});
+
+  @override
+  State<FortalTextFieldExample> createState() => _FortalTextFieldExampleState();
+}
+
+class _FortalTextFieldExampleState extends State<FortalTextFieldExample> {
+  final controller = TextEditingController();
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      spacing: 16,
+      children: [
+        FortalTextField.surface(
+          controller: controller,
+          label: 'Surface',
+          hintText: 'Neutral surface field',
+        ),
+        FortalTextField.soft(
+          controller: controller,
+          label: 'Soft',
+          hintText: 'Accent soft field',
+        ),
+      ],
+    );
+  }
+}
+```
+</CodeGroup>
+
+<Info>
+  See the [fortalTextFieldStyle source code](https://github.com/btwld/remix/blob/main/registry_source/lib/src/fortal/components/text_field.dart) for all available options.
+</Info>
+
+## Constructor
+<CodeGroup title="Constructor" defaultLanguage="dart">
+```dart
+import 'package:flutter/gestures.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:remix/remix.dart';
+
+RemixTextField remixTextFieldConstructor({
+  Key? key,
+  TextEditingController? controller,
+  FocusNode? focusNode,
+  String? label,
+  String? hintText,
+  String? helperText,
+  bool error = false,
+  TextInputType? keyboardType,
+  TextInputAction? textInputAction,
+  TextCapitalization textCapitalization = TextCapitalization.none,
+  TextDirection? textDirection,
+  bool obscureText = false,
+  bool enabled = true,
+  bool readOnly = false,
+  bool autofocus = false,
+  int? maxLines = 1,
+  int? minLines,
+  bool expands = false,
+  int? maxLength,
+  MaxLengthEnforcement? maxLengthEnforcement,
+  ValueChanged<String>? onChanged,
+  VoidCallback? onEditingComplete,
+  ValueChanged<String>? onSubmitted,
+  AppPrivateCommandCallback? onAppPrivateCommand,
+  List<TextInputFormatter>? inputFormatters,
+  bool? showCursor,
+  String obscuringCharacter = '•',
+  bool autocorrect = true,
+  bool enableSuggestions = true,
+  SmartDashesType? smartDashesType,
+  SmartQuotesType? smartQuotesType,
+  DragStartBehavior dragStartBehavior = DragStartBehavior.start,
+  bool enableInteractiveSelection = true,
+  TextSelectionControls? selectionControls,
+  GestureTapCallback? onTap,
+  TapRegionCallback? onTapOutside,
+  TapRegionUpCallback? onPressUpOutside,
+  bool onTapAlwaysCalled = false,
+  ScrollController? scrollController,
+  ScrollPhysics? scrollPhysics,
+  Iterable<String>? autofillHints,
+  ContentInsertionConfiguration? contentInsertionConfiguration,
+  Clip clipBehavior = Clip.hardEdge,
+  String? restorationId,
+  bool stylusHandwritingEnabled = true,
+  bool enableIMEPersonalizedLearning = true,
+  EditableTextContextMenuBuilder? contextMenuBuilder,
+  SpellCheckConfiguration? spellCheckConfiguration,
+  TextMagnifierConfiguration? magnifierConfiguration,
+  bool canRequestFocus = true,
+  bool? ignorePointers,
+  UndoHistoryController? undoController,
+  Object groupId = EditableText,
+  Widget? leading,
+  Widget? trailing,
+  String? semanticLabel,
+  String? semanticHint,
+  bool excludeSemantics = false,
+  TextFieldStyler style = const TextFieldStyler.create(),
+  TextFieldSpec? styleSpec,
+}) => throw UnimplementedError();
+```
+</CodeGroup>
+
+
+## Properties
+### Widget Properties
+
+#### `key` → `Key?`
+
+Optional. Controls how one widget replaces another widget in the tree.
+
+#### `controller` → `TextEditingController?`
+
+Optional. Controls the text being edited.
+
+#### `focusNode` → `FocusNode?`
+
+Optional. Defines the keyboard focus for this widget.
+
+#### `keyboardType` → `TextInputType?`
+
+Optional. The type of keyboard to use for editing the text.
+
+#### `textInputAction` → `TextInputAction?`
+
+Optional. The type of action button to use for the keyboard.
+
+#### `textCapitalization` → `TextCapitalization`
+
+Optional. Configures how the platform keyboard will select an uppercase or lowercase keyboard.
+
+#### `textDirection` → `TextDirection?`
+
+Optional. The directionality of the text.
+
+#### `readOnly` → `bool`
+
+Optional. Whether the text can be changed.
+
+#### `showCursor` → `bool?`
+
+Optional. Whether to show cursor.
+
+#### `autofocus` → `bool`
+
+Optional. Whether this text field should focus itself if nothing else is already focused.
+
+#### `obscuringCharacter` → `String`
+
+Optional. Character used for obscuring text if obscureText is true.
+
+#### `obscureText` → `bool`
+
+Optional. Whether to hide the text being edited.
+
+#### `autocorrect` → `bool`
+
+Optional. Whether to enable autocorrect.
+
+#### `enableSuggestions` → `bool`
+
+Optional. Whether to show input suggestions as the user types.
+
+#### `smartDashesType` → `SmartDashesType?`
+
+Optional. Configuration for smart dashes.
+
+#### `smartQuotesType` → `SmartQuotesType?`
+
+Optional. Configuration for smart quotes.
+
+#### `maxLines` → `int?`
+
+Optional. The maximum number of lines for the text to span.
+
+#### `minLines` → `int?`
+
+Optional. The minimum number of lines to occupy when the content spans fewer lines.
+
+#### `expands` → `bool`
+
+Optional. Whether this widget's height will be sized to fill its parent.
+
+#### `maxLength` → `int?`
+
+Optional. The maximum number of characters to allow in the text field.
+
+#### `maxLengthEnforcement` → `MaxLengthEnforcement?`
+
+Optional. How the maxLength limit should be enforced.
+
+#### `onChanged` → `ValueChanged<String>?`
+
+Optional. Called when the user initiates a change to the TextField's value.
+
+#### `onEditingComplete` → `VoidCallback?`
+
+Optional. Called when the user submits editable content.
+
+#### `onSubmitted` → `ValueChanged<String>?`
+
+Optional. Called when the user indicates that they are done editing the text in the field.
+
+#### `onAppPrivateCommand` → `AppPrivateCommandCallback?`
+
+Optional. This is used to receive a private command from the input method.
+
+#### `inputFormatters` → `List<TextInputFormatter>?`
+
+Optional. Optional input formatters.
+
+#### `enabled` → `bool`
+
+Optional. Whether the text field is enabled.
+
+#### `dragStartBehavior` → `DragStartBehavior`
+
+Optional. Defines how to handle drag start behavior.
+
+#### `enableInteractiveSelection` → `bool`
+
+Optional. Whether to enable user interface affordances for changing the text selection.
+
+#### `selectionControls` → `TextSelectionControls?`
+
+Optional. By default, `RemixTextField` and `RemixTextArea` draw selection
+handles in the platform's shape: a stem with a dot on iOS, with an invisible
+caret handle, and a teardrop on Android. macOS, Windows, Linux and desktop
+browsers get no touch handles, as in Flutter's own text fields. Pass your own
+controls to replace those handles.
+The underlying `NakedTextField` is headless and draws no handles unless you
+provide controls. The context menu is configured separately through
+`contextMenuBuilder`.
+
+Before the text-selection update, `NakedTextField` supplied Material or
+Cupertino handles. It now supplies no visible handles by default, while styled
+Remix fields supply Remix handles. Apps that used the raw field and need the
+previous native appearance should provide `selectionControls`.
+
+#### `onTap` → `GestureTapCallback?`
+
+Optional. Called when the text field is tapped.
+
+#### `onTapOutside` → `TapRegionCallback?`
+
+Optional. Called when the user taps outside of this text field.
+
+#### `onPressUpOutside` → `TapRegionUpCallback?`
+
+Optional. Called when tap up is detected outside of this text field.
+
+#### `onTapAlwaysCalled` → `bool`
+
+Optional. Whether onTap should be called for every tap.
+
+#### `scrollController` → `ScrollController?`
+
+Optional. The ScrollController to use when vertically scrolling the input.
+
+#### `scrollPhysics` → `ScrollPhysics?`
+
+Optional. The ScrollPhysics to use when vertically scrolling the input.
+
+#### `autofillHints` → `Iterable<String>?`
+
+Optional. A list of strings that helps the autofill service identify the type of this text input.
+
+#### `contentInsertionConfiguration` → `ContentInsertionConfiguration?`
+
+Optional. Configuration for content insertion.
+
+#### `clipBehavior` → `Clip`
+
+Optional. The content will be clipped (or not) according to this option.
+
+#### `restorationId` → `String?`
+
+Optional. Restoration ID to save and restore the state of the text field.
+
+#### `stylusHandwritingEnabled` → `bool`
+
+Optional. Whether stylus handwriting is enabled.
+
+#### `enableIMEPersonalizedLearning` → `bool`
+
+Optional. Whether to enable that the IME update personalized data.
+
+#### `contextMenuBuilder` → `EditableTextContextMenuBuilder?`
+
+Optional. A context menu builder for the text field. When omitted, Remix
+shows its own menu with the edits the field allows: Cut, Copy, Paste and
+Select All. Touch platforms show a row above the selection, and desktop
+platforms show a column at the pointer. System actions such as Look Up,
+Search Web and Share are left out; provide a builder to offer them or to match
+your design. The raw `NakedTextField` has no default menu.
+
+#### `spellCheckConfiguration` → `SpellCheckConfiguration?`
+
+Optional. Configuration for spell checking.
+
+#### `magnifierConfiguration` → `TextMagnifierConfiguration?`
+
+Optional. Configuration for text magnification. By default, iOS shows a pill
+outlined in the cursor color that does not zoom, and Android shows a rounded
+lens with a soft shadow that zooms 1.25x. Desktop platforms show no lens. Pass
+a custom configuration for a branded lens. The raw `NakedTextField` uses the
+unframed `NakedTextMagnifier` lens.
+
+If you use `CupertinoDynamicColor` for a cursor or for ambient cursor and
+selection colors in `DefaultSelectionStyle`, resolve each color with
+`resolveFrom(context)` before passing it to the field or inherited style. This
+preserves dark-mode and high-contrast colors.
+
+To restore Cupertino handles and magnification for one styled field while
+resolving ambient colors for the current context:
+
+```dart
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/widgets.dart';
+import 'package:remix/remix.dart';
+
+class NativeSelectionField extends StatelessWidget {
+  const NativeSelectionField({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    const cursor = CupertinoDynamicColor.withBrightnessAndContrast(
+      color: Color(0xFF1565C0),
+      darkColor: Color(0xFF90CAF9),
+      highContrastColor: Color(0xFF0D47A1),
+      darkHighContrastColor: Color(0xFFBBDEFB),
+    );
+    const selection = CupertinoDynamicColor.withBrightnessAndContrast(
+      color: Color(0x661565C0),
+      darkColor: Color(0x6690CAF9),
+      highContrastColor: Color(0x660D47A1),
+      darkHighContrastColor: Color(0x66BBDEFB),
+    );
+
+    return Builder(
+      builder: (context) => DefaultSelectionStyle(
+        cursorColor: cursor.resolveFrom(context),
+        selectionColor: selection.resolveFrom(context),
+        child: RemixTextField(
+          selectionControls: cupertinoTextSelectionHandleControls,
+          magnifierConfiguration: TextMagnifierConfiguration(
+            magnifierBuilder: (context, controller, info) =>
+                CupertinoTextMagnifier(
+                  controller: controller,
+                  magnifierInfo: info,
+                ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+```
+
+#### `canRequestFocus` → `bool`
+
+Optional. Whether this text field can request focus.
+
+#### `ignorePointers` → `bool?`
+
+Optional. Whether to ignore pointer events.
+
+#### `undoController` → `UndoHistoryController?`
+
+Optional. Undo controller for managing undo/redo operations.
+
+#### `groupId` → `Object`
+
+Optional. The group ID for the text field.
+
+#### `hintText` → `String?`
+
+Optional. Hint text to display when the text field is empty.
+
+#### `helperText` → `String?`
+
+Optional. Helper text to display below the text field.
+
+#### `label` → `String?`
+
+Optional. Label text to display above the text field.
+
+#### `error` → `bool`
+
+Optional. Whether the text field is in error state.
+
+#### `styleSpec` → `TextFieldSpec?`
+
+Optional. The style spec for the text field.
+
+#### `leading` → `Widget?`
+
+Optional. A widget to display at the leading edge of the text field.
+
+#### `trailing` → `Widget?`
+
+Optional. A widget to display at the trailing edge of the text field.
+
+#### `semanticLabel` → `String?`
+
+Optional. The semantic label for the text field.
+
+#### `semanticHint` → `String?`
+
+Optional. The semantic hint for the text field.
+
+#### `excludeSemantics` → `bool`
+
+Optional. Whether to exclude child semantics.
+
+#### `style` → `TextFieldStyler`
+
+Optional. The style configuration for the text field.
+
+
+### Style Methods
+
+The input anatomy is always a horizontal row. Forwarded container methods are
+the full `BoxStyler` surface, while generated `spacing` and
+`crossAxisAlignment` methods control that row directly. The row follows the
+ambient text direction; direction and main-axis controls are intentionally not
+part of its styling API. The separate `layout` styler wraps the label, input
+row, and helper text in a real Flex layout. It defaults to a vertical, min-size,
+start-aligned layout with 8 pixels of spacing, and its full Flex direction and
+alignment surface is honored.
+
+#### `color(Color value)`
+
+Sets the container color. Use `textColor` for editable text.
+
+#### `text(TextStyler value)`
+
+Sets editable text style using a TextStyler.
+
+#### `container(BoxStyler value)`
+
+Styles the box around the fixed input row.
+
+#### `layout(FlexBoxStyler value)`
+
+Styles the label/input/helper layout. Its full Flex direction, spacing, and
+alignment controls are supported.
+
+#### `borderRadius(BorderRadiusGeometryMix radius)`
+
+Sets border radius
+
+#### `padding(EdgeInsetsGeometryMix value)`
+
+Sets padding
+
+#### `border(BoxBorderMix value)`
+
+Sets border
+
+#### `width(double value)`
+
+Sets width
+
+#### `height(double value)`
+
+Sets height
+
+#### `cursorColor(Color value)`
+
+Sets cursor color
+
+#### `cursorWidth(double value)`
+
+Sets cursor width.
+
+#### `cursorHeight(double value)`
+
+Sets cursor height.
+
+#### `cursorRadius(Radius value)`
+
+Sets cursor radius.
+
+#### `cursorOpacityAnimates(bool value)`
+
+Controls whether cursor opacity animates.
+
+#### `selectionHeightStyle(BoxHeightStyle value)`
+
+Sets selection box height behavior.
+
+#### `selectionWidthStyle(BoxWidthStyle value)`
+
+Sets selection box width behavior.
+
+#### `scrollPadding(EdgeInsets value)`
+
+Sets the padding used when scrolling the field into view.
+
+#### `keyboardAppearance(Brightness value)`
+
+Sets the platform keyboard appearance.
+
+#### `hintColor(Color value)`
+
+Sets hint text color
+
+#### `hintText(TextStyler value)`
+
+Sets hint text style using a TextStyler.
+
+#### `margin(EdgeInsetsGeometryMix value)`
+
+Sets margin
+
+#### `spacing(double value)`
+
+Sets spacing between the leading widget, editor, and trailing widget.
+
+#### `crossAxisAlignment(CrossAxisAlignment value)`
+
+Aligns the editor and accessories on the input row's cross axis.
+`CrossAxisAlignment.baseline` uses `TextBaseline.alphabetic`.
+
+#### `decoration(DecorationMix value)`
+
+Sets decoration
+
+#### `alignment(Alignment value)`
+
+Sets container alignment
+
+#### `constraints(BoxConstraintsMix value)`
+
+Sets constraints
+
+#### `textAlign(TextAlign value)`
+
+Sets text alignment
+
+#### `helperText(TextStyler value)`
+
+Sets helper text
+
+#### `label(TextStyler value)`
+
+Sets label text
+
+#### `animate(AnimationConfig value)`
+
+Sets animation configuration.
+
+#### `variants(List<VariantStyle<TextFieldSpec>> value)`
+
+Sets style variants.
+
+#### `wrap(WidgetModifierConfig value)`
+
+Applies widget modifiers such as clipping, opacity, or scaling.
+
+#### `modifier(WidgetModifierConfig value)`
+
+Sets the widget modifier.
+
+#### `call({ ... })`
+
+Creates a RemixTextField widget with this style applied.
+
+#### `foregroundDecoration(DecorationMix value)`
+
+Sets a foreground decoration painted on top of the component.
+
+#### `transform(Matrix4 value, AlignmentGeometry alignment = Alignment.center)`
+
+Applies a matrix transformation to the component.
+
+#### `labelStyle(TextStyleMix value)`
+
+Sets label/text style using TextStyleMix directly
+
+#### `labelColor(Color value)`
+
+Sets label/text color
+
+#### `labelFontSize(double value)`
+
+Sets label/text font size
+
+#### `labelFontWeight(FontWeight value)`
+
+Sets label/text font weight
+
+#### `labelFontStyle(FontStyle value)`
+
+Sets label/text font style (italic/normal)
+
+#### `labelLetterSpacing(double value)`
+
+Sets label/text letter spacing
+
+#### `labelDecoration(TextDecoration value)`
+
+Sets label/text decoration (underline, strikethrough, etc.)
+
+#### `labelFontFamily(String value)`
+
+Sets label/text font family
+
+#### `labelHeight(double value)`
+
+Sets label/text line height
+
+#### `labelWordSpacing(double value)`
+
+Sets label/text word spacing
+
+#### `labelDecorationColor(Color value)`
+
+Sets label/text decoration color

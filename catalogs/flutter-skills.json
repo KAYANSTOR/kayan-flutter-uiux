@@ -1,0 +1,242 @@
+[
+  {
+    "id": "design-system",
+    "name": "نظام تصميم Flutter متماسك وقابل لإعادة الاستخدام",
+    "path": "skills/flutter/design-system/SKILL.md",
+    "purpose": "تأسيس لغة تصميم موحدة للتطبيق من الألوان والمسافات والأشكال والأنماط والمكونات. اربط كل قيمة برمز تصميم واضح، وافصل السلوك عن المظهر."
+  },
+  {
+    "id": "design-tokens",
+    "name": "رموز التصميم والألوان والمسافات والظلال",
+    "path": "skills/flutter/design-tokens/SKILL.md",
+    "purpose": "تحويل القيم المرئية إلى رموز مركزية بأسماء دلالية بدلاً من القيم المبعثرة."
+  },
+  {
+    "id": "typography",
+    "name": "الطباعة العربية واللاتينية في Flutter",
+    "path": "skills/flutter/typography/SKILL.md",
+    "purpose": "اختيار الخطوط والأوزان ومقاييس النص وتدرجات العناوين مع دعم صحيح للعربية والإنجليزية."
+  },
+  {
+    "id": "premium-ui",
+    "name": "واجهات Flutter عالية الصقل",
+    "path": "skills/flutter/premium-ui/SKILL.md",
+    "purpose": "رفع جودة الواجهة عبر التسلسل البصري والمساحات والمواد والتفاصيل دون التضحية بالوضوح أو الاستخدام."
+  },
+  {
+    "id": "responsive-layout",
+    "name": "تخطيطات Flutter المتجاوبة",
+    "path": "skills/flutter/responsive-layout/SKILL.md",
+    "purpose": "إنشاء تخطيط يراعي قيود المساحة واتجاه الجهاز وكثافة الشاشة بدلاً من افتراض قياس جهاز واحد."
+  },
+  {
+    "id": "dark-light-themes",
+    "name": "الثيم الفاتح والداكن",
+    "path": "skills/flutter/dark-light-themes/SKILL.md",
+    "purpose": "تنفيذ ثيمين متكاملين ومتسقين مع إعداد النظام أو اختيار المستخدم."
+  },
+  {
+    "id": "arabic-rtl",
+    "name": "دعم العربية وRTL",
+    "path": "skills/flutter/arabic-rtl/SKILL.md",
+    "purpose": "ضمان تجربة عربية أصلية تشمل اتجاه النص والتخطيط والأيقونات والتواريخ والاختصارات."
+  },
+  {
+    "id": "accessibility",
+    "name": "إمكانية الوصول لواجهات Flutter",
+    "path": "skills/flutter/accessibility/SKILL.md",
+    "purpose": "جعل الواجهة قابلة للاستخدام مع قارئات الشاشة والتنقل البديل وتكبير النص وتقليل الحركة."
+  },
+  {
+    "id": "premium-buttons",
+    "name": "أزرار احترافية وحالاتها",
+    "path": "skills/flutter/premium-buttons/SKILL.md",
+    "purpose": "تصميم أزرار قابلة لإعادة الاستخدام بوضوح هرمي وحالات ضغط وتعطيل وتحميل وتركيز."
+  },
+  {
+    "id": "advanced-cards",
+    "name": "بطاقات ومحتوى متقدم",
+    "path": "skills/flutter/advanced-cards/SKILL.md",
+    "purpose": "إنشاء بطاقات مرنة تعرض ملخصاً أو إجراءً مع حدود بصرية صحيحة وتدرج معلومات واضح."
+  },
+  {
+    "id": "animated-navigation",
+    "name": "تنقل سفلي وجانبي متحرك",
+    "path": "skills/flutter/animated-navigation/SKILL.md",
+    "purpose": "إنشاء تنقل واضح يدعم حالات الاختيار والحركة والعودة وRTL."
+  },
+  {
+    "id": "bottom-sheets",
+    "name": "النوافذ السفلية والسحب",
+    "path": "skills/flutter/bottom-sheets/SKILL.md",
+    "purpose": "بناء bottom sheets قابلة للسحب ومتجاوبة مع لوحة المفاتيح ومحتوى متعدد الخطوات."
+  },
+  {
+    "id": "dialogs-popovers",
+    "name": "الحوارات والنوافذ المنبثقة",
+    "path": "skills/flutter/dialogs-popovers/SKILL.md",
+    "purpose": "عرض القرارات والتنبيهات والاختيارات المؤقتة بأقل مقاطعة ممكنة."
+  },
+  {
+    "id": "forms-inputs",
+    "name": "النماذج وحقول الإدخال",
+    "path": "skills/flutter/forms-inputs/SKILL.md",
+    "purpose": "تصميم إدخال بيانات واضح مع تحقق ورسائل خطأ ومساعدة ودعم اتجاه النص."
+  },
+  {
+    "id": "premium-lists",
+    "name": "القوائم وعناصرها",
+    "path": "skills/flutter/premium-lists/SKILL.md",
+    "purpose": "إنشاء قوائم قابلة للقراءة والأداء مع تقسيم وبحث وفراغ وتحميل وحذف أو إجراءات."
+  },
+  {
+    "id": "dashboard-charts",
+    "name": "لوحات المعلومات والرسوم البيانية",
+    "path": "skills/flutter/dashboard-charts/SKILL.md",
+    "purpose": "عرض المؤشرات والاتجاهات والبيانات مع تفسير بصري قابل للفهم والوصول."
+  },
+  {
+    "id": "micro-interactions",
+    "name": "التفاعلات الدقيقة",
+    "path": "skills/flutter/micro-interactions/SKILL.md",
+    "purpose": "إضافة استجابات صغيرة تعزز فهم النتيجة والتفاعل دون تشتيت."
+  },
+  {
+    "id": "spring-physics",
+    "name": "الحركة الفيزيائية والنوابض",
+    "path": "skills/flutter/spring-physics/SKILL.md",
+    "purpose": "اختيار حركة نابضية طبيعية مع ضبط الكتلة والصلابة والتخميد وفق السياق."
+  },
+  {
+    "id": "page-transitions",
+    "name": "انتقالات الصفحات",
+    "path": "skills/flutter/page-transitions/SKILL.md",
+    "purpose": "تصميم انتقالات تنقل المستخدم مكانياً ومنطقياً بين الصفحات."
+  },
+  {
+    "id": "hero-animations",
+    "name": "Hero animations ومشاركة العناصر",
+    "path": "skills/flutter/hero-animations/SKILL.md",
+    "purpose": "ربط عنصر بصري بين الشاشات لإظهار استمرارية المحتوى."
+  },
+  {
+    "id": "gesture-animations",
+    "name": "الحركة المعتمدة على الإيماءات",
+    "path": "skills/flutter/gesture-animations/SKILL.md",
+    "purpose": "ربط السحب والضغط والتكبير بتغذية راجعة مفهومة وآمنة."
+  },
+  {
+    "id": "rive-integration",
+    "name": "تكامل Rive في Flutter",
+    "path": "skills/flutter/rive-integration/SKILL.md",
+    "purpose": "استخدام Rive للرسوم التفاعلية والآلات الحالة مع استراتيجية تحميل وأداء."
+  },
+  {
+    "id": "lottie-integration",
+    "name": "تكامل Lottie في Flutter",
+    "path": "skills/flutter/lottie-integration/SKILL.md",
+    "purpose": "تشغيل رسوم Lottie ضمن حدود حجم وأداء واضحة."
+  },
+  {
+    "id": "animated-icons",
+    "name": "الأيقونات المتحركة",
+    "path": "skills/flutter/animated-icons/SKILL.md",
+    "purpose": "استخدام أيقونات متحركة لإظهار حالة فعل أو نتيجة مع الحفاظ على قابلية القراءة."
+  },
+  {
+    "id": "liquid-glass",
+    "name": "تأثير الزجاج السائل",
+    "path": "skills/flutter/liquid-glass/SKILL.md",
+    "purpose": "استخدام الشفافية والانكسار والطمس بقدر يبرز الطبقات دون إضعاف النص أو الأداء."
+  },
+  {
+    "id": "gpu-shaders",
+    "name": "تأثيرات GPU Shaders",
+    "path": "skills/flutter/gpu-shaders/SKILL.md",
+    "purpose": "بناء تأثيرات shader مع ضبط الموارد والتوافق وإمكانية التعطيل."
+  },
+  {
+    "id": "mesh-gradients",
+    "name": "Mesh gradients",
+    "path": "skills/flutter/mesh-gradients/SKILL.md",
+    "purpose": "استخدام تدرجات متعددة النقاط لإثراء الخلفيات دون تشويش أو تكلفة غير مبررة."
+  },
+  {
+    "id": "particle-effects",
+    "name": "الجزيئات والمؤثرات",
+    "path": "skills/flutter/particle-effects/SKILL.md",
+    "purpose": "إضافة الجزيئات للاحتفال أو التوضيح دون تعطيل العمل الأساسي."
+  },
+  {
+    "id": "glow-shadows",
+    "name": "التوهج والظلال",
+    "path": "skills/flutter/glow-shadows/SKILL.md",
+    "purpose": "استخدام عمق بصري مضبوط يميز مستويات الواجهة ولا يقلل التباين."
+  },
+  {
+    "id": "custom-painter",
+    "name": "الرسم المخصص باستخدام CustomPainter",
+    "path": "skills/flutter/custom-painter/SKILL.md",
+    "purpose": "رسم مخططات وعناصر لا تلبيها Widgets القياسية بكفاءة."
+  },
+  {
+    "id": "3d-perspective",
+    "name": "منظور ثلاثي الأبعاد في الواجهات",
+    "path": "skills/flutter/3d-perspective/SKILL.md",
+    "purpose": "تطبيق منظور وتحويلات ثلاثية الأبعاد بشكل محدود وواضح."
+  },
+  {
+    "id": "scroll-effects",
+    "name": "تأثيرات التمرير",
+    "path": "skills/flutter/scroll-effects/SKILL.md",
+    "purpose": "تنسيق تغيرات الواجهة مع موضع التمرير دون كسر الإيماءات أو الوصول."
+  },
+  {
+    "id": "ai-assistant-ui",
+    "name": "واجهة مساعد الذكاء الاصطناعي",
+    "path": "skills/flutter/ai-assistant-ui/SKILL.md",
+    "purpose": "عرض حالات المحادثة والأدوات والمصادر والتوقف والأخطاء بوضوح وثقة."
+  },
+  {
+    "id": "floating-assistant",
+    "name": "المساعد العائم",
+    "path": "skills/flutter/floating-assistant/SKILL.md",
+    "purpose": "توفير نقطة دخول للمساعد العائم دون حجب عناصر المحتوى أو التنقل."
+  },
+  {
+    "id": "voice-visualization",
+    "name": "تصور الصوت والصوتيات",
+    "path": "skills/flutter/voice-visualization/SKILL.md",
+    "purpose": "إظهار الاستماع والتسجيل والتشغيل وحالة الميكروفون بصدق ووضوح."
+  },
+  {
+    "id": "streaming-text",
+    "name": "عرض النص المتدفق",
+    "path": "skills/flutter/streaming-text/SKILL.md",
+    "purpose": "عرض وصول النص المتدرج مع المحافظة على موضع القراءة وإتاحة التحكم."
+  },
+  {
+    "id": "loading-skeletons",
+    "name": "التحميل والهياكل المؤقتة",
+    "path": "skills/flutter/loading-skeletons/SKILL.md",
+    "purpose": "تصميم التحميل والهيكل المؤقت والفراغ والخطأ بما يعكس المحتوى المتوقع."
+  },
+  {
+    "id": "haptic-feedback",
+    "name": "الاهتزاز اللمسي",
+    "path": "skills/flutter/haptic-feedback/SKILL.md",
+    "purpose": "استخدام haptics كتغذية اختيارية في نقاط لها معنى."
+  },
+  {
+    "id": "rendering-performance",
+    "name": "أداء رسم Flutter",
+    "path": "skills/flutter/rendering-performance/SKILL.md",
+    "purpose": "التحقق من سلاسة الإطار والتمرير والحركة واستهلاك الموارد على أجهزة مستهدفة."
+  },
+  {
+    "id": "visual-golden-testing",
+    "name": "اختبارات Golden البصرية",
+    "path": "skills/flutter/visual-golden-testing/SKILL.md",
+    "purpose": "إنشاء اختبارات صورة مرجعية لمكونات Flutter عبر حالات الثيم والاتجاه والقياس."
+  }
+]

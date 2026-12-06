@@ -1,0 +1,446 @@
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  test_api 0.7.12 (0.7.14 available)
+Got dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Publishing flutter_animate_plus 5.1.0 to https://pub.dev:
+├── CHANGELOG.md (10 KB)
+├── LICENSE (1 KB)
+├── README.md (16 KB)
+├── analysis_options.yaml (<1 KB)
+├── doc
+│   ├── animate-presence.md (5 KB)
+│   ├── implicit-animation.md (3 KB)
+│   ├── initial-frame.md (2 KB)
+│   ├── issue-audit.md (34 KB)
+│   ├── media
+│   │   ├── adapters.gif (425 KB)
+│   │   ├── adapters.png (59 KB)
+│   │   ├── effects.gif (283 KB)
+│   │   ├── effects.png (112 KB)
+│   │   ├── overview.gif (432 KB)
+│   │   ├── overview.png (110 KB)
+│   │   ├── visual.gif (3 MB)
+│   │   └── visual.png (57 KB)
+│   ├── new-apis.md (5 KB)
+│   ├── playback-recipes.md (7 KB)
+│   ├── presets.md (6 KB)
+│   ├── release-validation.md (29 KB)
+│   ├── repeat-adapter.md (3 KB)
+│   ├── slivers.md (4 KB)
+│   ├── spring-adapter.md (4 KB)
+│   ├── startup-control.md (2 KB)
+│   ├── validation
+│   │   ├── analyze-3.47.2.txt (<1 KB)
+│   │   ├── android-3.47.2.txt (2 KB)
+│   │   ├── android-probe-3.47.2.txt (2 KB)
+│   │   ├── android-release-current-2026-09-10.txt (2 KB)
+│   │   ├── autoreview-2026-09-10.txt (<1 KB)
+│   │   ├── example-3.41.4.txt (<1 KB)
+│   │   ├── example-3.47.2.txt (<1 KB)
+│   │   ├── further-analyze-stable-2026-09-10.txt (<1 KB)
+│   │   ├── further-android-build-2026-09-10.txt (2 KB)
+│   │   ├── further-example-stable-2026-09-10.txt (4 KB)
+│   │   ├── further-minimum-example-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── further-minimum-example-test-2026-09-10.txt (5 KB)
+│   │   ├── further-minimum-package-test-2026-09-10.txt (32 KB)
+│   │   ├── further-minimum-root-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── further-package-stable-2026-09-10.txt (27 KB)
+│   │   ├── further-publish-dry-run-2026-09-10.txt (20 KB)
+│   │   ├── further-review-2026-09-10.txt (<1 KB)
+│   │   ├── further-ui-qa-2026-09-10.txt (1 KB)
+│   │   ├── further-web-build-2026-09-10.txt (<1 KB)
+│   │   ├── lifecycle-updated.txt (1 KB)
+│   │   ├── package-3.41.4.txt (7 KB)
+│   │   ├── package-3.47.2.txt (6 KB)
+│   │   ├── publish-2026-09-10.txt (15 KB)
+│   │   ├── publish-current-2026-09-10.txt (17 KB)
+│   │   ├── regressions-baseline.txt (30 KB)
+│   │   ├── regressions-updated.txt (2 KB)
+│   │   ├── scale-profile-2026-09-10.txt (1 KB)
+│   │   ├── slivers-android-build-2026-09-10.txt (2 KB)
+│   │   ├── slivers-final-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-final-example-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-full-example-2026-09-10.txt (3 KB)
+│   │   ├── slivers-full-package-2026-09-10.txt (20 KB)
+│   │   ├── slivers-min-effects-tests-2026-09-10.txt (2 KB)
+│   │   ├── slivers-min-example-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-min-recipe-tests-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-min-root-analyze-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-publish-2026-09-10.txt (18 KB)
+│   │   ├── slivers-review-2026-09-10.txt (<1 KB)
+│   │   ├── slivers-web-build-2026-09-10.txt (<1 KB)
+│   │   ├── web-3.47.2.txt (<1 KB)
+│   │   └── web-current-2026-09-10.txt (<1 KB)
+│   └── web-deployment.md (2 KB)
+├── example
+│   ├── README.md (4 KB)
+│   ├── analysis_options.yaml (1 KB)
+│   ├── android
+│   │   ├── app
+│   │   │   ├── build.gradle.kts (1 KB)
+│   │   │   └── src
+│   │   │       ├── debug
+│   │   │       │   └── AndroidManifest.xml (<1 KB)
+│   │   │       ├── main
+│   │   │       │   ├── AndroidManifest.xml (2 KB)
+│   │   │       │   ├── kotlin
+│   │   │       │   │   └── com
+│   │   │       │   │       └── example
+│   │   │       │   │           └── example
+│   │   │       │   │               └── MainActivity.kt (<1 KB)
+│   │   │       │   └── res
+│   │   │       │       ├── drawable
+│   │   │       │       │   └── launch_background.xml (<1 KB)
+│   │   │       │       ├── drawable-v21
+│   │   │       │       │   └── launch_background.xml (<1 KB)
+│   │   │       │       ├── mipmap-hdpi
+│   │   │       │       │   └── ic_launcher.png (<1 KB)
+│   │   │       │       ├── mipmap-mdpi
+│   │   │       │       │   └── ic_launcher.png (<1 KB)
+│   │   │       │       ├── mipmap-xhdpi
+│   │   │       │       │   └── ic_launcher.png (<1 KB)
+│   │   │       │       ├── mipmap-xxhdpi
+│   │   │       │       │   └── ic_launcher.png (1 KB)
+│   │   │       │       ├── mipmap-xxxhdpi
+│   │   │       │       │   └── ic_launcher.png (1 KB)
+│   │   │       │       ├── values
+│   │   │       │       │   └── styles.xml (<1 KB)
+│   │   │       │       └── values-night
+│   │   │       │           └── styles.xml (<1 KB)
+│   │   │       └── profile
+│   │   │           └── AndroidManifest.xml (<1 KB)
+│   │   ├── build.gradle.kts (<1 KB)
+│   │   ├── gradle
+│   │   │   └── wrapper
+│   │   │       └── gradle-wrapper.properties (<1 KB)
+│   │   ├── gradle.properties (<1 KB)
+│   │   └── settings.gradle.kts (<1 KB)
+│   ├── assets
+│   │   └── shaders
+│   │       └── shader.frag (<1 KB)
+│   ├── ios
+│   │   ├── Flutter
+│   │   │   ├── AppFrameworkInfo.plist (<1 KB)
+│   │   │   ├── Debug.xcconfig (<1 KB)
+│   │   │   └── Release.xcconfig (<1 KB)
+│   │   ├── Podfile (1 KB)
+│   │   ├── Runner
+│   │   │   ├── AppDelegate.swift (<1 KB)
+│   │   │   ├── Assets.xcassets
+│   │   │   │   ├── AppIcon.appiconset
+│   │   │   │   │   ├── Contents.json (2 KB)
+│   │   │   │   │   ├── <email-redacted> (10 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (1 KB)
+│   │   │   │   │   ├── <email-redacted> (<1 KB)
+│   │   │   │   │   ├── <email-redacted> (1 KB)
+│   │   │   │   │   └── <email-redacted> (1 KB)
+│   │   │   │   └── LaunchImage.imageset
+│   │   │   │       ├── Contents.json (<1 KB)
+│   │   │   │       ├── LaunchImage.png (<1 KB)
+│   │   │   │       ├── <email-redacted> (<1 KB)
+│   │   │   │       ├── <email-redacted> (<1 KB)
+│   │   │   │       └── README.md (<1 KB)
+│   │   │   ├── Base.lproj
+│   │   │   │   ├── LaunchScreen.storyboard (2 KB)
+│   │   │   │   └── Main.storyboard (1 KB)
+│   │   │   ├── Info.plist (2 KB)
+│   │   │   ├── Runner-Bridging-Header.h (<1 KB)
+│   │   │   └── SceneDelegate.swift (<1 KB)
+│   │   ├── Runner.xcodeproj
+│   │   │   ├── project.pbxproj (23 KB)
+│   │   │   ├── project.xcworkspace
+│   │   │   │   ├── contents.xcworkspacedata (<1 KB)
+│   │   │   │   └── xcshareddata
+│   │   │   │       ├── IDEWorkspaceChecks.plist (<1 KB)
+│   │   │   │       └── WorkspaceSettings.xcsettings (<1 KB)
+│   │   │   └── xcshareddata
+│   │   │       └── xcschemes
+│   │   │           └── Runner.xcscheme (3 KB)
+│   │   ├── Runner.xcworkspace
+│   │   │   ├── contents.xcworkspacedata (<1 KB)
+│   │   │   └── xcshareddata
+│   │   │       ├── IDEWorkspaceChecks.plist (<1 KB)
+│   │   │       └── WorkspaceSettings.xcsettings (<1 KB)
+│   │   └── RunnerTests
+│   │       └── RunnerTests.swift (<1 KB)
+│   ├── lib
+│   │   ├── about_page.dart (6 KB)
+│   │   ├── code_sample.dart (1 KB)
+│   │   ├── demo_playback.dart (3 KB)
+│   │   ├── examples
+│   │   │   ├── adapter_view.dart (5 KB)
+│   │   │   ├── everything_view.dart (22 KB)
+│   │   │   ├── info_view.dart (6 KB)
+│   │   │   ├── playground_view.dart (1 KB)
+│   │   │   └── visual_view.dart (1 KB)
+│   │   ├── main.dart (9 KB)
+│   │   └── recipes
+│   │       ├── advanced_playback_demo.dart (6 KB)
+│   │       ├── implicit_demo.dart (5 KB)
+│   │       ├── playback_recipes.dart (7 KB)
+│   │       ├── repeat_demo.dart (3 KB)
+│   │       ├── sliver_demo.dart (5 KB)
+│   │       └── visibility_demo.dart (4 KB)
+│   ├── linux
+│   │   ├── CMakeLists.txt (4 KB)
+│   │   ├── flutter
+│   │   │   ├── CMakeLists.txt (2 KB)
+│   │   │   ├── generated_plugin_registrant.cc (<1 KB)
+│   │   │   ├── generated_plugin_registrant.h (<1 KB)
+│   │   │   └── generated_plugins.cmake (<1 KB)
+│   │   └── runner
+│   │       ├── CMakeLists.txt (<1 KB)
+│   │       ├── main.cc (<1 KB)
+│   │       ├── my_application.cc (5 KB)
+│   │       └── my_application.h (<1 KB)
+│   ├── macos
+│   │   ├── Flutter
+│   │   │   ├── Flutter-Debug.xcconfig (<1 KB)
+│   │   │   ├── Flutter-Release.xcconfig (<1 KB)
+│   │   │   └── GeneratedPluginRegistrant.swift (<1 KB)
+│   │   ├── Podfile (1 KB)
+│   │   ├── Runner
+│   │   │   ├── AppDelegate.swift (<1 KB)
+│   │   │   ├── Assets.xcassets
+│   │   │   │   └── AppIcon.appiconset
+│   │   │   │       ├── Contents.json (1 KB)
+│   │   │   │       ├── app_icon_1024.png (100 KB)
+│   │   │   │       ├── app_icon_128.png (5 KB)
+│   │   │   │       ├── app_icon_16.png (<1 KB)
+│   │   │   │       ├── app_icon_256.png (13 KB)
+│   │   │   │       ├── app_icon_32.png (1 KB)
+│   │   │   │       ├── app_icon_512.png (35 KB)
+│   │   │   │       └── app_icon_64.png (2 KB)
+│   │   │   ├── Base.lproj
+│   │   │   │   └── MainMenu.xib (23 KB)
+│   │   │   ├── Configs
+│   │   │   │   ├── AppInfo.xcconfig (<1 KB)
+│   │   │   │   ├── Debug.xcconfig (<1 KB)
+│   │   │   │   ├── Release.xcconfig (<1 KB)
+│   │   │   │   └── Warnings.xcconfig (<1 KB)
+│   │   │   ├── DebugProfile.entitlements (<1 KB)
+│   │   │   ├── Info.plist (1 KB)
+│   │   │   ├── MainFlutterWindow.swift (<1 KB)
+│   │   │   └── Release.entitlements (<1 KB)
+│   │   ├── Runner.xcodeproj
+│   │   │   ├── project.pbxproj (25 KB)
+│   │   │   ├── project.xcworkspace
+│   │   │   │   └── xcshareddata
+│   │   │   │       └── IDEWorkspaceChecks.plist (<1 KB)
+│   │   │   └── xcshareddata
+│   │   │       └── xcschemes
+│   │   │           └── Runner.xcscheme (3 KB)
+│   │   ├── Runner.xcworkspace
+│   │   │   ├── contents.xcworkspacedata (<1 KB)
+│   │   │   └── xcshareddata
+│   │   │       └── IDEWorkspaceChecks.plist (<1 KB)
+│   │   └── RunnerTests
+│   │       └── RunnerTests.swift (<1 KB)
+│   ├── pubspec.yaml (3 KB)
+│   ├── test
+│   │   ├── about_page_test.dart (6 KB)
+│   │   ├── advanced_playback_demo_test.dart (2 KB)
+│   │   ├── example_test.dart (3 KB)
+│   │   ├── exploration_test.dart (7 KB)
+│   │   ├── implicit_recipe_test.dart (2 KB)
+│   │   ├── playback_recipes_test.dart (11 KB)
+│   │   ├── repeat_demo_test.dart (2 KB)
+│   │   ├── sliver_recipe_test.dart (4 KB)
+│   │   └── visibility_recipe_test.dart (2 KB)
+│   ├── tool
+│   │   ├── capture_media.dart (4 KB)
+│   │   ├── delay_frame_probe.dart (3 KB)
+│   │   ├── device_render_probe.dart (5 KB)
+│   │   ├── scale_profile_probe.dart (4 KB)
+│   │   └── web_baseline_probe.dart (<1 KB)
+│   ├── web
+│   │   ├── _headers (<1 KB)
+│   │   ├── favicon.png (<1 KB)
+│   │   ├── icons
+│   │   │   ├── Icon-192.png (5 KB)
+│   │   │   ├── Icon-512.png (8 KB)
+│   │   │   ├── Icon-maskable-192.png (5 KB)
+│   │   │   └── Icon-maskable-512.png (20 KB)
+│   │   ├── index.html (2 KB)
+│   │   └── manifest.json (<1 KB)
+│   ├── windows
+│   │   ├── CMakeLists.txt (4 KB)
+│   │   ├── flutter
+│   │   │   ├── CMakeLists.txt (3 KB)
+│   │   │   ├── generated_plugin_registrant.cc (<1 KB)
+│   │   │   ├── generated_plugin_registrant.h (<1 KB)
+│   │   │   └── generated_plugins.cmake (<1 KB)
+│   │   └── runner
+│   │       ├── CMakeLists.txt (1 KB)
+│   │       ├── Runner.rc (2 KB)
+│   │       ├── flutter_window.cpp (2 KB)
+│   │       ├── flutter_window.h (<1 KB)
+│   │       ├── main.cpp (1 KB)
+│   │       ├── resource.h (<1 KB)
+│   │       ├── resources
+│   │       │   └── app_icon.ico (32 KB)
+│   │       ├── runner.exe.manifest (<1 KB)
+│   │       ├── utils.cpp (1 KB)
+│   │       ├── utils.h (<1 KB)
+│   │       ├── win32_window.cpp (8 KB)
+│   │       └── win32_window.h (3 KB)
+│   └── wrangler.toml (<1 KB)
+├── lib
+│   ├── flutter_animate.dart (<1 KB)
+│   ├── flutter_animate_plus.dart (<1 KB)
+│   └── src
+│       ├── adapters
+│       │   ├── adapter.dart (3 KB)
+│       │   ├── adapters.dart (<1 KB)
+│       │   ├── animation_adapter.dart (1 KB)
+│       │   ├── change_notifier_adapter.dart (1 KB)
+│       │   ├── repeat_adapter.dart (5 KB)
+│       │   ├── scroll_adapter.dart (4 KB)
+│       │   ├── spring_adapter.dart (8 KB)
+│       │   ├── value_adapter.dart (<1 KB)
+│       │   └── value_notifier_adapter.dart (1 KB)
+│       ├── animate.dart (22 KB)
+│       ├── animate_defaults.dart (2 KB)
+│       ├── animate_list.dart (4 KB)
+│       ├── animate_presence.dart (7 KB)
+│       ├── effect_list.dart (<1 KB)
+│       ├── effects
+│       │   ├── align_effect.dart (1 KB)
+│       │   ├── blur_effect.dart (4 KB)
+│       │   ├── box_shadow_effect.dart (2 KB)
+│       │   ├── callback_effect.dart (5 KB)
+│       │   ├── color_effect.dart (2 KB)
+│       │   ├── crossfade_effect.dart (1 KB)
+│       │   ├── custom_effect.dart (2 KB)
+│       │   ├── effect.dart (5 KB)
+│       │   ├── effect_listener.dart (1 KB)
+│       │   ├── effects.dart (<1 KB)
+│       │   ├── elevation_effect.dart (2 KB)
+│       │   ├── fade_effect.dart (2 KB)
+│       │   ├── flip_effect.dart (4 KB)
+│       │   ├── follow_path_effect.dart (3 KB)
+│       │   ├── listen_effect.dart (3 KB)
+│       │   ├── move_effect.dart (3 KB)
+│       │   ├── preset_effects.dart (29 KB)
+│       │   ├── rotate_effect.dart (2 KB)
+│       │   ├── saturate_effect.dart (2 KB)
+│       │   ├── scale_effect.dart (5 KB)
+│       │   ├── shader_effect.dart (6 KB)
+│       │   ├── shake_effect.dart (3 KB)
+│       │   ├── shimmer_effect.dart (5 KB)
+│       │   ├── size_effect.dart (5 KB)
+│       │   ├── slide_effect.dart (3 KB)
+│       │   ├── sliver_fade_effect.dart (2 KB)
+│       │   ├── sliver_move_effect.dart (5 KB)
+│       │   ├── swap_effect.dart (2 KB)
+│       │   ├── then_effect.dart (1 KB)
+│       │   ├── tint_effect.dart (3 KB)
+│       │   ├── toggle_effect.dart (1 KB)
+│       │   └── visibility_effect.dart (2 KB)
+│       ├── extensions
+│       │   ├── animation_controller_loop_extensions.dart (1 KB)
+│       │   ├── extensions.dart (<1 KB)
+│       │   ├── num_duration_extensions.dart (<1 KB)
+│       │   └── offset_copy_with_extensions.dart (<1 KB)
+│       ├── flutter_animate.dart (4 KB)
+│       ├── implicit_animate.dart (8 KB)
+│       └── warn.dart (<1 KB)
+├── pubspec.yaml (<1 KB)
+└── test
+    ├── adapters_test.dart (3 KB)
+    ├── animate_defaults_test.dart (7 KB)
+    ├── animate_list_test.dart (1 KB)
+    ├── animate_presence_test.dart (18 KB)
+    ├── animation_adapter_test.dart (2 KB)
+    ├── core_test.dart (2 KB)
+    ├── effect_animation_lifecycle_test.dart (1 KB)
+    ├── effect_builder_dependencies_test.dart (1 KB)
+    ├── effect_subscription_test.dart (1 KB)
+    ├── effects
+    │   ├── align_test.dart (<1 KB)
+    │   ├── blur_test.dart (1 KB)
+    │   ├── box_shadow_test.dart (1 KB)
+    │   ├── callback_test.dart (<1 KB)
+    │   ├── color_test.dart (<1 KB)
+    │   ├── crossfade_test.dart (1 KB)
+    │   ├── custom_test.dart (<1 KB)
+    │   ├── effect_test.dart (<1 KB)
+    │   ├── elevation_test.dart (<1 KB)
+    │   ├── fade_test.dart (<1 KB)
+    │   ├── flip_test.dart (1 KB)
+    │   ├── folow_path_test.dart (<1 KB)
+    │   ├── listen_test.dart (<1 KB)
+    │   ├── move_test.dart (1 KB)
+    │   ├── rotate_test.dart (<1 KB)
+    │   ├── saturate_test.dart (1 KB)
+    │   ├── scale_test.dart (2 KB)
+    │   ├── shake_test.dart (1 KB)
+    │   ├── shimmer_test.dart (<1 KB)
+    │   ├── slide_test.dart (1 KB)
+    │   ├── swap_test.dart (1 KB)
+    │   ├── then_test.dart (1 KB)
+    │   ├── tint_test.dart (1 KB)
+    │   ├── toggle_test.dart (1 KB)
+    │   └── visibility_test.dart (2 KB)
+    ├── extensions_test.dart (<1 KB)
+    ├── implicit_animate_test.dart (17 KB)
+    ├── init_playback_test.dart (8 KB)
+    ├── initial_frame_test.dart (6 KB)
+    ├── lifecycle_test.dart (7 KB)
+    ├── playback_issues_test.dart (5 KB)
+    ├── preset_effects_test.dart (18 KB)
+    ├── repeat_adapter_test.dart (11 KB)
+    ├── reverse_curve_test.dart (8 KB)
+    ├── scroll_anchor_test.dart (2 KB)
+    ├── scroll_unbounded_test.dart (2 KB)
+    ├── size_effect_test.dart (6 KB)
+    ├── sliver_effects_test.dart (20 KB)
+    ├── spring_adapter_test.dart (16 KB)
+    ├── tester_extensions.dart (1 KB)
+    ├── value_notifier_transform_test.dart (3 KB)
+    └── zero_delay_test.dart (2 KB)
+
+Total compressed archive size: 4 MB.
+Validating package...
+Package validation found the following potential issue:
+* 62 checked-in files are modified in git.
+  
+  Usually you want to publish from a clean git state.
+  
+  Consider committing these files or reverting the changes.
+  
+  Modified files:
+  
+  CHANGELOG.md
+  README.md
+  analysis_options.yaml
+  example/README.md
+  example/analysis_options.yaml
+  example/android/gradle.properties
+  example/ios/Flutter/Debug.xcconfig
+  example/ios/Flutter/Release.xcconfig
+  example/lib/examples/adapter_view.dart
+  example/lib/examples/everything_view.dart
+  ...
+  
+  Run `git status` for more information.
+  
+The server may enforce additional checks.
+
+Package has 1 warning.
+Failed to update packages.

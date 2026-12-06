@@ -1,0 +1,93 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/effects.dart';
+import '../theme/tokens.dart';
+
+part 'segmented_control.g.dart';
+
+/// The application's SegmentedControl recipe.
+///
+/// One control in parts: a recessed `muted` track with the chosen segment
+/// lifted onto it, drawn like the filled tab list so the two read as a family.
+/// It takes no variant; a second look would be a toggle group.
+///
+/// `item` is the default every `RemixSegmentedControlItem` resolves against, so
+/// one recipe styles the track and its segments.
+@MixWidget(target: RemixSegmentedControl.new)
+SegmentedControlStyler {{valuePrefix}}SegmentedControlStyle({
+  SegmentedControlStyler style = const SegmentedControlStyler.create(),
+}) {
+  return SegmentedControlStyler()
+      .color({{typePrefix}}Tokens.muted())
+      .borderRadius(.all({{typePrefix}}Tokens.radiusLg()))
+      .padding(.all(_trackInset))
+      .mainAxisSize(.min)
+      .spacing(0)
+      .item(
+        // 60% `foreground`, or `mutedForeground` in the dark theme: the
+        // unchosen tab's color, 4.5:1 on the track.
+        _content(
+              {{valuePrefix}}ByBrightness(
+                light: {{valuePrefix}}Tint({{typePrefix}}Tokens.foreground, 0.6),
+                dark: {{typePrefix}}Tokens.mutedForeground,
+              )(),
+            )
+            .color(_transparent)
+            // The track's 36px less the inset on both sides, so it lands on
+            // the height of the button and field beside it.
+            .minHeight({{typePrefix}}Tokens.controlMd - 2 * _trackInset)
+            .padding(
+              .symmetric(
+                horizontal: {{typePrefix}}Tokens.s2,
+                vertical: {{typePrefix}}Tokens.s1,
+              ),
+            )
+            .spacing({{typePrefix}}Tokens.s1_5)
+            .borderRadius(.all({{typePrefix}}Tokens.radiusMd()))
+            // Holds the outline space the chosen segment paints.
+            .border(.color(_transparent).width({{typePrefix}}Tokens.strokeHairline))
+            .label(
+              .style({{typePrefix}}Tokens.textSm.mix()).fontWeight(FontWeight.w500),
+            )
+            .icon(.size({{typePrefix}}Tokens.icon))
+            .onHovered(_content({{typePrefix}}Tokens.foreground()))
+            .onSelected(
+              _content({{typePrefix}}Tokens.foreground())
+                  // The page color, or `input` at 30% in the dark theme.
+                  .color(
+                    {{valuePrefix}}ByBrightness(
+                      light: {{typePrefix}}Tokens.background,
+                      dark: {{valuePrefix}}Tint({{typePrefix}}Tokens.input, 0.3),
+                    )(),
+                  )
+                  // No outline in the light theme, `input` in the dark one.
+                  .border(
+                    .color({{valuePrefix}}Tint({{typePrefix}}Tokens.input, 0, dark: 1)()),
+                  )
+                  // In the effects layer: the dark fill is translucent, and a
+                  // decoration shadow would show through it.
+                  .containerEffects(.behindContent({{typePrefix}}Shadow.sm.effects)),
+            )
+            .onFocusVisible(.containerEffects({{valuePrefix}}FocusRing()))
+            // Declared last so it wins over every other state fragment.
+            .onDisabled(
+              SegmentedControlItemStyler()
+                  .containerEffects(.outline(.style(.none)))
+                  .wrap(.opacity({{typePrefix}}Tokens.disabledOpacity)),
+            ),
+      )
+      .merge(style);
+}
+
+/// Gap between the track edge and its segments.
+const _trackInset = 3.0;
+
+const _transparent = Color(0x00000000);
+
+/// One content color for the label and the icons.
+SegmentedControlItemStyler _content(Color foreground) =>
+    SegmentedControlItemStyler()
+        .label(.color(foreground))
+        .icon(.color(foreground));

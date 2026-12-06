@@ -1,0 +1,54 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading <checkout>/example/test/repeat_demo_test.dart
+00:00 +0: <checkout>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:01 +1: <checkout>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:01 +2: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +3: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +4: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +5: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +6: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +7: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +8: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +9: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +10: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +11: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +12: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +13: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +14: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +15: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:02 +16: <checkout>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:03 +17: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:03 +18: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:03 +19: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:03 +20: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +21: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +22: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +23: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +24: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +25: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +26: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:04 +27: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:05 +28: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:05 +29: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:05 +30: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:05 +31: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:05 +32: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:05 +33: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:05 +34: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:05 +35: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:05 +36: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:05 +37: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:06 +38: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:06 +39: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:06 +40: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:06 +41: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:07 +42: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:07 +43: <checkout>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:07 +44: <checkout>/example/test/exploration_test.dart: overview opens playback recipes
+00:07 +45: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(390.0, 844.0)
+00:07 +46: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:07 +47: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:08 +48: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:08 +49: <checkout>/example/test/exploration_test.dart: overview shortcuts navigate to their demo
+00:08 +50: <checkout>/example/test/exploration_test.dart: all sections support large text at phone width
+00:10 +51: All tests passed!

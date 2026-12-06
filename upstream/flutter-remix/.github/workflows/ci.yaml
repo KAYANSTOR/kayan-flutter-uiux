@@ -1,0 +1,265 @@
+name: CI
+
+# The verification work is defined by the `ci` script in the root pubspec, and
+# each of its steps runs below as its own job. They are independent, so running
+# them in parallel reduces elapsed time to the slowest job -- which is what
+# took this pipeline from ~20 minutes to roughly the length of `open-code`.
+# Runner usage still adds together across every parallel job.
+#
+# Jobs are sized by cost, not by theme: `checks` bundles the contract checkers
+# that together take seconds, while each open-code preset gets a job of its own
+# because installing every registry item takes 15 to 25 minutes, far longer
+# than anything else here.
+#
+# The workflow restates the `ci` steps instead of deriving them, which is the
+# one hazard of this layout: a step added to `ci` but not wired in here would
+# never run, and would look green because nothing reports a job that does not
+# exist. tool/check_ci_coverage.dart fails on that drift and runs inside the
+# `checks` job.
+#
+# Pull requests use exactly opened, synchronize, reopened, and ready_for_review.
+# ready_for_review is what starts the real run after a draft is marked ready.
+# Heavy jobs skip on a draft, and GitHub counts a skip as success, so branch
+# protection would already be green. `Contract checks` therefore runs and fails
+# while the pull request is a draft, and passes only after ready_for_review
+# runs it again. Path skips are job-level (`.github/path-filters.yml`); a
+# workflow-level paths filter would leave this required check pending.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: pr-${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  changes:
+    name: Detect changed paths
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    outputs:
+      # Exactly one of these steps runs. `||` keeps the value that step wrote.
+      run_heavy: ${{ steps.on-push.outputs.run_heavy || steps.on-draft.outputs.run_heavy || steps.on-ready.outputs.run_heavy }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft == false
+      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        id: filter
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft == false
+        with:
+          predicate-quantifier: some-with-excludes
+          filters: .github/path-filters.yml
+          token: ${{ github.token }}
+      - id: on-push
+        if: github.event_name != 'pull_request'
+        run: echo "run_heavy=true" >> "$GITHUB_OUTPUT"
+      - id: on-draft
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft == true
+        run: echo "run_heavy=false" >> "$GITHUB_OUTPUT"
+      - id: on-ready
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft == false
+        env:
+          CODE_CHANGED: ${{ steps.filter.outputs.code }}
+        run: |
+          set -euo pipefail
+          case "$CODE_CHANGED" in
+            true|false) echo "run_heavy=$CODE_CHANGED" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Unexpected code filter result: $CODE_CHANGED" >&2; exit 1 ;;
+          esac
+
+  checks:
+    timeout-minutes: 15
+    name: Contract checks
+    # Fail on the small runner while the PR is a draft. The job still reports
+    # under this name, so a skipped heavy job cannot satisfy branch protection.
+    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.draft == true && 'ubuntu-slim' || 'ubuntu-latest' }}
+    steps:
+      - name: Fail draft pull requests
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft == true
+        run: |
+          echo "::error::Draft pull request. Mark it ready for review to run required checks."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - uses: invertase/github-action-dart-analyzer@v1
+        with:
+          fatal-infos: false
+      - run: dart run melos run ci:checks
+
+  codegen:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 20
+    name: Generated source drift
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify pinned Fortal color source
+        working-directory: registry_source/tool/fortal_palettes/radix
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run check
+      - run: dart run melos run ci:codegen
+
+  flutter-tests:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 30
+    name: Flutter package tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - run: dart run melos run ci:flutter
+      - name: Upload golden failure images
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-failures
+          path: apps/**/test/failures/*.png
+          if-no-files-found: ignore
+          retention-days: 7
+
+  cli-tests:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 30
+    name: CLI tests and consumer mirrors
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - run: dart run melos run ci:cli
+
+  # Each preset installs every registry item into a throwaway consumer app, and
+  # none reads another's output. Sequentially they dominated the old run; as a
+  # matrix they cost the slowest preset. `fail-fast: false` so a break in one
+  # preset still reports the others rather than masking them.
+  open-code:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 45
+    name: Open-code consumers (${{ matrix.preset }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: [vanilla, fortal, heroui]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - run: dart run melos run ci:open-code:${{ matrix.preset }}
+
+  open-code-icons:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 30
+    name: Open-code icon libraries
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-workspace
+      - run: dart run melos run ci:open-code:icons
+
+  cli-windows:
+    # Paused to limit GitHub Actions usage.
+    if: ${{ false }}
+    name: Verify the CLI with the Windows Flutter SDK
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.0'
+          cache: true
+      - name: Resolve the standalone CLI package
+        working-directory: packages/remix_cli
+        run: |
+          Set-Content -Path pubspec_overrides.yaml -Value 'resolution:'
+          dart pub get
+      - name: Verify real SDK execution and source preservation
+        working-directory: packages/remix_cli
+        run: dart test test/installer_sdk_test.dart
+
+  # The icon font and its Dart API are generated from tool/icons/manifest.yaml
+  # and the Vector UI masters in design/icons. The job keeps the id `icons`,
+  # and so the check name it has always reported.
+  icons:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 30
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Flutter renders every glyph in the last step.
+      - uses: ./.github/actions/setup-workspace
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9
+        with:
+          version: "0.11.24"
+          python-version: "3.13"
+          enable-cache: true
+          cache-dependency-glob: packages/remix_ui_icons/tool/icons/uv.lock
+      - name: Test the icon generator
+        run: uv run --frozen --project packages/remix_ui_icons/tool/icons python -m unittest discover -s packages/remix_ui_icons/tool/icons -p 'test_*.py'
+      - name: Regenerate the icon artifacts and fail on drift
+        run: |
+          uv run --frozen --project packages/remix_ui_icons/tool/icons python packages/remix_ui_icons/tool/icons/generate.py
+          git diff --exit-code -- packages/remix_ui_icons
+      # The lock is append-only, which a single checkout cannot show: compare
+      # it with the lock this change starts from.
+      - name: Fetch the codepoint lock this change starts from
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && github.base_ref || github.event.before }}
+        run: |
+          lock=packages/remix_ui_icons/tool/icons/codepoints.lock.json
+          if git fetch --depth=1 origin "$BASE" && git show "FETCH_HEAD:$lock" > "$RUNNER_TEMP/base-lock.json"; then
+            echo "REMIX_ICONS_BASE_LOCK=$RUNNER_TEMP/base-lock.json" >> "$GITHUB_ENV"
+          else
+            echo "$BASE has no codepoint lock yet; checking this one alone."
+          fi
+      - name: Verify the lock, generated Dart, glyph rasters, API, and Flutter rendering
+        run: |
+          args=(--flutter flutter)
+          if [ -n "${REMIX_ICONS_BASE_LOCK:-}" ]; then args+=(--base-lock "$REMIX_ICONS_BASE_LOCK"); fi
+          uv run --frozen --project packages/remix_ui_icons/tool/icons python packages/remix_ui_icons/tool/icons/check.py "${args[@]}"
+
+  # A release build must keep only the glyphs an app refers to, on the oldest
+  # Flutter the package supports and on current stable. The tree shaker
+  # changes between releases (ConstFinder today, record_use on master).
+  icons-tree-shake:
+    needs: changes
+    if: needs.changes.outputs.run_heavy == 'true'
+    timeout-minutes: 30
+    name: Icon tree shaking (Flutter ${{ matrix.flutter }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flutter: ['3.41.0', stable]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ matrix.flutter != 'stable' && matrix.flutter || '' }}
+          channel: stable
+          cache: true
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9
+        with:
+          version: "0.11.24"
+          python-version: "3.13"
+          enable-cache: true
+          cache-dependency-glob: packages/remix_ui_icons/tool/icons/uv.lock
+      - name: Build a release web app and inspect the shipped font
+        run: uv run --frozen --project packages/remix_ui_icons/tool/icons python packages/remix_ui_icons/tool/icons/tree_shake.py --flutter flutter
+

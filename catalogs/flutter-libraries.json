@@ -1,0 +1,603 @@
+{
+  "title": "كتالوج كامل لكل الموارد المسماة في التقرير",
+  "source": "reports/REPORT_ORIGINAL_AR.txt",
+  "resource_count": 71,
+  "resources": [
+    {
+      "name": "Flutter Agent Plugins",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات وإضافات الوكلاء الرسمية من فريق Flutter",
+      "url": "https://github.com/flutter/agent-plugins",
+      "inclusion_status": "snapshot:upstream/flutter-agent-plugins"
+    },
+    {
+      "name": "Dart Skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات لغة Dart؛ مذكورة ضمن مجموعة المصادر الرسمية",
+      "url": "https://github.com/flutter/agent-plugins/tree/main/skills/dart",
+      "inclusion_status": "included-in:upstream/flutter-agent-plugins"
+    },
+    {
+      "name": "thienqo/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات Flutter تشمل التصميم والتأثيرات والحركة وتحويل Figma",
+      "url": "https://github.com/thienqo/flutter-skills",
+      "inclusion_status": "snapshot:upstream/thienqo-flutter-skills"
+    },
+    {
+      "name": "ariaramin/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات Rive والتصميم والأداء وأنظمة التصميم",
+      "url": "https://github.com/ariaramin/flutter-skills",
+      "inclusion_status": "snapshot:upstream/community-skills/ariaramin__flutter-skills; MIT"
+    },
+    {
+      "name": "ChunkyTofu Flutter Skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات صقل الواجهات وتحسين التصميم؛ لم يحدد التقرير رابط المستودع",
+      "url": null,
+      "inclusion_status": "link-not-specified-in-report"
+    },
+    {
+      "name": "alisheraxmedov/flutter-skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مجموعة مهارات متخصصة في تطوير Flutter",
+      "url": "https://github.com/alisheraxmedov/flutter-skills",
+      "inclusion_status": "snapshot:upstream/community-skills/alisheraxmedov__flutter-skills; MIT"
+    },
+    {
+      "name": "zakariaf/Flutter-Skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات التصميم المتجاوب وRTL والمعمارية والاختبارات",
+      "url": "https://github.com/zakariaf/Flutter-Skills",
+      "inclusion_status": "snapshot:upstream/community-skills/zakariaf__flutter-skills; MIT"
+    },
+    {
+      "name": "gen2-eslam/flutter_skills",
+      "category": "مهارات ومستودعات Skills",
+      "description": "مهارات تصميم الواجهات والهندسة البرمجية",
+      "url": "https://github.com/gen2-eslam/flutter_skills",
+      "inclusion_status": "link-only-license-unconfirmed"
+    },
+    {
+      "name": "Forui",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "مكونات Flutter عصرية مستوحاة من shadcn/ui",
+      "url": "https://forui.dev/",
+      "inclusion_status": "snapshot:upstream/forui"
+    },
+    {
+      "name": "Mix",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "تنسيق وأنظمة تصميم Flutter قابلة للتخصيص",
+      "url": "https://pub.dev/packages/mix",
+      "inclusion_status": "snapshot:upstream/flutter-mix"
+    },
+    {
+      "name": "Remix",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "مكونات Remix ومكتبة Naked UI",
+      "url": "https://fluttermix.com/remix/docs/",
+      "inclusion_status": "snapshot:upstream/flutter-remix"
+    },
+    {
+      "name": "Naked UI",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "سلوك مكونات Flutter بلا فرض مظهر بصري",
+      "url": "https://pub.dev/packages/naked_ui",
+      "inclusion_status": "included-in:upstream/flutter-remix/packages/naked_ui"
+    },
+    {
+      "name": "shadcn_flutter",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "مكونات Flutter للهواتف وأجهزة الكمبيوتر",
+      "url": "https://pub.dev/packages/shadcn_flutter",
+      "inclusion_status": "snapshot:upstream/pub-packages/shadcn_flutter-0.0.55; BSD-3-Clause (verified from LICENSE)",
+      "downloaded_version": "0.0.55",
+      "archive_sha256": "da1cb2f93176f62f1e869e38f2ff944d1af0a24ddf7fc8f02f7ef3066f397886",
+      "archive_url": "https://pub.dev/api/archives/shadcn_flutter-0.0.55.tar.gz"
+    },
+    {
+      "name": "GetWidget",
+      "category": "مكونات الواجهات وأنظمة التصميم",
+      "description": "مكتبة أزرار وبطاقات ونماذج وقوائم وتنقل",
+      "url": "https://github.com/ionicfirebaseapp/getwidget",
+      "inclusion_status": "link-catalog"
+    },
+    {
+      "name": "Flutter Animate",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "تأثيرات متسلسلة وتحريك عناصر وShaders",
+      "url": "https://pub.dev/packages/flutter_animate",
+      "inclusion_status": "snapshot:upstream/flutter-animate"
+    },
+    {
+      "name": "Rive Flutter Runtime",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "رسوم وشخصيات وحالات تفاعلية",
+      "url": "https://github.com/rive-app/rive-flutter",
+      "inclusion_status": "snapshot:upstream/rive-flutter"
+    },
+    {
+      "name": "Lottie",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "تشغيل رسوم مصممة باستخدام After Effects",
+      "url": "https://pub.dev/packages/lottie",
+      "inclusion_status": "snapshot:upstream/pub-packages/lottie-3.8.2; MIT",
+      "downloaded_version": "3.8.2",
+      "archive_sha256": "3ce005da56c2ce38b97d2fe8ca812627d12aae3d13bb611f735c4a506cdf46b9",
+      "archive_url": "https://pub.dev/api/archives/lottie-3.8.2.tar.gz"
+    },
+    {
+      "name": "Animations — Flutter الرسمي",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "انتقالات الصفحات والعناصر وفق Material Motion",
+      "url": "https://pub.dev/packages/animations",
+      "inclusion_status": "snapshot:upstream/pub-packages/animations-3.0.0; BSD-3-Clause (verified from LICENSE)",
+      "downloaded_version": "3.0.0",
+      "archive_sha256": "5ec868ffa78851e6f3f32e9377b780c7ae2087a5523d8b5e6df59bd8287ac5dd",
+      "archive_url": "https://pub.dev/api/archives/animations-3.0.0.tar.gz"
+    },
+    {
+      "name": "Motor",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "حركة فيزيائية ونوابض وسلاسل حركية",
+      "url": "https://pub.dev/packages/motor",
+      "inclusion_status": "snapshot:upstream/pub-packages/motor-1.1.0; MIT",
+      "downloaded_version": "1.1.0",
+      "archive_sha256": "cbd49f21b00e568c2b1a55f134ed803614a107782f4fea7769693bca32940c58",
+      "archive_url": "https://pub.dev/api/archives/motor-1.1.0.tar.gz"
+    },
+    {
+      "name": "Flutter Physics",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "حركة مرنة تحاكي الجاذبية والنوابض",
+      "url": "https://pub.dev/packages/flutter_physics",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_physics-0.2.3; MIT",
+      "downloaded_version": "0.2.3",
+      "archive_sha256": "4793098e1cb0dbf5652aeb53c149ccac2a5b4710d36f2c967daaf598e65b6a43",
+      "archive_url": "https://pub.dev/api/archives/flutter_physics-0.2.3.tar.gz"
+    },
+    {
+      "name": "Fluid Motions",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "حركة تصريحية مستوحاة من Framer Motion",
+      "url": "https://pub.dev/packages/fluid_motions",
+      "inclusion_status": "snapshot:upstream/pub-packages/fluid_motions-0.0.5; MIT",
+      "downloaded_version": "0.0.5",
+      "archive_sha256": "891900f407cbb7a02a8ed8ee78741b62fe2d883fdddc759df552b8f6ee3738b3",
+      "archive_url": "https://pub.dev/api/archives/fluid_motions-0.0.5.tar.gz"
+    },
+    {
+      "name": "Flutter Animate Plus",
+      "category": "محركات الأنيميشن والحركة",
+      "description": "حركة مرتبطة بالتمرير وانتقالات وخروج العناصر",
+      "url": "https://pub.dev/packages/flutter_animate_plus",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_animate_plus-5.1.0; BSD-3-Clause",
+      "downloaded_version": "5.1.0",
+      "archive_sha256": "1a88ab4de148b2797f72c79887f06c3f7ed70466c8c2c836a3fc0a0eac9e2e38",
+      "archive_url": "https://pub.dev/api/archives/flutter_animate_plus-5.1.0.tar.gz"
+    },
+    {
+      "name": "Liquid Glass Renderer",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "انكسار الضوء والشفافية والزجاج السائل",
+      "url": "https://pub.dev/packages/liquid_glass_renderer",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3; Apache-2.0",
+      "downloaded_version": "1.0.0-dev.3",
+      "archive_sha256": "a7597021a821bef6d7d883e132ed01fa09c6b1770239220058e94d6020954c3a",
+      "archive_url": "https://pub.dev/api/archives/liquid_glass_renderer-1.0.0-dev.3.tar.gz"
+    },
+    {
+      "name": "Mesh",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "تدرجات لونية متعددة النقاط ومتحركة",
+      "url": "https://pub.dev/packages/mesh",
+      "inclusion_status": "snapshot:upstream/pub-packages/mesh-0.5.3; MPL-2.0",
+      "downloaded_version": "0.5.3",
+      "archive_sha256": "2396c5d6b143c0d5056c1e11a10665a04646d51f85c232d0e2740effe50e15ab",
+      "archive_url": "https://pub.dev/api/archives/mesh-0.5.3.tar.gz"
+    },
+    {
+      "name": "Generative Shader UI",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "تأثيرات GPU وجزيئات وموجات بصرية",
+      "url": "https://pub.dev/packages/generative_shader_ui",
+      "inclusion_status": "snapshot:upstream/generative-shader-ui"
+    },
+    {
+      "name": "Flutter Shader Kit",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "زجاج مموج وضباب وطي البطاقات وانتقالات",
+      "url": "https://pub.dev/packages/flutter_shader_kit",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_shader_kit-0.1.1; MIT",
+      "downloaded_version": "0.1.1",
+      "archive_sha256": "4aafa493ea2a1a1b38a9e957dfc9fac15267b6770cba34e37edd4f67010010ca",
+      "archive_url": "https://pub.dev/api/archives/flutter_shader_kit-0.1.1.tar.gz"
+    },
+    {
+      "name": "Liquid Glass Toolkit",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "أشرطة تنقل وأزرار وعناصر تحكم زجاجية",
+      "url": "https://pub.dev/packages/liquid_glass_toolkit",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_toolkit-1.0.0; MIT",
+      "downloaded_version": "1.0.0",
+      "archive_sha256": "8559d77c872089dcec806b71dec44fb0cb8fa01c52e56fbaec3af8ebda160faf",
+      "archive_url": "https://pub.dev/api/archives/liquid_glass_toolkit-1.0.0.tar.gz"
+    },
+    {
+      "name": "Rive Interactive Characters",
+      "category": "التأثيرات البصرية المتقدمة",
+      "description": "رسوم وشخصيات تستجيب للمس وحالات التفكير والانتظار",
+      "url": "https://github.com/rive-app/rive-flutter",
+      "inclusion_status": "snapshot:upstream/rive-flutter"
+    },
+    {
+      "name": "Flutter Micro Interactions",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "تفاعلات ومكونات واجهات AI مثل ThinkingOrb وStreamingText",
+      "url": "https://pub.dev/packages/flutter_micro_interactions",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_micro_interactions-0.3.2; MIT",
+      "downloaded_version": "0.3.2",
+      "archive_sha256": "40ee692e564ca44d91453c5c66159be1b54b46f2dcc224f1a869a213332759b9",
+      "archive_url": "https://pub.dev/api/archives/flutter_micro_interactions-0.3.2.tar.gz"
+    },
+    {
+      "name": "Transition Lab",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "انتقالات مستوحاة من تطبيقات معروفة",
+      "url": "https://pub.dev/packages/transition_lab",
+      "inclusion_status": "snapshot:upstream/pub-packages/transition_lab-0.3.0; MIT",
+      "downloaded_version": "0.3.0",
+      "archive_sha256": "86a82cd018a25eb9c47df564f3555b12dd7ac13e18121303b702b98e2e48f24b",
+      "archive_url": "https://pub.dev/api/archives/transition_lab-0.3.0.tar.gz"
+    },
+    {
+      "name": "Skeletonizer",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "تأثير تحميل مبني على الواجهة نفسها",
+      "url": "https://pub.dev/packages/skeletonizer",
+      "inclusion_status": "snapshot:upstream/pub-packages/skeletonizer-3.0.0; MIT",
+      "downloaded_version": "3.0.0",
+      "archive_sha256": "f67c2ce8a3fedea63d885afe61a136f3adb59f2c28faa6e79102a5280973c64f",
+      "archive_url": "https://pub.dev/api/archives/skeletonizer-3.0.0.tar.gz"
+    },
+    {
+      "name": "Smooth Sheets",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "نوافذ سفلية سلسة قابلة للسحب",
+      "url": "https://pub.dev/packages/smooth_sheets",
+      "inclusion_status": "snapshot:upstream/pub-packages/smooth_sheets-1.4.0; MIT",
+      "downloaded_version": "1.4.0",
+      "archive_sha256": "cdaf11bddac1e756a33bd5b5317fa0548cd6344ed2243d1541ac23b9ad1efd43",
+      "archive_url": "https://pub.dev/api/archives/smooth_sheets-1.4.0.tar.gz"
+    },
+    {
+      "name": "Wolt Modal Sheet",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "نوافذ متعددة الصفحات ومتجاوبة",
+      "url": "https://pub.dev/packages/wolt_modal_sheet",
+      "inclusion_status": "snapshot:upstream/pub-packages/wolt_modal_sheet-0.12.0; MIT",
+      "downloaded_version": "0.12.0",
+      "archive_sha256": "70bbe760958ddcca4042698c2668cc3489dfe556c9fbf50ebc480cb74256e5ac",
+      "archive_url": "https://pub.dev/api/archives/wolt_modal_sheet-0.12.0.tar.gz"
+    },
+    {
+      "name": "Toastification",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "إشعارات منبثقة",
+      "url": "https://pub.dev/packages/toastification",
+      "inclusion_status": "snapshot:upstream/pub-packages/toastification-3.2.2; BSD-3-Clause",
+      "downloaded_version": "3.2.2",
+      "archive_sha256": "e06b82a66dffb866af2923cc04012f52ae96ec50ab9215efa07be8d6ec6486fb",
+      "archive_url": "https://pub.dev/api/archives/toastification-3.2.2.tar.gz"
+    },
+    {
+      "name": "Snacktoast",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "إشعارات متحركة",
+      "url": "https://pub.dev/packages/snacktoast",
+      "inclusion_status": "snapshot:upstream/pub-packages/snacktoast-0.1.0; MIT",
+      "downloaded_version": "0.1.0",
+      "archive_sha256": "9812ef78da9bc93baa87e43a497a000266c76aa402b60fd36568b099191d20e2",
+      "archive_url": "https://pub.dev/api/archives/snacktoast-0.1.0.tar.gz"
+    },
+    {
+      "name": "Flutter Slidable",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "إجراءات تفاعلية عند سحب العناصر",
+      "url": "https://pub.dev/packages/flutter_slidable",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_slidable-5.2.0; MIT",
+      "downloaded_version": "5.2.0",
+      "archive_sha256": "373a94a50169bc4732267539af312b3cc6c5ab5b5b240364163255ff4c9a8adc",
+      "archive_url": "https://pub.dev/api/archives/flutter_slidable-5.2.0.tar.gz"
+    },
+    {
+      "name": "Fluid Side Menu",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "قائمة جانبية بحركة سائلة",
+      "url": "https://pub.dev/packages/fluid_side_menu",
+      "inclusion_status": "snapshot:upstream/pub-packages/fluid_side_menu-1.1.0; BSD-3-Clause",
+      "downloaded_version": "1.1.0",
+      "archive_sha256": "6731c1a738916402f46222d036c76612075c149b05cfb5babe2f55a3e1a5a965",
+      "archive_url": "https://pub.dev/api/archives/fluid_side_menu-1.1.0.tar.gz"
+    },
+    {
+      "name": "Flare Bottom Bar",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "شريط تنقل زجاجي متحرك",
+      "url": "https://pub.dev/packages/flare_bottom_bar",
+      "inclusion_status": "snapshot:upstream/pub-packages/flare_bottom_bar-1.0.0; MIT",
+      "downloaded_version": "1.0.0",
+      "archive_sha256": "53fbb8d8274d4bf44634d713de86423b13c62dcb31fb0bc9ecb5ca8ec11910ee",
+      "archive_url": "https://pub.dev/api/archives/flare_bottom_bar-1.0.0.tar.gz"
+    },
+    {
+      "name": "Liquid Glass Bottom Nav",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "شريط تنقل زجاجي يدعم RTL",
+      "url": "https://pub.dev/packages/liquid_glass_bottom_nav",
+      "inclusion_status": "snapshot:upstream/pub-packages/liquid_glass_bottom_nav-0.0.14; MIT",
+      "downloaded_version": "0.0.14",
+      "archive_sha256": "8ec32b9928e619c537a4c86bfb6d144c045bb24ff9609bcee04793adaae6611f",
+      "archive_url": "https://pub.dev/api/archives/liquid_glass_bottom_nav-0.0.14.tar.gz"
+    },
+    {
+      "name": "Flutter Confetti",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "تأثيرات احتفال عند نجاح العمليات",
+      "url": "https://pub.dev/packages/confetti",
+      "inclusion_status": "snapshot:upstream/pub-packages/confetti-0.8.0; MIT",
+      "downloaded_version": "0.8.0",
+      "archive_sha256": "79376a99648efbc3f23582f5784ced0fe239922bd1a0fb41f582051eba750751",
+      "archive_url": "https://pub.dev/api/archives/confetti-0.8.0.tar.gz"
+    },
+    {
+      "name": "FL Chart",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "رسوم بيانية تفاعلية",
+      "url": "https://pub.dev/packages/fl_chart",
+      "inclusion_status": "snapshot:upstream/pub-packages/fl_chart-1.3.2; MIT",
+      "downloaded_version": "1.3.2",
+      "archive_sha256": "19e4b58179f77b0858ddb9f2db321394e466cba7b2b918b0af7abd79754a1de9",
+      "archive_url": "https://pub.dev/api/archives/fl_chart-1.3.2.tar.gz"
+    },
+    {
+      "name": "Portal Labs",
+      "category": "التفاصيل الصغيرة والتفاعلات",
+      "description": "عدادات وأزرار ومؤشرات خطوات متحركة",
+      "url": "https://pub.dev/packages/portal",
+      "inclusion_status": "snapshot:upstream/pub-packages/portal-1.0.0+3; Apache-2.0",
+      "downloaded_version": "1.0.0+3",
+      "archive_sha256": "a5494a81b9c21a0d83e501bbdce85f59a06f97901913f5b6a305c03bd244644f",
+      "archive_url": "https://pub.dev/api/archives/portal-1.0.0%2B3.tar.gz"
+    },
+    {
+      "name": "Flutter Lucide Animated",
+      "category": "الأيقونات والرسوم",
+      "description": "أكثر من 375 أيقونة متحركة",
+      "url": "https://pub.dev/packages/flutter_lucide_animated",
+      "inclusion_status": "snapshot:upstream/pub-packages/flutter_lucide_animated-0.0.4; MIT",
+      "downloaded_version": "0.0.4",
+      "archive_sha256": "fa27f8289befe5a2028dc1aa2ec825a9db29d1c691650749a637291cfa92d6a4",
+      "archive_url": "https://pub.dev/api/archives/flutter_lucide_animated-0.0.4.tar.gz"
+    },
+    {
+      "name": "Phosphor Flutter",
+      "category": "الأيقونات والرسوم",
+      "description": "أيقونات بأنماط وسماكات متعددة",
+      "url": "https://pub.dev/packages/phosphor_flutter",
+      "inclusion_status": "snapshot:upstream/pub-packages/phosphor_flutter-2.1.0; MIT",
+      "downloaded_version": "2.1.0",
+      "archive_sha256": "8a14f238f28a0b54842c5a4dc20676598dd4811fcba284ed828bd5a262c11fde",
+      "archive_url": "https://pub.dev/api/archives/phosphor_flutter-2.1.0.tar.gz"
+    },
+    {
+      "name": "Rive Animated Icons",
+      "category": "الأيقونات والرسوم",
+      "description": "أيقونات تفاعلية باستخدام Rive",
+      "url": "https://pub.dev/packages/rive_animated_icon",
+      "inclusion_status": "snapshot:upstream/pub-packages/rive_animated_icon-2.1.1; MIT",
+      "downloaded_version": "2.1.1",
+      "archive_sha256": "ca703cf1dc77c8dc8466182d303d1654e484e45979f8d992155a8381241be498",
+      "archive_url": "https://pub.dev/api/archives/rive_animated_icon-2.1.1.tar.gz"
+    },
+    {
+      "name": "LottieFiles",
+      "category": "الأيقونات والرسوم",
+      "description": "مصدر رسوم وأيقونات وأنيميشن جاهزة",
+      "url": "https://lottiefiles.com/",
+      "inclusion_status": "reference-only; asset-specific rights"
+    },
+    {
+      "name": "Not Static Icons",
+      "category": "الأيقونات والرسوم",
+      "description": "أيقونات متحركة/حزم أيقونات",
+      "url": "https://pub.dev/packages/not_static_icons",
+      "inclusion_status": "snapshot:upstream/pub-packages/not_static_icons-0.54.0; MIT",
+      "downloaded_version": "0.54.0",
+      "archive_sha256": "153102cf0a11534c643d9cbbd0ba09ef82877b2bdb1e5e16b24612ddca5c3a81",
+      "archive_url": "https://pub.dev/api/archives/not_static_icons-0.54.0.tar.gz"
+    },
+    {
+      "name": "Iconoir",
+      "category": "الأيقونات والرسوم",
+      "description": "مكتبة أيقونات",
+      "url": "https://iconoir.com/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Lucide",
+      "category": "الأيقونات والرسوم",
+      "description": "مكتبة أيقونات",
+      "url": "https://lucide.dev/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "FlutterFX",
+      "category": "مستودعات ومعارض كود Flutter",
+      "description": "مكونات وتأثيرات Flutter مع معاينات",
+      "url": "https://github.com/flutterfx/flutterfx_widgets",
+      "inclusion_status": "link-only-license-unverified"
+    },
+    {
+      "name": "Wonderous",
+      "category": "مستودعات ومعارض كود Flutter",
+      "description": "تطبيق Flutter استعراضي بتفاعلات سينمائية",
+      "url": "https://github.com/gskinnerTeam/flutter-wonderous-app",
+      "inclusion_status": "snapshot:upstream/wonderous"
+    },
+    {
+      "name": "Flutter Vignettes",
+      "category": "مستودعات ومعارض كود Flutter",
+      "description": "تجارب حركة وجزيئات وسحب ورسم",
+      "url": "https://github.com/gskinnerTeam/flutter_vignettes",
+      "inclusion_status": "snapshot:upstream/flutter-vignettes"
+    },
+    {
+      "name": "Flutter Animations Gallery",
+      "category": "مستودعات ومعارض كود Flutter",
+      "description": "أمثلة عملية للرسوم والرسم المخصص",
+      "url": "https://github.com/bizz84/flutter_animations_gallery",
+      "inclusion_status": "link-catalog"
+    },
+    {
+      "name": "Flutter Gems",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "مكتبات Flutter حسب الوظيفة",
+      "url": "https://fluttergems.dev/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Awesome Flutter",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "موسوعة مكتبات وأدوات ومشاريع",
+      "url": "https://github.com/Solido/awesome-flutter",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Awesome Open Source Flutter Apps",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "تطبيقات Flutter مفتوحة المصدر",
+      "url": "https://github.com/tortuvshin/open-source-flutter-apps",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Flutter Trends",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "متابعة شعبية المكتبات ونشاط التطوير",
+      "url": "https://fluttertrends.dev/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "BiDev",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "أمثلة واجهات Flutter مفتوحة المصدر",
+      "url": "https://bidev.dev/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Flutter Samples",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "أمثلة فريق Flutter الرسمي",
+      "url": "https://github.com/flutter/samples",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Skills.sh",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "فهرس مهارات وكلاء البرمجة",
+      "url": "https://skills.sh/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Rive Community",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "رسوم وشخصيات وأنيميشن تفاعلي",
+      "url": "https://rive.app/community/",
+      "inclusion_status": "reference-only; asset-specific rights"
+    },
+    {
+      "name": "Mobbin",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "تصميمات وتجارب استخدام تطبيقات تجارية",
+      "url": "https://mobbin.com/",
+      "inclusion_status": "reference-only; commercial content"
+    },
+    {
+      "name": "Material Design",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "معايير التصميم والتفاعل",
+      "url": "https://m3.material.io/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Apple HIG",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "معايير تصميم تطبيقات Apple",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/",
+      "inclusion_status": "reference-only"
+    },
+    {
+      "name": "Figma Community",
+      "category": "مواقع وموسوعات مرجعية",
+      "description": "أنظمة تصميم ومكونات وأفكار بصرية",
+      "url": "https://www.figma.com/community",
+      "inclusion_status": "reference-only; community asset-specific rights"
+    },
+    {
+      "name": "Widgetbook",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "معرض تفاعلي لمكونات التطبيق",
+      "url": "https://pub.dev/packages/widgetbook",
+      "inclusion_status": "snapshot:upstream/pub-packages/widgetbook-3.25.0; MIT",
+      "downloaded_version": "3.25.0",
+      "archive_sha256": "88b10102d294d0bec64ca294c81f15b1a620ce66df950067ff8f89274f1c95e8",
+      "archive_url": "https://pub.dev/api/archives/widgetbook-3.25.0.tar.gz"
+    },
+    {
+      "name": "Alchemist",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "اختبارات Golden البصرية",
+      "url": "https://pub.dev/packages/alchemist",
+      "inclusion_status": "snapshot:upstream/pub-packages/alchemist-0.15.0; Apache-2.0",
+      "downloaded_version": "0.15.0",
+      "archive_sha256": "a83a511d731671c7f50623ce0dc70b4d6d3588bd8375243fc7978546c1556776",
+      "archive_url": "https://pub.dev/api/archives/alchemist-0.15.0.tar.gz"
+    },
+    {
+      "name": "Flex Color Scheme",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "بناء الثيمات والألوان",
+      "url": "https://pub.dev/packages/flex_color_scheme",
+      "inclusion_status": "snapshot:upstream/pub-packages/flex_color_scheme-9.0.0; BSD-3-Clause",
+      "downloaded_version": "9.0.0",
+      "archive_sha256": "77973145524ae7aab669cd1debe4971f4ec256771b205f3da1ac33f147df5f79",
+      "archive_url": "https://pub.dev/api/archives/flex_color_scheme-9.0.0.tar.gz"
+    },
+    {
+      "name": "Flutter DevTools",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "تحليل أداء الواجهات والحركات",
+      "url": "https://docs.flutter.dev/tools/devtools",
+      "inclusion_status": "reference-only; Flutter SDK tool"
+    },
+    {
+      "name": "Accessibility Tools",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "اكتشاف مشكلات إمكانية الوصول",
+      "url": "https://docs.flutter.dev/ui/accessibility",
+      "inclusion_status": "reference-only; umbrella category in report"
+    },
+    {
+      "name": "Patrol",
+      "category": "أدوات ضمان الجودة البصرية",
+      "description": "اختبار تفاعلات التطبيق",
+      "url": "https://pub.dev/packages/patrol",
+      "inclusion_status": "snapshot:upstream/pub-packages/patrol-4.12.0; Apache-2.0",
+      "downloaded_version": "4.12.0",
+      "archive_sha256": "502271abc5499663e38ba8f51da00d252f723fd3df1bf512dddf1b2626b1411a",
+      "archive_url": "https://pub.dev/api/archives/patrol-4.12.0.tar.gz"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+00:00 +0: loading <minimum-checkout>/example/test/repeat_demo_test.dart
+00:00 +0: <minimum-checkout>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:00 +1: <minimum-checkout>/example/test/repeat_demo_test.dart: reduced motion stays still and disables playback at narrow width
+00:00 +2: loading <minimum-checkout>/example/test/playback_recipes_test.dart
+00:00 +2: <minimum-checkout>/example/test/playback_recipes_test.dart: initially hidden presence disposes before being shown
+00:00 +3: <minimum-checkout>/example/test/playback_recipes_test.dart: entry waits 500ms; exit retains the child until its 300ms fade completes
+00:00 +4: <minimum-checkout>/example/test/playback_recipes_test.dart: interruption cancels pending entry and continues from current opacity
+00:00 +5: <minimum-checkout>/example/test/playback_recipes_test.dart: disposing cancels delayed entry and exit timers
+00:00 +6: <minimum-checkout>/example/test/playback_recipes_test.dart: spring retargets within effect bounds and disposes while active
+00:00 +7: <minimum-checkout>/example/test/playback_recipes_test.dart: implicit selection retargets without jumping
+00:00 +8: <minimum-checkout>/example/test/playback_recipes_test.dart: onInit can decide to play without returning a boolean
+00:00 +9: <minimum-checkout>/example/test/playback_recipes_test.dart: single fade reverses to visible instead of composing opacity layers
+00:00 +10: <minimum-checkout>/example/test/playback_recipes_test.dart: zero shimmer padding preserves exact 86px layout
+00:00 +11: <minimum-checkout>/example/test/playback_recipes_test.dart: idle shimmer has no scheduled frames during pause and cancels on dispose
+00:00 +12: <minimum-checkout>/example/test/playback_recipes_test.dart: entry delay and retained exit are neither interactive nor semantic
+00:00 +13: loading <minimum-checkout>/example/test/visibility_recipe_test.dart
+00:01 +13: <minimum-checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:01 +14: <minimum-checkout>/example/test/visibility_recipe_test.dart: reduced motion renders static visible content
+00:01 +15: loading <minimum-checkout>/example/test/sliver_recipe_test.dart
+00:01 +15: <minimum-checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:02 +16: <minimum-checkout>/example/test/sliver_recipe_test.dart: sections enter visibly and footer scrolls at Size(320.0, 640.0)
+00:02 +17: <minimum-checkout>/example/test/sliver_recipe_test.dart: sections enter visibly and footer scrolls at Size(390.0, 844.0)
+00:02 +18: <minimum-checkout>/example/test/sliver_recipe_test.dart: replay returns to the top and restarts both sections
+00:02 +19: <minimum-checkout>/example/test/sliver_recipe_test.dart: reduced motion leaves both sections static and replay disabled
+00:02 +20: loading <minimum-checkout>/example/test/example_test.dart
+00:02 +20: <minimum-checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:03 +21: <minimum-checkout>/example/test/example_test.dart: adapter value survives a parent rebuild
+00:03 +22: <minimum-checkout>/example/test/example_test.dart: catalog supports narrow constraints
+00:03 +23: <minimum-checkout>/example/test/example_test.dart: all demos fit 320.0 by 640.0
+00:03 +24: <minimum-checkout>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:03 +25: <minimum-checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:04 +26: loading <minimum-checkout>/example/test/exploration_test.dart
+00:04 +26: <minimum-checkout>/example/test/exploration_test.dart: pause holds controller time and resume excludes paused time
+00:04 +27: <minimum-checkout>/example/test/exploration_test.dart: background pause resumes without skipped progress
+00:05 +28: <minimum-checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:05 +29: <minimum-checkout>/example/test/exploration_test.dart: preset category preserves the catalog and exposes real chains
+00:05 +30: <minimum-checkout>/example/test/exploration_test.dart: overview opens playback recipes
+00:05 +31: <minimum-checkout>/example/test/exploration_test.dart: reduced motion shows visible static content until opt in
+00:05 +32: <minimum-checkout>/example/test/exploration_test.dart: overview shortcuts navigate to their demo
+00:05 +33: <minimum-checkout>/example/test/exploration_test.dart: all sections support large text at phone width
+00:05 +34: loading <minimum-checkout>/example/test/advanced_playback_demo_test.dart
+00:06 +34: <minimum-checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:06 +35: <minimum-checkout>/example/test/advanced_playback_demo_test.dart: compact reduced-motion page has static previews
+00:07 +36: loading <minimum-checkout>/example/test/implicit_recipe_test.dart
+00:07 +36: <minimum-checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:07 +37: <minimum-checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(390.0, 844.0)
+00:07 +38: <minimum-checkout>/example/test/implicit_recipe_test.dart: reduced motion updates immediately and exposes its status
+00:08 +39: All tests passed!

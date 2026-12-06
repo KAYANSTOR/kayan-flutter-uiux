@@ -1,0 +1,33 @@
+# Workspace-root analyzer configuration.
+#
+# Intentionally minimal: every workspace package carries its own
+# `analysis_options.yaml`, and this file must not shadow them. It exists for
+# one reason: the consumer fixtures below.
+#
+# The `open_code/*fixture/` directories are standalone consumer applications,
+# not workspace members (see open_code/README.md). They resolve dependencies
+# inside the throwaway apps that `tool/check_open_code.dart` assembles, so they
+# have no `.dart_tool/package_config.json` here and their `package:` imports
+# cannot resolve in this checkout. Their own pubspecs make them nested analysis
+# contexts, so a root-level `dart analyze` would descend into them and report
+# every import as missing.
+#
+# Excluding them does not weaken coverage: the checker runs `flutter analyze`
+# over that exact source in the assembled app, where its dependencies are real.
+#
+# `tool/tutorial_capture/` holds screenshot tests that `tool/replay_tutorial.py`
+# copies into a sample application's `test/` directory; they import that
+# application's `lib/main.dart`, which does not exist here.
+#
+# `tool/tutorial_samples/` holds that application's own sources (`lib/` and
+# `test/`). They import `ui/ui.dart`, which exists only after the replay
+# installs a registry preset into the application. The replay runs
+# `flutter analyze` on them there, so excluding them here does not weaken
+# coverage.
+analyzer:
+  exclude:
+    - tool/tutorial_capture/**
+    - tool/tutorial_samples/**
+    - open_code/fixture/**
+    - open_code/fortal_fixture/**
+    - open_code/heroui_fixture/**

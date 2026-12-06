@@ -1,0 +1,1817 @@
+# Lucide Icons Checklist
+Generated on 2026-09-05T05:20:19.002454Z UTC.
+
+## ✅ Existing Icons (827)
+- [x] `a-arrow-down`
+- [x] `a-arrow-up`
+- [x] `a-large-small`
+- [x] `accessibility`
+- [x] `activity`
+- [x] `ad`
+- [x] `air-vent`
+- [x] `airplay`
+- [x] `alarm-clock`
+- [x] `alarm-clock-check`
+- [x] `alarm-clock-minus`
+- [x] `alarm-clock-off`
+- [x] `alarm-clock-plus`
+- [x] `alarm-smoke`
+- [x] `album`
+- [x] `align-center-horizontal`
+- [x] `align-center-vertical`
+- [x] `align-end-horizontal`
+- [x] `align-end-vertical`
+- [x] `align-horizontal-distribute-center`
+- [x] `align-horizontal-distribute-end`
+- [x] `align-horizontal-distribute-start`
+- [x] `align-horizontal-justify-center`
+- [x] `align-horizontal-justify-end`
+- [x] `align-horizontal-justify-start`
+- [x] `align-horizontal-space-around`
+- [x] `align-horizontal-space-between`
+- [x] `align-start-horizontal`
+- [x] `align-start-vertical`
+- [x] `align-vertical-distribute-center`
+- [x] `align-vertical-distribute-end`
+- [x] `align-vertical-distribute-start`
+- [x] `align-vertical-justify-center`
+- [x] `align-vertical-justify-end`
+- [x] `align-vertical-justify-start`
+- [x] `align-vertical-space-around`
+- [x] `align-vertical-space-between`
+- [x] `ambulance`
+- [x] `ampersand`
+- [x] `ampersands`
+- [x] `amphora`
+- [x] `anchor`
+- [x] `angle`
+- [x] `antenna`
+- [x] `anvil`
+- [x] `aperture`
+- [x] `app-window`
+- [x] `app-window-mac`
+- [x] `apple`
+- [x] `archive`
+- [x] `archive-restore`
+- [x] `archive-x`
+- [x] `armchair`
+- [x] `arrow-big-down`
+- [x] `arrow-big-down-dash`
+- [x] `arrow-big-left`
+- [x] `arrow-big-left-dash`
+- [x] `arrow-big-right`
+- [x] `arrow-big-right-dash`
+- [x] `arrow-big-up`
+- [x] `arrow-big-up-dash`
+- [x] `arrow-down`
+- [x] `arrow-down-0-1`
+- [x] `arrow-down-1-0`
+- [x] `arrow-down-a-z`
+- [x] `arrow-down-from-line`
+- [x] `arrow-down-left`
+- [x] `arrow-down-narrow-wide`
+- [x] `arrow-down-right`
+- [x] `arrow-down-to-dot`
+- [x] `arrow-down-to-line`
+- [x] `arrow-down-up`
+- [x] `arrow-down-wide-narrow`
+- [x] `arrow-down-z-a`
+- [x] `arrow-left`
+- [x] `arrow-left-from-line`
+- [x] `arrow-left-right`
+- [x] `arrow-left-to-line`
+- [x] `arrow-right`
+- [x] `arrow-right-from-line`
+- [x] `arrow-right-left`
+- [x] `arrow-right-to-line`
+- [x] `arrow-up`
+- [x] `arrow-up-0-1`
+- [x] `arrow-up-1-0`
+- [x] `arrow-up-a-z`
+- [x] `arrow-up-down`
+- [x] `arrow-up-from-dot`
+- [x] `arrow-up-from-line`
+- [x] `arrow-up-left`
+- [x] `arrow-up-narrow-wide`
+- [x] `arrow-up-right`
+- [x] `arrow-up-to-line`
+- [x] `arrow-up-wide-narrow`
+- [x] `arrow-up-z-a`
+- [x] `arrows-up-from-line`
+- [x] `asterisk`
+- [x] `astroid`
+- [x] `at-sign`
+- [x] `atom`
+- [x] `audio-lines`
+- [x] `audio-lines-off`
+- [x] `audio-lines-x`
+- [x] `audio-waveform`
+- [x] `award`
+- [x] `axe`
+- [x] `axis-3d`
+- [x] `baby`
+- [x] `backpack`
+- [x] `badge`
+- [x] `badge-alert`
+- [x] `badge-cent`
+- [x] `badge-check`
+- [x] `badge-dollar-sign`
+- [x] `badge-euro`
+- [x] `badge-indian-rupee`
+- [x] `badge-info`
+- [x] `badge-japanese-yen`
+- [x] `badge-minus`
+- [x] `badge-percent`
+- [x] `badge-plus`
+- [x] `badge-pound-sterling`
+- [x] `badge-question-mark`
+- [x] `badge-russian-ruble`
+- [x] `badge-swiss-franc`
+- [x] `badge-turkish-lira`
+- [x] `badge-x`
+- [x] `baggage-claim`
+- [x] `balloon`
+- [x] `ban`
+- [x] `banana`
+- [x] `bandage`
+- [x] `banknote`
+- [x] `banknote-arrow-down`
+- [x] `banknote-arrow-up`
+- [x] `banknote-check`
+- [x] `banknote-x`
+- [x] `barcode`
+- [x] `barrel`
+- [x] `baseline`
+- [x] `bath`
+- [x] `battery`
+- [x] `battery-charging`
+- [x] `battery-full`
+- [x] `battery-low`
+- [x] `battery-medium`
+- [x] `battery-plus`
+- [x] `battery-warning`
+- [x] `beaker`
+- [x] `bean`
+- [x] `bean-off`
+- [x] `bed`
+- [x] `bed-double`
+- [x] `bed-single`
+- [x] `beef`
+- [x] `beef-off`
+- [x] `beer`
+- [x] `beer-off`
+- [x] `bell`
+- [x] `bell-check`
+- [x] `bell-dot`
+- [x] `bell-electric`
+- [x] `bell-minus`
+- [x] `bell-off`
+- [x] `bell-plus`
+- [x] `bell-ring`
+- [x] `between-horizontal-end`
+- [x] `between-horizontal-start`
+- [x] `between-vertical-end`
+- [x] `between-vertical-start`
+- [x] `biceps-flexed`
+- [x] `bike`
+- [x] `binary`
+- [x] `binoculars`
+- [x] `biohazard`
+- [x] `bird`
+- [x] `birdhouse`
+- [x] `bitcoin`
+- [x] `blend`
+- [x] `blender`
+- [x] `blinds`
+- [x] `blocks`
+- [x] `bluetooth`
+- [x] `bluetooth-connected`
+- [x] `bluetooth-off`
+- [x] `bluetooth-searching`
+- [x] `bold`
+- [x] `bolt`
+- [x] `bomb`
+- [x] `bone`
+- [x] `bone-fracture`
+- [x] `book`
+- [x] `book-a`
+- [x] `book-alert`
+- [x] `book-audio`
+- [x] `book-check`
+- [x] `book-copy`
+- [x] `book-dashed`
+- [x] `book-down`
+- [x] `book-headphones`
+- [x] `book-heart`
+- [x] `book-image`
+- [x] `book-key`
+- [x] `book-lock`
+- [x] `book-marked`
+- [x] `book-minus`
+- [x] `book-open`
+- [x] `book-open-check`
+- [x] `book-open-text`
+- [x] `book-plus`
+- [x] `book-search`
+- [x] `book-text`
+- [x] `book-type`
+- [x] `book-up`
+- [x] `book-up-2`
+- [x] `book-user`
+- [x] `book-x`
+- [x] `bookmark`
+- [x] `bookmark-check`
+- [x] `bookmark-minus`
+- [x] `bookmark-off`
+- [x] `bookmark-plus`
+- [x] `bookmark-x`
+- [x] `boom-box`
+- [x] `bot`
+- [x] `bot-message-square`
+- [x] `bot-off`
+- [x] `bottle-wine`
+- [x] `bow-arrow`
+- [x] `box`
+- [x] `boxes`
+- [x] `braces`
+- [x] `brackets`
+- [x] `brain`
+- [x] `brain-circuit`
+- [x] `brain-cog`
+- [x] `brick-wall`
+- [x] `brick-wall-fire`
+- [x] `brick-wall-shield`
+- [x] `briefcase`
+- [x] `briefcase-business`
+- [x] `briefcase-conveyor-belt`
+- [x] `briefcase-medical`
+- [x] `bring-to-front`
+- [x] `broccoli`
+- [x] `broom`
+- [x] `broom-sparkles`
+- [x] `brush`
+- [x] `brush-cleaning`
+- [x] `bubbles`
+- [x] `bug`
+- [x] `bug-off`
+- [x] `bug-play`
+- [x] `building`
+- [x] `building-2`
+- [x] `bus`
+- [x] `bus-front`
+- [x] `cable`
+- [x] `cable-car`
+- [x] `cake`
+- [x] `cake-slice`
+- [x] `calculator`
+- [x] `calendar`
+- [x] `calendar-1`
+- [x] `calendar-arrow-down`
+- [x] `calendar-arrow-up`
+- [x] `calendar-check`
+- [x] `calendar-check-2`
+- [x] `calendar-clock`
+- [x] `calendar-cog`
+- [x] `calendar-days`
+- [x] `calendar-fold`
+- [x] `calendar-heart`
+- [x] `calendar-minus`
+- [x] `calendar-minus-2`
+- [x] `calendar-off`
+- [x] `calendar-plus`
+- [x] `calendar-plus-2`
+- [x] `calendar-range`
+- [x] `calendar-search`
+- [x] `calendar-sync`
+- [x] `calendar-x`
+- [x] `calendar-x-2`
+- [x] `calendars`
+- [x] `camera`
+- [x] `camera-off`
+- [x] `candy`
+- [x] `candy-cane`
+- [x] `candy-off`
+- [x] `cannabis`
+- [x] `cannabis-off`
+- [x] `captions`
+- [x] `captions-off`
+- [x] `car`
+- [x] `car-battery`
+- [x] `car-front`
+- [x] `car-taxi-front`
+- [x] `caravan`
+- [x] `card-sim`
+- [x] `carrot`
+- [x] `case-lower`
+- [x] `case-sensitive`
+- [x] `case-upper`
+- [x] `cassette-tape`
+- [x] `cast`
+- [x] `castle`
+- [x] `cat`
+- [x] `cctv`
+- [x] `cctv-off`
+- [x] `chart-area`
+- [x] `chart-bar`
+- [x] `chart-bar-big`
+- [x] `chart-bar-decreasing`
+- [x] `chart-bar-increasing`
+- [x] `chart-bar-stacked`
+- [x] `chart-candlestick`
+- [x] `chart-column`
+- [x] `chart-column-big`
+- [x] `chart-column-decreasing`
+- [x] `chart-column-increasing`
+- [x] `chart-column-stacked`
+- [x] `chart-gantt`
+- [x] `chart-line`
+- [x] `chart-network`
+- [x] `chart-no-axes-column`
+- [x] `chart-no-axes-column-decreasing`
+- [x] `chart-no-axes-column-increasing`
+- [x] `chart-no-axes-combined`
+- [x] `chart-no-axes-gantt`
+- [x] `chart-pie`
+- [x] `chart-scatter`
+- [x] `chart-spline`
+- [x] `check`
+- [x] `check-check`
+- [x] `check-line`
+- [x] `chef-hat`
+- [x] `cherry`
+- [x] `chess-bishop`
+- [x] `chess-king`
+- [x] `chess-knight`
+- [x] `chess-pawn`
+- [x] `chess-queen`
+- [x] `chess-rook`
+- [x] `chevron-down`
+- [x] `chevron-first`
+- [x] `chevron-last`
+- [x] `chevron-left`
+- [x] `chevron-right`
+- [x] `chevron-up`
+- [x] `chevrons-down`
+- [x] `chevrons-down-up`
+- [x] `chevrons-left`
+- [x] `chevrons-left-right`
+- [x] `chevrons-left-right-ellipsis`
+- [x] `chevrons-right`
+- [x] `chevrons-right-left`
+- [x] `chevrons-up`
+- [x] `chevrons-up-down`
+- [x] `church`
+- [x] `cigarette`
+- [x] `cigarette-off`
+- [x] `circle`
+- [x] `circle-alert`
+- [x] `circle-arrow-down`
+- [x] `circle-arrow-left`
+- [x] `circle-arrow-out-down-left`
+- [x] `circle-arrow-out-down-right`
+- [x] `circle-arrow-out-up-left`
+- [x] `circle-arrow-out-up-right`
+- [x] `circle-arrow-right`
+- [x] `circle-arrow-up`
+- [x] `circle-check`
+- [x] `circle-check-big`
+- [x] `circle-chevron-down`
+- [x] `circle-chevron-left`
+- [x] `circle-chevron-right`
+- [x] `circle-chevron-up`
+- [x] `circle-dashed`
+- [x] `circle-divide`
+- [x] `circle-dollar-sign`
+- [x] `circle-dot`
+- [x] `circle-dot-dashed`
+- [x] `circle-ellipsis`
+- [x] `circle-equal`
+- [x] `circle-euro`
+- [x] `circle-fading-arrow-up`
+- [x] `circle-fading-plus`
+- [x] `circle-gauge`
+- [x] `circle-minus`
+- [x] `circle-off`
+- [x] `circle-parking`
+- [x] `circle-parking-off`
+- [x] `circle-pause`
+- [x] `circle-percent`
+- [x] `circle-pile`
+- [x] `circle-play`
+- [x] `circle-plus`
+- [x] `circle-pound-sterling`
+- [x] `circle-power`
+- [x] `circle-question-mark`
+- [x] `circle-slash`
+- [x] `circle-slash-2`
+- [x] `circle-small`
+- [x] `circle-star`
+- [x] `circle-stop`
+- [x] `circle-user`
+- [x] `circle-user-round`
+- [x] `circle-x`
+- [x] `circuit-board`
+- [x] `citrus`
+- [x] `clapperboard`
+- [x] `clipboard`
+- [x] `clipboard-check`
+- [x] `clipboard-clock`
+- [x] `clipboard-copy`
+- [x] `clipboard-list`
+- [x] `clipboard-minus`
+- [x] `clipboard-paste`
+- [x] `clipboard-pen`
+- [x] `clipboard-pen-line`
+- [x] `clipboard-plus`
+- [x] `clipboard-type`
+- [x] `clipboard-x`
+- [x] `clock`
+- [x] `clock-1`
+- [x] `clock-10`
+- [x] `clock-11`
+- [x] `clock-12`
+- [x] `clock-2`
+- [x] `clock-3`
+- [x] `clock-4`
+- [x] `clock-5`
+- [x] `clock-6`
+- [x] `clock-7`
+- [x] `clock-8`
+- [x] `clock-9`
+- [x] `clock-alert`
+- [x] `clock-arrow-down`
+- [x] `clock-arrow-left`
+- [x] `clock-arrow-right`
+- [x] `clock-arrow-up`
+- [x] `clock-check`
+- [x] `clock-fading`
+- [x] `clock-plus`
+- [x] `closed-caption`
+- [x] `cloud`
+- [x] `cloud-alert`
+- [x] `cloud-backup`
+- [x] `cloud-check`
+- [x] `cloud-cog`
+- [x] `cloud-download`
+- [x] `cloud-drizzle`
+- [x] `cloud-fog`
+- [x] `cloud-hail`
+- [x] `cloud-lightning`
+- [x] `cloud-moon`
+- [x] `cloud-moon-rain`
+- [x] `cloud-off`
+- [x] `cloud-rain`
+- [x] `cloud-rain-wind`
+- [x] `cloud-snow`
+- [x] `cloud-sun`
+- [x] `cloud-sun-rain`
+- [x] `cloud-sync`
+- [x] `cloud-upload`
+- [x] `cloudy`
+- [x] `clover`
+- [x] `club`
+- [x] `code`
+- [x] `code-xml`
+- [x] `coffee`
+- [x] `cog`
+- [x] `coins`
+- [x] `columns-2`
+- [x] `columns-3`
+- [x] `columns-3-cog`
+- [x] `columns-4`
+- [x] `combine`
+- [x] `command`
+- [x] `compass`
+- [x] `component`
+- [x] `computer`
+- [x] `concierge-bell`
+- [x] `cone`
+- [x] `construction`
+- [x] `contact`
+- [x] `contact-round`
+- [x] `container`
+- [x] `contrast`
+- [x] `cookie`
+- [x] `cooking-pot`
+- [x] `copy`
+- [x] `copy-check`
+- [x] `copy-minus`
+- [x] `copy-plus`
+- [x] `copy-slash`
+- [x] `copy-x`
+- [x] `copyleft`
+- [x] `copyright`
+- [x] `corner-down-left`
+- [x] `corner-down-right`
+- [x] `corner-left-down`
+- [x] `corner-left-up`
+- [x] `corner-right-down`
+- [x] `corner-right-up`
+- [x] `corner-up-left`
+- [x] `corner-up-right`
+- [x] `cpu`
+- [x] `creative-commons`
+- [x] `credit-card`
+- [x] `credit-card-check`
+- [x] `credit-card-minus`
+- [x] `credit-card-plus`
+- [x] `credit-card-x`
+- [x] `croissant`
+- [x] `crop`
+- [x] `cross`
+- [x] `crosshair`
+- [x] `crown`
+- [x] `cuboid`
+- [x] `cup-soda`
+- [x] `currency`
+- [x] `cylinder`
+- [x] `dam`
+- [x] `database`
+- [x] `database-arrow-down`
+- [x] `database-arrow-up`
+- [x] `database-backup`
+- [x] `database-check`
+- [x] `database-minus`
+- [x] `database-plus`
+- [x] `database-search`
+- [x] `database-x`
+- [x] `database-zap`
+- [x] `decimals-arrow-left`
+- [x] `decimals-arrow-right`
+- [x] `delete`
+- [x] `dessert`
+- [x] `diameter`
+- [x] `diamond`
+- [x] `diamond-minus`
+- [x] `diamond-percent`
+- [x] `diamond-plus`
+- [x] `dice-1`
+- [x] `dice-2`
+- [x] `dice-3`
+- [x] `dice-4`
+- [x] `dice-5`
+- [x] `dice-6`
+- [x] `dices`
+- [x] `diff`
+- [x] `disc`
+- [x] `disc-2`
+- [x] `disc-3`
+- [x] `disc-album`
+- [x] `divide`
+- [x] `dna`
+- [x] `dna-off`
+- [x] `dock`
+- [x] `dog`
+- [x] `dollar-sign`
+- [x] `donut`
+- [x] `door-closed`
+- [x] `door-closed-locked`
+- [x] `door-open`
+- [x] `dot`
+- [x] `download`
+- [x] `drafting-compass`
+- [x] `drama`
+- [x] `drill`
+- [x] `drone`
+- [x] `droplet`
+- [x] `droplet-off`
+- [x] `droplets`
+- [x] `drum`
+- [x] `drumstick`
+- [x] `dumbbell`
+- [x] `ear`
+- [x] `ear-off`
+- [x] `earth`
+- [x] `earth-lock`
+- [x] `eclipse`
+- [x] `egg`
+- [x] `egg-fried`
+- [x] `egg-off`
+- [x] `eject`
+- [x] `ellipse`
+- [x] `ellipsis`
+- [x] `ellipsis-vertical`
+- [x] `equal`
+- [x] `equal-approximately`
+- [x] `equal-not`
+- [x] `eraser`
+- [x] `ethernet-port`
+- [x] `euro`
+- [x] `ev-charger`
+- [x] `expand`
+- [x] `external-link`
+- [x] `eye`
+- [x] `eye-closed`
+- [x] `eye-dashed`
+- [x] `eye-off`
+- [x] `face-angry`
+- [x] `face-expressionless`
+- [x] `face-grinning`
+- [x] `face-neutral`
+- [x] `face-slightly-frowning`
+- [x] `face-slightly-smiling`
+- [x] `face-slightly-smiling-plus`
+- [x] `factory`
+- [x] `fan`
+- [x] `fast-forward`
+- [x] `feather`
+- [x] `fence`
+- [x] `ferris-wheel`
+- [x] `file`
+- [x] `file-archive`
+- [x] `file-axis-3d`
+- [x] `file-badge`
+- [x] `file-box`
+- [x] `file-braces`
+- [x] `file-braces-corner`
+- [x] `file-chart-column`
+- [x] `file-chart-column-increasing`
+- [x] `file-chart-line`
+- [x] `file-chart-pie`
+- [x] `file-check`
+- [x] `file-check-corner`
+- [x] `file-clock`
+- [x] `file-code`
+- [x] `file-code-corner`
+- [x] `file-cog`
+- [x] `file-diff`
+- [x] `file-digit`
+- [x] `file-down`
+- [x] `file-exclamation-point`
+- [x] `file-headphone`
+- [x] `file-heart`
+- [x] `file-image`
+- [x] `file-input`
+- [x] `file-key`
+- [x] `file-lock`
+- [x] `file-minus`
+- [x] `file-minus-corner`
+- [x] `file-music`
+- [x] `file-output`
+- [x] `file-pen`
+- [x] `file-pen-line`
+- [x] `file-play`
+- [x] `file-plus`
+- [x] `file-plus-corner`
+- [x] `file-question-mark`
+- [x] `file-scan`
+- [x] `file-search`
+- [x] `file-search-corner`
+- [x] `file-signal`
+- [x] `file-sliders`
+- [x] `file-spreadsheet`
+- [x] `file-stack`
+- [x] `file-symlink`
+- [x] `file-terminal`
+- [x] `file-text`
+- [x] `file-type`
+- [x] `file-type-corner`
+- [x] `file-up`
+- [x] `file-user`
+- [x] `file-video-camera`
+- [x] `file-volume`
+- [x] `file-x`
+- [x] `file-x-corner`
+- [x] `files`
+- [x] `film`
+- [x] `fingerprint-pattern`
+- [x] `fire-extinguisher`
+- [x] `fish`
+- [x] `fish-off`
+- [x] `fish-symbol`
+- [x] `fishing-hook`
+- [x] `fishing-rod`
+- [x] `flag`
+- [x] `flag-off`
+- [x] `flag-triangle-left`
+- [x] `flag-triangle-right`
+- [x] `flame`
+- [x] `flame-kindling`
+- [x] `flashlight`
+- [x] `flashlight-off`
+- [x] `flask-conical`
+- [x] `flask-conical-off`
+- [x] `flask-round`
+- [x] `flip-horizontal-2`
+- [x] `flip-vertical-2`
+- [x] `flower`
+- [x] `flower-2`
+- [x] `focus`
+- [x] `fold-horizontal`
+- [x] `fold-vertical`
+- [x] `folder`
+- [x] `folder-archive`
+- [x] `folder-bookmark`
+- [x] `folder-check`
+- [x] `folder-clock`
+- [x] `folder-closed`
+- [x] `folder-code`
+- [x] `folder-cog`
+- [x] `folder-dot`
+- [x] `folder-down`
+- [x] `folder-git`
+- [x] `folder-git-2`
+- [x] `folder-heart`
+- [x] `folder-input`
+- [x] `folder-kanban`
+- [x] `folder-key`
+- [x] `folder-lock`
+- [x] `folder-minus`
+- [x] `folder-open`
+- [x] `folder-open-dot`
+- [x] `folder-output`
+- [x] `folder-pen`
+- [x] `folder-plus`
+- [x] `folder-root`
+- [x] `folder-search`
+- [x] `folder-search-2`
+- [x] `folder-symlink`
+- [x] `folder-sync`
+- [x] `folder-tree`
+- [x] `folder-up`
+- [x] `folder-x`
+- [x] `folders`
+- [x] `footprints`
+- [x] `forklift`
+- [x] `form`
+- [x] `forward`
+- [x] `frame`
+- [x] `fuel`
+- [x] `fullscreen`
+- [x] `funnel`
+- [x] `funnel-plus`
+- [x] `funnel-x`
+- [x] `galaxy`
+- [x] `gallery-horizontal`
+- [x] `gallery-horizontal-end`
+- [x] `gallery-thumbnails`
+- [x] `gallery-vertical`
+- [x] `gallery-vertical-end`
+- [x] `gamepad`
+- [x] `gamepad-2`
+- [x] `gamepad-directional`
+- [x] `gauge`
+- [x] `gavel`
+- [x] `gem`
+- [x] `georgian-lari`
+- [x] `ghost`
+- [x] `gift`
+- [x] `git-branch`
+- [x] `git-branch-minus`
+- [x] `git-branch-plus`
+- [x] `git-commit-horizontal`
+- [x] `git-commit-vertical`
+- [x] `git-compare`
+- [x] `git-compare-arrows`
+- [x] `git-fork`
+- [x] `git-graph`
+- [x] `git-merge`
+- [x] `git-merge-conflict`
+- [x] `git-pull-request`
+- [x] `git-pull-request-arrow`
+- [x] `git-pull-request-closed`
+- [x] `git-pull-request-create`
+- [x] `git-pull-request-create-arrow`
+- [x] `git-pull-request-draft`
+- [x] `glass-water`
+- [x] `glasses`
+- [x] `globe`
+- [x] `globe-check`
+- [x] `globe-lock`
+- [x] `globe-off`
+- [x] `globe-x`
+- [x] `goal`
+- [x] `gpu`
+- [x] `graduation-cap`
+- [x] `grape`
+- [x] `grid-2x2`
+- [x] `grid-2x2-check`
+- [x] `grid-2x2-plus`
+- [x] `grid-2x2-x`
+- [x] `grid-3x2`
+- [x] `grid-3x3`
+- [x] `grip`
+- [x] `grip-horizontal`
+- [x] `grip-vertical`
+- [x] `group`
+- [x] `guitar`
+- [x] `hash`
+- [x] `heart`
+- [x] `house`
+- [x] `keyboard`
+- [x] `layers`
+- [x] `map`
+- [x] `map-minus`
+- [x] `map-plus`
+- [x] `mars`
+- [x] `minus`
+- [x] `moon`
+- [x] `palette`
+- [x] `pause`
+- [x] `play`
+- [x] `plus`
+- [x] `redo-2`
+- [x] `repeat`
+- [x] `replace`
+- [x] `rotate-ccw`
+- [x] `rotate-cw`
+- [x] `sailboat`
+- [x] `search`
+- [x] `shell`
+- [x] `ship`
+- [x] `slash`
+- [x] `spade`
+- [x] `star`
+- [x] `sun`
+- [x] `swords`
+- [x] `trash`
+- [x] `trash-2`
+- [x] `undo-2`
+- [x] `venus`
+- [x] `x`
+
+## ➕ New Icons to Add (964)
+- [ ] `ham`
+- [ ] `hamburger`
+- [ ] `hammer`
+- [ ] `hand`
+- [ ] `hand-coins`
+- [ ] `hand-fist`
+- [ ] `hand-grab`
+- [ ] `hand-heart`
+- [ ] `hand-helping`
+- [ ] `hand-metal`
+- [ ] `hand-platter`
+- [ ] `handbag`
+- [ ] `handshake`
+- [ ] `hard-drive`
+- [ ] `hard-drive-download`
+- [ ] `hard-drive-upload`
+- [ ] `hard-hat`
+- [ ] `hat-glasses`
+- [ ] `haze`
+- [ ] `hd`
+- [ ] `hdmi-port`
+- [ ] `heading`
+- [ ] `heading-1`
+- [ ] `heading-2`
+- [ ] `heading-3`
+- [ ] `heading-4`
+- [ ] `heading-5`
+- [ ] `heading-6`
+- [ ] `headphone-off`
+- [ ] `headphones`
+- [ ] `headset`
+- [ ] `heart-crack`
+- [ ] `heart-handshake`
+- [ ] `heart-minus`
+- [ ] `heart-off`
+- [ ] `heart-plus`
+- [ ] `heart-pulse`
+- [ ] `heart-x`
+- [ ] `heater`
+- [ ] `helicopter`
+- [ ] `hexagon`
+- [ ] `highlighter`
+- [ ] `hop`
+- [ ] `hop-off`
+- [ ] `hospital`
+- [ ] `hotel`
+- [ ] `hourglass`
+- [ ] `house-heart`
+- [ ] `house-plug`
+- [ ] `house-plus`
+- [ ] `house-wifi`
+- [ ] `ice-cream-bowl`
+- [ ] `ice-cream-cone`
+- [ ] `id-card`
+- [ ] `id-card-lanyard`
+- [ ] `image`
+- [ ] `image-down`
+- [ ] `image-minus`
+- [ ] `image-off`
+- [ ] `image-play`
+- [ ] `image-plus`
+- [ ] `image-up`
+- [ ] `image-upscale`
+- [ ] `images`
+- [ ] `import`
+- [ ] `inbox`
+- [ ] `indian-rupee`
+- [ ] `infinity`
+- [ ] `info`
+- [ ] `inspection-panel`
+- [ ] `italic`
+- [ ] `iteration-ccw`
+- [ ] `iteration-cw`
+- [ ] `japanese-yen`
+- [ ] `joystick`
+- [ ] `kanban`
+- [ ] `kayak`
+- [ ] `key`
+- [ ] `key-round`
+- [ ] `key-square`
+- [ ] `keyboard-music`
+- [ ] `keyboard-off`
+- [ ] `lamp`
+- [ ] `lamp-ceiling`
+- [ ] `lamp-desk`
+- [ ] `lamp-floor`
+- [ ] `lamp-wall-down`
+- [ ] `lamp-wall-up`
+- [ ] `land-plot`
+- [ ] `landmark`
+- [ ] `languages`
+- [ ] `laptop`
+- [ ] `laptop-minimal`
+- [ ] `laptop-minimal-check`
+- [ ] `lasso`
+- [ ] `lasso-select`
+- [ ] `layer-arrow-down`
+- [ ] `layer-arrow-up`
+- [ ] `layers-2`
+- [ ] `layers-arrow-down`
+- [ ] `layers-arrow-up`
+- [ ] `layers-minus`
+- [ ] `layers-plus`
+- [ ] `layout-dashboard`
+- [ ] `layout-freeform`
+- [ ] `layout-grid`
+- [ ] `layout-list`
+- [ ] `layout-panel-left`
+- [ ] `layout-panel-top`
+- [ ] `layout-template`
+- [ ] `leaf`
+- [ ] `leafy-green`
+- [ ] `lectern`
+- [ ] `lens-concave`
+- [ ] `lens-convex`
+- [ ] `library`
+- [ ] `library-big`
+- [ ] `life-buoy`
+- [ ] `ligature`
+- [ ] `lightbulb`
+- [ ] `lightbulb-off`
+- [ ] `line-dot-right-horizontal`
+- [ ] `line-squiggle`
+- [ ] `line-style`
+- [ ] `link`
+- [ ] `link-2`
+- [ ] `link-2-off`
+- [ ] `list`
+- [ ] `list-check`
+- [ ] `list-checks`
+- [ ] `list-chevrons-down-up`
+- [ ] `list-chevrons-up-down`
+- [ ] `list-clock`
+- [ ] `list-collapse`
+- [ ] `list-end`
+- [ ] `list-filter`
+- [ ] `list-filter-plus`
+- [ ] `list-indent-decrease`
+- [ ] `list-indent-increase`
+- [ ] `list-minus`
+- [ ] `list-music`
+- [ ] `list-ordered`
+- [ ] `list-plus`
+- [ ] `list-restart`
+- [ ] `list-sort-ascending`
+- [ ] `list-sort-descending`
+- [ ] `list-start`
+- [ ] `list-todo`
+- [ ] `list-tree`
+- [ ] `list-video`
+- [ ] `list-x`
+- [ ] `loader`
+- [ ] `loader-circle`
+- [ ] `loader-pinwheel`
+- [ ] `locate`
+- [ ] `locate-fixed`
+- [ ] `locate-off`
+- [ ] `lock`
+- [ ] `lock-keyhole`
+- [ ] `lock-keyhole-open`
+- [ ] `lock-open`
+- [ ] `log-in`
+- [ ] `log-out`
+- [ ] `logs`
+- [ ] `lollipop`
+- [ ] `luggage`
+- [ ] `magnet`
+- [ ] `mail`
+- [ ] `mail-badge`
+- [ ] `mail-check`
+- [ ] `mail-clock`
+- [ ] `mail-minus`
+- [ ] `mail-open`
+- [ ] `mail-plus`
+- [ ] `mail-question-mark`
+- [ ] `mail-search`
+- [ ] `mail-warning`
+- [ ] `mail-x`
+- [ ] `mailbox`
+- [ ] `mails`
+- [ ] `map-pin`
+- [ ] `map-pin-check`
+- [ ] `map-pin-check-inside`
+- [ ] `map-pin-house`
+- [ ] `map-pin-minus`
+- [ ] `map-pin-minus-inside`
+- [ ] `map-pin-off`
+- [ ] `map-pin-pen`
+- [ ] `map-pin-plus`
+- [ ] `map-pin-plus-inside`
+- [ ] `map-pin-search`
+- [ ] `map-pin-x`
+- [ ] `map-pin-x-inside`
+- [ ] `map-pinned`
+- [ ] `mars-stroke`
+- [ ] `martini`
+- [ ] `maximize`
+- [ ] `maximize-2`
+- [ ] `medal`
+- [ ] `megaphone`
+- [ ] `megaphone-off`
+- [ ] `memory-stick`
+- [ ] `menu`
+- [ ] `merge`
+- [ ] `message-circle`
+- [ ] `message-circle-check`
+- [ ] `message-circle-code`
+- [ ] `message-circle-dashed`
+- [ ] `message-circle-dashed-check`
+- [ ] `message-circle-heart`
+- [ ] `message-circle-more`
+- [ ] `message-circle-off`
+- [ ] `message-circle-plus`
+- [ ] `message-circle-question-mark`
+- [ ] `message-circle-reply`
+- [ ] `message-circle-warning`
+- [ ] `message-circle-x`
+- [ ] `message-square`
+- [ ] `message-square-check`
+- [ ] `message-square-code`
+- [ ] `message-square-dashed`
+- [ ] `message-square-diff`
+- [ ] `message-square-dot`
+- [ ] `message-square-heart`
+- [ ] `message-square-lock`
+- [ ] `message-square-more`
+- [ ] `message-square-off`
+- [ ] `message-square-plus`
+- [ ] `message-square-quote`
+- [ ] `message-square-reply`
+- [ ] `message-square-share`
+- [ ] `message-square-text`
+- [ ] `message-square-warning`
+- [ ] `message-square-x`
+- [ ] `messages-square`
+- [ ] `metronome`
+- [ ] `mic`
+- [ ] `mic-audio-lines`
+- [ ] `mic-off`
+- [ ] `mic-signal`
+- [ ] `mic-vocal`
+- [ ] `microchip`
+- [ ] `microscope`
+- [ ] `microwave`
+- [ ] `midi-port`
+- [ ] `milestone`
+- [ ] `milk`
+- [ ] `milk-off`
+- [ ] `minimize`
+- [ ] `minimize-2`
+- [ ] `mirror-rectangular`
+- [ ] `mirror-round`
+- [ ] `monitor`
+- [ ] `monitor-check`
+- [ ] `monitor-cloud`
+- [ ] `monitor-cog`
+- [ ] `monitor-dot`
+- [ ] `monitor-down`
+- [ ] `monitor-off`
+- [ ] `monitor-pause`
+- [ ] `monitor-play`
+- [ ] `monitor-smartphone`
+- [ ] `monitor-speaker`
+- [ ] `monitor-stop`
+- [ ] `monitor-up`
+- [ ] `monitor-x`
+- [ ] `moon-star`
+- [ ] `mop`
+- [ ] `mop-sparkles`
+- [ ] `mosque`
+- [ ] `motorbike`
+- [ ] `mountain`
+- [ ] `mountain-snow`
+- [ ] `mouse`
+- [ ] `mouse-left`
+- [ ] `mouse-off`
+- [ ] `mouse-pointer`
+- [ ] `mouse-pointer-2`
+- [ ] `mouse-pointer-2-off`
+- [ ] `mouse-pointer-ban`
+- [ ] `mouse-pointer-click`
+- [ ] `mouse-right`
+- [ ] `move`
+- [ ] `move-3d`
+- [ ] `move-diagonal`
+- [ ] `move-diagonal-2`
+- [ ] `move-down`
+- [ ] `move-down-left`
+- [ ] `move-down-right`
+- [ ] `move-horizontal`
+- [ ] `move-left`
+- [ ] `move-right`
+- [ ] `move-up`
+- [ ] `move-up-left`
+- [ ] `move-up-right`
+- [ ] `move-vertical`
+- [ ] `music`
+- [ ] `music-2`
+- [ ] `music-3`
+- [ ] `music-4`
+- [ ] `navigation`
+- [ ] `navigation-2`
+- [ ] `navigation-2-off`
+- [ ] `navigation-off`
+- [ ] `network`
+- [ ] `newspaper`
+- [ ] `nfc`
+- [ ] `non-binary`
+- [ ] `notebook`
+- [ ] `notebook-pen`
+- [ ] `notebook-tabs`
+- [ ] `notebook-text`
+- [ ] `notepad-text`
+- [ ] `notepad-text-dashed`
+- [ ] `nut`
+- [ ] `nut-off`
+- [ ] `octagon`
+- [ ] `octagon-alert`
+- [ ] `octagon-minus`
+- [ ] `octagon-pause`
+- [ ] `octagon-x`
+- [ ] `omega`
+- [ ] `option`
+- [ ] `orbit`
+- [ ] `origami`
+- [ ] `package`
+- [ ] `package-2`
+- [ ] `package-check`
+- [ ] `package-minus`
+- [ ] `package-open`
+- [ ] `package-plus`
+- [ ] `package-search`
+- [ ] `package-x`
+- [ ] `paint-bucket`
+- [ ] `paint-roller`
+- [ ] `paintbrush`
+- [ ] `paintbrush-vertical`
+- [ ] `panda`
+- [ ] `panel-bottom`
+- [ ] `panel-bottom-close`
+- [ ] `panel-bottom-dashed`
+- [ ] `panel-bottom-open`
+- [ ] `panel-left`
+- [ ] `panel-left-close`
+- [ ] `panel-left-dashed`
+- [ ] `panel-left-open`
+- [ ] `panel-left-right-dashed`
+- [ ] `panel-right`
+- [ ] `panel-right-close`
+- [ ] `panel-right-dashed`
+- [ ] `panel-right-open`
+- [ ] `panel-top`
+- [ ] `panel-top-bottom-dashed`
+- [ ] `panel-top-close`
+- [ ] `panel-top-dashed`
+- [ ] `panel-top-open`
+- [ ] `panels-left-bottom`
+- [ ] `panels-right-bottom`
+- [ ] `panels-top-left`
+- [ ] `paper-bag`
+- [ ] `paperclip`
+- [ ] `parasol`
+- [ ] `parentheses`
+- [ ] `parking-meter`
+- [ ] `party-popper`
+- [ ] `paw-print`
+- [ ] `pc-case`
+- [ ] `pen`
+- [ ] `pen-line`
+- [ ] `pen-off`
+- [ ] `pen-tool`
+- [ ] `pencil`
+- [ ] `pencil-line`
+- [ ] `pencil-off`
+- [ ] `pencil-ruler`
+- [ ] `pencil-sparkles`
+- [ ] `pentagon`
+- [ ] `percent`
+- [ ] `person-standing`
+- [ ] `phi`
+- [ ] `philippine-peso`
+- [ ] `phone`
+- [ ] `phone-call`
+- [ ] `phone-forwarded`
+- [ ] `phone-incoming`
+- [ ] `phone-missed`
+- [ ] `phone-off`
+- [ ] `phone-outgoing`
+- [ ] `pi`
+- [ ] `piano`
+- [ ] `pickaxe`
+- [ ] `picture-in-picture`
+- [ ] `picture-in-picture-2`
+- [ ] `piggy-bank`
+- [ ] `pilcrow`
+- [ ] `pilcrow-left`
+- [ ] `pilcrow-right`
+- [ ] `pill`
+- [ ] `pill-bottle`
+- [ ] `pin`
+- [ ] `pin-off`
+- [ ] `pipette`
+- [ ] `pizza`
+- [ ] `plane`
+- [ ] `plane-landing`
+- [ ] `plane-takeoff`
+- [ ] `play-off`
+- [ ] `playing-card`
+- [ ] `playing-cards`
+- [ ] `playing-cards-fan`
+- [ ] `plug`
+- [ ] `plug-2`
+- [ ] `plug-zap`
+- [ ] `pocket-knife`
+- [ ] `podium`
+- [ ] `pointer`
+- [ ] `pointer-off`
+- [ ] `popcorn`
+- [ ] `popsicle`
+- [ ] `pound-sterling`
+- [ ] `power`
+- [ ] `power-off`
+- [ ] `presentation`
+- [ ] `printer`
+- [ ] `printer-check`
+- [ ] `printer-x`
+- [ ] `projector`
+- [ ] `proportions`
+- [ ] `puzzle`
+- [ ] `pyramid`
+- [ ] `qr-code`
+- [ ] `quote`
+- [ ] `rabbit`
+- [ ] `radar`
+- [ ] `radiation`
+- [ ] `radical`
+- [ ] `radio`
+- [ ] `radio-off`
+- [ ] `radio-receiver`
+- [ ] `radio-tower`
+- [ ] `radius`
+- [ ] `rainbow`
+- [ ] `rat`
+- [ ] `ratio`
+- [ ] `receipt`
+- [ ] `receipt-cent`
+- [ ] `receipt-euro`
+- [ ] `receipt-indian-rupee`
+- [ ] `receipt-japanese-yen`
+- [ ] `receipt-pound-sterling`
+- [ ] `receipt-russian-ruble`
+- [ ] `receipt-swiss-franc`
+- [ ] `receipt-text`
+- [ ] `receipt-turkish-lira`
+- [ ] `rectangle-circle`
+- [ ] `rectangle-ellipsis`
+- [ ] `rectangle-goggles`
+- [ ] `rectangle-horizontal`
+- [ ] `rectangle-vertical`
+- [ ] `recycle`
+- [ ] `redo`
+- [ ] `redo-dot`
+- [ ] `refresh-ccw`
+- [ ] `refresh-ccw-dot`
+- [ ] `refresh-cw`
+- [ ] `refresh-cw-off`
+- [ ] `refrigerator`
+- [ ] `regex`
+- [ ] `remove-formatting`
+- [ ] `repeat-1`
+- [ ] `repeat-2`
+- [ ] `repeat-off`
+- [ ] `replace-all`
+- [ ] `reply`
+- [ ] `reply-all`
+- [ ] `rewind`
+- [ ] `ribbon`
+- [ ] `road`
+- [ ] `robot-arm`
+- [ ] `robot-vacuum`
+- [ ] `rocket`
+- [ ] `rocking-chair`
+- [ ] `roller-coaster`
+- [ ] `rose`
+- [ ] `rotate-3d`
+- [ ] `rotate-ccw-clock`
+- [ ] `rotate-ccw-key`
+- [ ] `rotate-ccw-square`
+- [ ] `rotate-cw-fading-clock`
+- [ ] `rotate-cw-square`
+- [ ] `route`
+- [ ] `route-off`
+- [ ] `router`
+- [ ] `rows-2`
+- [ ] `rows-3`
+- [ ] `rows-4`
+- [ ] `rss`
+- [ ] `ruler`
+- [ ] `ruler-dimension-line`
+- [ ] `russian-ruble`
+- [ ] `salad`
+- [ ] `sandwich`
+- [ ] `satellite`
+- [ ] `satellite-dish`
+- [ ] `saudi-riyal`
+- [ ] `save`
+- [ ] `save-all`
+- [ ] `save-check`
+- [ ] `save-off`
+- [ ] `save-pen`
+- [ ] `save-plus`
+- [ ] `scale`
+- [ ] `scale-3d`
+- [ ] `scaling`
+- [ ] `scan`
+- [ ] `scan-barcode`
+- [ ] `scan-box`
+- [ ] `scan-eye`
+- [ ] `scan-face`
+- [ ] `scan-heart`
+- [ ] `scan-line`
+- [ ] `scan-qr-code`
+- [ ] `scan-search`
+- [ ] `scan-square`
+- [ ] `scan-text`
+- [ ] `school`
+- [ ] `scissors`
+- [ ] `scissors-line-dashed`
+- [ ] `scooter`
+- [ ] `screen-share`
+- [ ] `screen-share-off`
+- [ ] `scroll`
+- [ ] `scroll-text`
+- [ ] `search-alert`
+- [ ] `search-check`
+- [ ] `search-code`
+- [ ] `search-slash`
+- [ ] `search-x`
+- [ ] `section`
+- [ ] `send`
+- [ ] `send-horizontal`
+- [ ] `send-to-back`
+- [ ] `separator-horizontal`
+- [ ] `separator-vertical`
+- [ ] `server`
+- [ ] `server-cog`
+- [ ] `server-crash`
+- [ ] `server-off`
+- [ ] `server-plus`
+- [ ] `settings`
+- [ ] `settings-2`
+- [ ] `shapes`
+- [ ] `share`
+- [ ] `share-2`
+- [ ] `sheet`
+- [ ] `shelving-unit`
+- [ ] `shield`
+- [ ] `shield-alert`
+- [ ] `shield-ban`
+- [ ] `shield-check`
+- [ ] `shield-cog`
+- [ ] `shield-cog-corner`
+- [ ] `shield-ellipsis`
+- [ ] `shield-half`
+- [ ] `shield-keyhole`
+- [ ] `shield-lock`
+- [ ] `shield-minus`
+- [ ] `shield-off`
+- [ ] `shield-plus`
+- [ ] `shield-question-mark`
+- [ ] `shield-user`
+- [ ] `shield-x`
+- [ ] `ship-cargo`
+- [ ] `ship-wheel`
+- [ ] `shirt`
+- [ ] `shopping-bag`
+- [ ] `shopping-basket`
+- [ ] `shopping-cart`
+- [ ] `shovel`
+- [ ] `shower-head`
+- [ ] `shredder`
+- [ ] `shrimp`
+- [ ] `shrink`
+- [ ] `shrub`
+- [ ] `shuffle`
+- [ ] `sigma`
+- [ ] `signal`
+- [ ] `signal-high`
+- [ ] `signal-low`
+- [ ] `signal-medium`
+- [ ] `signal-zero`
+- [ ] `signature`
+- [ ] `signpost`
+- [ ] `signpost-big`
+- [ ] `siren`
+- [ ] `skip-back`
+- [ ] `skip-forward`
+- [ ] `skull`
+- [ ] `slice`
+- [ ] `sliders-horizontal`
+- [ ] `sliders-vertical`
+- [ ] `smartphone`
+- [ ] `smartphone-charging`
+- [ ] `smartphone-nfc`
+- [ ] `snail`
+- [ ] `snowflake`
+- [ ] `soap-dispenser-droplet`
+- [ ] `sofa`
+- [ ] `solar-panel`
+- [ ] `soup`
+- [ ] `space`
+- [ ] `sparkle`
+- [ ] `sparkles`
+- [ ] `speaker`
+- [ ] `speech`
+- [ ] `spell-check`
+- [ ] `spell-check-2`
+- [ ] `spline`
+- [ ] `spline-pointer`
+- [ ] `split`
+- [ ] `spool`
+- [ ] `sport-shoe`
+- [ ] `spotlight`
+- [ ] `spray-can`
+- [ ] `sprout`
+- [ ] `square`
+- [ ] `square-activity`
+- [ ] `square-arrow-down`
+- [ ] `square-arrow-down-left`
+- [ ] `square-arrow-down-right`
+- [ ] `square-arrow-left`
+- [ ] `square-arrow-out-down-left`
+- [ ] `square-arrow-out-down-right`
+- [ ] `square-arrow-out-up-left`
+- [ ] `square-arrow-out-up-right`
+- [ ] `square-arrow-right`
+- [ ] `square-arrow-right-enter`
+- [ ] `square-arrow-right-exit`
+- [ ] `square-arrow-up`
+- [ ] `square-arrow-up-left`
+- [ ] `square-arrow-up-right`
+- [ ] `square-asterisk`
+- [ ] `square-bottom-dashed-scissors`
+- [ ] `square-centerline-dashed-horizontal`
+- [ ] `square-centerline-dashed-vertical`
+- [ ] `square-chart-gantt`
+- [ ] `square-check`
+- [ ] `square-check-big`
+- [ ] `square-chevron-down`
+- [ ] `square-chevron-left`
+- [ ] `square-chevron-right`
+- [ ] `square-chevron-up`
+- [ ] `square-code`
+- [ ] `square-dashed`
+- [ ] `square-dashed-bottom`
+- [ ] `square-dashed-bottom-code`
+- [ ] `square-dashed-kanban`
+- [ ] `square-dashed-mouse-pointer`
+- [ ] `square-dashed-text`
+- [ ] `square-dashed-top-solid`
+- [ ] `square-dimensions`
+- [ ] `square-divide`
+- [ ] `square-dot`
+- [ ] `square-equal`
+- [ ] `square-function`
+- [ ] `square-kanban`
+- [ ] `square-library`
+- [ ] `square-m`
+- [ ] `square-menu`
+- [ ] `square-minus`
+- [ ] `square-mouse-pointer`
+- [ ] `square-off`
+- [ ] `square-parking`
+- [ ] `square-parking-off`
+- [ ] `square-pause`
+- [ ] `square-pen`
+- [ ] `square-percent`
+- [ ] `square-pi`
+- [ ] `square-pilcrow`
+- [ ] `square-play`
+- [ ] `square-plus`
+- [ ] `square-power`
+- [ ] `square-radical`
+- [ ] `square-round-corner`
+- [ ] `square-scissors`
+- [ ] `square-sigma`
+- [ ] `square-slash`
+- [ ] `square-split-horizontal`
+- [ ] `square-split-vertical`
+- [ ] `square-square`
+- [ ] `square-stack`
+- [ ] `square-star`
+- [ ] `square-stop`
+- [ ] `square-terminal`
+- [ ] `square-text`
+- [ ] `square-user`
+- [ ] `square-user-round`
+- [ ] `square-x`
+- [ ] `squares-exclude`
+- [ ] `squares-intersect`
+- [ ] `squares-subtract`
+- [ ] `squares-unite`
+- [ ] `squircle`
+- [ ] `squircle-dashed`
+- [ ] `squirrel`
+- [ ] `stamp`
+- [ ] `star-check`
+- [ ] `star-half`
+- [ ] `star-minus`
+- [ ] `star-off`
+- [ ] `star-plus`
+- [ ] `star-x`
+- [ ] `step-back`
+- [ ] `step-forward`
+- [ ] `stethoscope`
+- [ ] `sticker`
+- [ ] `sticky-note`
+- [ ] `sticky-note-check`
+- [ ] `sticky-note-minus`
+- [ ] `sticky-note-off`
+- [ ] `sticky-note-plus`
+- [ ] `sticky-note-x`
+- [ ] `sticky-notes`
+- [ ] `stone`
+- [ ] `store`
+- [ ] `stretch-horizontal`
+- [ ] `stretch-vertical`
+- [ ] `strikethrough`
+- [ ] `subscript`
+- [ ] `summary`
+- [ ] `sun-dim`
+- [ ] `sun-medium`
+- [ ] `sun-moon`
+- [ ] `sun-snow`
+- [ ] `sunrise`
+- [ ] `sunset`
+- [ ] `superscript`
+- [ ] `swatch-book`
+- [ ] `swiss-franc`
+- [ ] `switch-camera`
+- [ ] `sword`
+- [ ] `syringe`
+- [ ] `table`
+- [ ] `table-2`
+- [ ] `table-cells-merge`
+- [ ] `table-cells-split`
+- [ ] `table-columns-split`
+- [ ] `table-of-contents`
+- [ ] `table-properties`
+- [ ] `table-rows-split`
+- [ ] `tablet`
+- [ ] `tablet-smartphone`
+- [ ] `tablets`
+- [ ] `tag`
+- [ ] `tag-plus`
+- [ ] `tag-x`
+- [ ] `tags`
+- [ ] `tally-1`
+- [ ] `tally-2`
+- [ ] `tally-3`
+- [ ] `tally-4`
+- [ ] `tally-5`
+- [ ] `tangent`
+- [ ] `target`
+- [ ] `telescope`
+- [ ] `tent`
+- [ ] `tent-tree`
+- [ ] `terminal`
+- [ ] `test-tube`
+- [ ] `test-tube-diagonal`
+- [ ] `test-tubes`
+- [ ] `text-align-center`
+- [ ] `text-align-end`
+- [ ] `text-align-justify`
+- [ ] `text-align-start`
+- [ ] `text-cursor`
+- [ ] `text-cursor-input`
+- [ ] `text-initial`
+- [ ] `text-quote`
+- [ ] `text-search`
+- [ ] `text-wrap`
+- [ ] `theater`
+- [ ] `thermometer`
+- [ ] `thermometer-snowflake`
+- [ ] `thermometer-sun`
+- [ ] `thumbs-down`
+- [ ] `thumbs-up`
+- [ ] `ticket`
+- [ ] `ticket-check`
+- [ ] `ticket-minus`
+- [ ] `ticket-percent`
+- [ ] `ticket-plus`
+- [ ] `ticket-slash`
+- [ ] `ticket-x`
+- [ ] `tickets`
+- [ ] `tickets-plane`
+- [ ] `timeline`
+- [ ] `timer`
+- [ ] `timer-off`
+- [ ] `timer-reset`
+- [ ] `toggle-left`
+- [ ] `toggle-right`
+- [ ] `toilet`
+- [ ] `tool-case`
+- [ ] `toolbox`
+- [ ] `tornado`
+- [ ] `torus`
+- [ ] `touchpad`
+- [ ] `touchpad-off`
+- [ ] `towel-rack`
+- [ ] `tower-control`
+- [ ] `toy-brick`
+- [ ] `tractor`
+- [ ] `traffic-cone`
+- [ ] `trailer`
+- [ ] `train-front`
+- [ ] `train-front-tunnel`
+- [ ] `train-track`
+- [ ] `tram-front`
+- [ ] `transgender`
+- [ ] `tree-deciduous`
+- [ ] `tree-palm`
+- [ ] `tree-pine`
+- [ ] `trees`
+- [ ] `trending-down`
+- [ ] `trending-up`
+- [ ] `trending-up-down`
+- [ ] `triangle`
+- [ ] `triangle-alert`
+- [ ] `triangle-dashed`
+- [ ] `triangle-right`
+- [ ] `trophy`
+- [ ] `truck`
+- [ ] `truck-electric`
+- [ ] `turkish-lira`
+- [ ] `turntable`
+- [ ] `turtle`
+- [ ] `tv`
+- [ ] `tv-minimal`
+- [ ] `tv-minimal-play`
+- [ ] `type`
+- [ ] `type-outline`
+- [ ] `umbrella`
+- [ ] `umbrella-off`
+- [ ] `underline`
+- [ ] `undo`
+- [ ] `undo-dot`
+- [ ] `unfold-horizontal`
+- [ ] `unfold-vertical`
+- [ ] `ungroup`
+- [ ] `university`
+- [ ] `unlink`
+- [ ] `unlink-2`
+- [ ] `unplug`
+- [ ] `upload`
+- [ ] `usb`
+- [ ] `usb-c-port`
+- [ ] `user`
+- [ ] `user-check`
+- [ ] `user-cog`
+- [ ] `user-key`
+- [ ] `user-lock`
+- [ ] `user-minus`
+- [ ] `user-pen`
+- [ ] `user-plus`
+- [ ] `user-round`
+- [ ] `user-round-arrow-left`
+- [ ] `user-round-check`
+- [ ] `user-round-cog`
+- [ ] `user-round-key`
+- [ ] `user-round-minus`
+- [ ] `user-round-pen`
+- [ ] `user-round-plus`
+- [ ] `user-round-search`
+- [ ] `user-round-x`
+- [ ] `user-search`
+- [ ] `user-shield`
+- [ ] `user-star`
+- [ ] `user-x`
+- [ ] `users`
+- [ ] `users-round`
+- [ ] `utensils`
+- [ ] `utensils-crossed`
+- [ ] `utility-pole`
+- [ ] `van`
+- [ ] `variable`
+- [ ] `vault`
+- [ ] `vector-polygon`
+- [ ] `vector-square`
+- [ ] `vegan`
+- [ ] `venetian-mask`
+- [ ] `venus-and-mars`
+- [ ] `vibrate`
+- [ ] `vibrate-off`
+- [ ] `video`
+- [ ] `video-off`
+- [ ] `videotape`
+- [ ] `view`
+- [ ] `voicemail`
+- [ ] `volleyball`
+- [ ] `volume`
+- [ ] `volume-1`
+- [ ] `volume-2`
+- [ ] `volume-off`
+- [ ] `volume-x`
+- [ ] `vote`
+- [ ] `wallet`
+- [ ] `wallet-cards`
+- [ ] `wallet-minimal`
+- [ ] `wallpaper`
+- [ ] `wand`
+- [ ] `wand-sparkles`
+- [ ] `warehouse`
+- [ ] `washing-machine`
+- [ ] `watch`
+- [ ] `waves-arrow-down`
+- [ ] `waves-arrow-up`
+- [ ] `waves-horizontal`
+- [ ] `waves-ladder`
+- [ ] `waves-vertical`
+- [ ] `waypoints`
+- [ ] `webcam`
+- [ ] `webcam-off`
+- [ ] `webhook`
+- [ ] `webhook-off`
+- [ ] `weight`
+- [ ] `weight-tilde`
+- [ ] `wheat`
+- [ ] `wheat-off`
+- [ ] `whole-word`
+- [ ] `wifi`
+- [ ] `wifi-cog`
+- [ ] `wifi-high`
+- [ ] `wifi-low`
+- [ ] `wifi-off`
+- [ ] `wifi-pen`
+- [ ] `wifi-sync`
+- [ ] `wifi-zero`
+- [ ] `wind`
+- [ ] `wind-arrow-down`
+- [ ] `wine`
+- [ ] `wine-off`
+- [ ] `workflow`
+- [ ] `worm`
+- [ ] `wrench`
+- [ ] `wrench-off`
+- [ ] `x-line-top`
+- [ ] `zap`
+- [ ] `zap-off`
+- [ ] `zodiac-aquarius`
+- [ ] `zodiac-aries`
+- [ ] `zodiac-cancer`
+- [ ] `zodiac-capricorn`
+- [ ] `zodiac-gemini`
+- [ ] `zodiac-leo`
+- [ ] `zodiac-libra`
+- [ ] `zodiac-ophiuchus`
+- [ ] `zodiac-pisces`
+- [ ] `zodiac-sagittarius`
+- [ ] `zodiac-scorpio`
+- [ ] `zodiac-taurus`
+- [ ] `zodiac-virgo`
+- [ ] `zoom-in`
+- [ ] `zoom-out`
+
+## ➖ Potentially Removed Icons (10)
+- [ ] `align-center`
+- [ ] `align-justify`
+- [ ] `align-left`
+- [ ] `align-right`
+- [ ] `angry`
+- [ ] `annoyed`
+- [ ] `chromium`
+- [ ] `crab`
+- [ ] `github`
+- [ ] `shark`
+
+## 🎨 Custom Icons (6)
+- [x] `victory-points`
+- [x] `replace-2`
+- [x] `road`
+- [x] `grid-2`
+- [x] `grid-plus-2`
+- [x] `grid-plus-4`

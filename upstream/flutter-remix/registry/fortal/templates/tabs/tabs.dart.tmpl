@@ -1,0 +1,150 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'tabs.g.dart';
+
+/// The sizes a tab comes in. Pixel values are at 100% theme scaling.
+enum {{typePrefix}}TabsSize {
+  /// 32px tall, with 12px text.
+  size1,
+
+  /// 40px tall, with 14px text. The default.
+  size2,
+}
+
+/// The Fortal TabBar recipe: the row of tabs over a 1px gray line.
+@MixWidget(target: RemixTabBar.new)
+TabBarStyler {{valuePrefix}}TabBarStyle({
+  TabBarStyler style = const TabBarStyler.create(),
+}) => TabBarStyler()
+    .border(
+      .bottom(.color({{typePrefix}}Tokens.grayA5()).width({{typePrefix}}Tokens.borderWidth1())),
+    )
+    .merge(style);
+
+/// The Fortal TabView recipe: the panel under the tabs, which it leaves
+/// unstyled.
+@MixWidget(target: RemixTabView.new)
+TabViewStyler {{valuePrefix}}TabViewStyle({
+  TabViewStyler style = const TabViewStyler.create(),
+}) => TabViewStyler().merge(style);
+
+/// The Fortal Tab recipe.
+///
+/// A tab is gray text, darker under the pointer, with a 2px underline in the
+/// accent when selected. The underline is a transparent border at rest, so
+/// selecting a tab does not move it. The selected label is medium weight, and
+/// its letter spacing is adjusted so the bolder label keeps its width. A
+/// disabled tab is gray-alpha-8, underline included, with no fill under the
+/// pointer.
+///
+/// [highContrast] moves the underline to accent step 12.
+@MixWidget(target: RemixTab.new)
+TabStyler {{valuePrefix}}TabStyle({
+  {{typePrefix}}TabsSize size = {{typePrefix}}TabsSize.size2,
+  bool highContrast = false,
+  TabStyler style = const TabStyler.create(),
+}) {
+  final metrics = switch (size) {
+    {{typePrefix}}TabsSize.size1 => (
+      height: {{typePrefix}}Tokens.space6(),
+      outerPaddingX: {{typePrefix}}Tokens.space1(),
+      innerPaddingX: {{typePrefix}}Tokens.space1(),
+      innerPaddingY: {{typePrefix}}Tokens.tabInnerPaddingY1(),
+      radius: {{typePrefix}}Tokens.radius1(),
+      text: {{typePrefix}}Tokens.text1.mix(),
+      activeLetterSpacing: {{typePrefix}}Tokens.tabActiveLetterSpacing1(),
+    ),
+    {{typePrefix}}TabsSize.size2 => (
+      height: {{typePrefix}}Tokens.space7(),
+      outerPaddingX: {{typePrefix}}Tokens.space2(),
+      innerPaddingX: {{typePrefix}}Tokens.space2(),
+      innerPaddingY: {{typePrefix}}Tokens.space1(),
+      radius: {{typePrefix}}Tokens.radius2(),
+      text: {{typePrefix}}Tokens.text2.mix(),
+      activeLetterSpacing: {{typePrefix}}Tokens.tabActiveLetterSpacing2(),
+    ),
+  };
+
+  return TabStyler()
+      .label(
+        .style(metrics.text).letterSpacing(0.0).color({{typePrefix}}Tokens.grayA11()),
+      )
+      .icon(.color({{typePrefix}}Tokens.grayA11()).size({{typePrefix}}Tokens.space4()))
+      .wrap(
+        .box(
+          BoxStyler()
+              .height(metrics.height)
+              .padding(.horizontal(metrics.outerPaddingX))
+              .alignment(.center)
+              .border(
+                .bottom(
+                  .color(
+                    const Color(0x00000000),
+                  ).width({{typePrefix}}Tokens.borderWidth2()),
+                ),
+              ),
+        ),
+      )
+      .container(
+        .direction(.horizontal)
+            .padding(.horizontal(metrics.innerPaddingX))
+            .padding(.vertical(metrics.innerPaddingY))
+            .borderRadius(.all(metrics.radius))
+            .mainAxisAlignment(.center)
+            .spacing({{typePrefix}}Tokens.space2()),
+      )
+      .onHovered(
+        .label(.color({{typePrefix}}Tokens.gray12()))
+            .icon(.color({{typePrefix}}Tokens.gray12()))
+            .color({{typePrefix}}Tokens.grayA3())
+            .onFocusVisible(.color({{typePrefix}}Tokens.accentA3())),
+      )
+      .onFocusVisible(.containerEffects({{valuePrefix}}FocusOutline()))
+      .onSelected(
+        .label(
+              .color({{typePrefix}}Tokens.gray12())
+                  .fontWeight({{typePrefix}}Tokens.fontWeightMedium())
+                  .letterSpacing(metrics.activeLetterSpacing),
+            )
+            .icon(.color({{typePrefix}}Tokens.gray12()))
+            .wrap(
+              .box(
+                BoxStyler().border(
+                  .bottom(
+                    .color(
+                      highContrast
+                          ? {{typePrefix}}Tokens.accent12()
+                          : {{typePrefix}}Tokens.accentIndicator(),
+                    ).width({{typePrefix}}Tokens.borderWidth2()),
+                  ),
+                ),
+              ),
+            ),
+      )
+      .wrap({{valuePrefix}}TouchTarget())
+      .onDisabled(
+        TabStyler()
+            .label(.color({{typePrefix}}Tokens.grayA8()))
+            .icon(.color({{typePrefix}}Tokens.grayA8()))
+            .color(const Color(0x00000000))
+            .containerEffects(.outline(.style(.none)))
+            .onSelected(
+              TabStyler().wrap(
+                .box(
+                  BoxStyler().border(
+                    .bottom(
+                      .color(
+                        {{typePrefix}}Tokens.grayA8(),
+                      ).width({{typePrefix}}Tokens.borderWidth2()),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+      )
+      .merge(style);
+}

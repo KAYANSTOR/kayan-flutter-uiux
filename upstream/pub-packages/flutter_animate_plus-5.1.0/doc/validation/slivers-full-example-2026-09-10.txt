@@ -1,0 +1,34 @@
+00:00 +0: loading <checkout>/example/test/playback_recipes_test.dart
+00:00 +0: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +1: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +2: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +3: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +4: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +5: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +6: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +7: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +8: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +9: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +10: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +11: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +12: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:00 +13: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:00 +14: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:00 +15: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:00 +16: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:00 +17: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:00 +18: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:00 +19: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:00 +20: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:00 +21: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:01 +22: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:01 +23: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:01 +24: <checkout>/example/test/example_test.dart: all demos fit 320.0 by 640.0
+00:01 +25: <checkout>/example/test/exploration_test.dart: preset category preserves the catalog and exposes real chains
+00:01 +26: <checkout>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:01 +27: <checkout>/example/test/exploration_test.dart: overview opens playback recipes
+00:01 +28: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:01 +29: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:01 +30: <checkout>/example/test/exploration_test.dart: overview shortcuts navigate to their demo
+00:01 +31: <checkout>/example/test/exploration_test.dart: all sections support large text at phone width
+00:01 +32: All tests passed!

@@ -1,0 +1,105 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'toggle_group.dart';
+
+// **************************************************************************
+// MixWidgetGenerator
+// **************************************************************************
+
+/// The application's ToggleGroup recipe.
+///
+/// Toggles that share one selection, drawn as one control: options edge to edge
+/// with no gap, the strip rounded and clipped as a whole, and the outline
+/// variant drawing one outline around the strip. Each option has the single
+/// toggle's states: `muted` under the pointer, `accent` while on.
+///
+/// `item` is the default every `RemixToggleGroupItem` resolves against, so one
+/// recipe styles the strip and its options.
+class VanillaToggleGroup<T> extends StatelessWidget {
+  const VanillaToggleGroup({
+    super.key,
+    this.variant = .ghost,
+    this.size = .medium,
+    this.style = const ToggleGroupStyler.create(),
+    required this.items,
+    required this.selectedValue,
+    this.onChanged,
+    this.enabled = true,
+    this.orientation = .horizontal,
+    this.loop = true,
+    this.semanticLabel,
+    this.excludeSemantics = false,
+  });
+
+  /// No fill and no border until an option is hovered or on.
+  const VanillaToggleGroup.ghost({
+    super.key,
+    this.size = .medium,
+    this.style = const ToggleGroupStyler.create(),
+    required this.items,
+    required this.selectedValue,
+    this.onChanged,
+    this.enabled = true,
+    this.orientation = .horizontal,
+    this.loop = true,
+    this.semanticLabel,
+    this.excludeSemantics = false,
+  }) : variant = VanillaToggleGroupVariant.ghost;
+
+  /// An `input` outline around the whole group, so the set is visible while
+  /// off.
+  const VanillaToggleGroup.outline({
+    super.key,
+    this.size = .medium,
+    this.style = const ToggleGroupStyler.create(),
+    required this.items,
+    required this.selectedValue,
+    this.onChanged,
+    this.enabled = true,
+    this.orientation = .horizontal,
+    this.loop = true,
+    this.semanticLabel,
+    this.excludeSemantics = false,
+  }) : variant = VanillaToggleGroupVariant.outline;
+
+  final VanillaToggleGroupVariant variant;
+
+  final VanillaToggleGroupSize size;
+
+  final ToggleGroupStyler style;
+
+  final List<RemixToggleGroupItem<T>> items;
+
+  final T? selectedValue;
+
+  final ValueChanged<T?>? onChanged;
+
+  final bool enabled;
+
+  final Axis orientation;
+
+  final bool loop;
+
+  final String? semanticLabel;
+
+  final bool excludeSemantics;
+
+  @override
+  Widget build(BuildContext _) {
+    return RemixToggleGroup<T>(
+      style: vanillaToggleGroupStyle(
+        variant: variant,
+        size: size,
+        style: style,
+      ),
+      items: items,
+      selectedValue: selectedValue,
+      onChanged: onChanged,
+      enabled: enabled,
+      orientation: orientation,
+      loop: loop,
+      semanticLabel: semanticLabel,
+      excludeSemantics: excludeSemantics,
+    );
+  }
+}

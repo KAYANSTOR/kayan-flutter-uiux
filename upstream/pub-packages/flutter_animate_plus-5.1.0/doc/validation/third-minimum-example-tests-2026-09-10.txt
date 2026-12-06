@@ -1,0 +1,53 @@
+00:00 +0: loading <minimum-sdk-copy>/example/test/repeat_demo_test.dart
+00:00 +0: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: initially hidden presence disposes before being shown
+00:00 +1: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: entry waits 500ms; exit retains the child until its 300ms fade completes
+00:00 +2: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: interruption cancels pending entry and continues from current opacity
+00:01 +3: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: disposing cancels delayed entry and exit timers
+00:02 +4: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: spring retargets within effect bounds and disposes while active
+00:02 +5: <minimum-sdk-copy>/example/test/playback_recipes_test.dart: spring recipe follows reduced motion and resumes on the next target
+00:02 +6: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:02 +7: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:02 +8: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:02 +9: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:03 +10: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:03 +11: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:03 +12: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:05 +13: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:05 +14: <minimum-sdk-copy>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:06 +15: <minimum-sdk-copy>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:07 +16: <minimum-sdk-copy>/example/test/about_page_test.dart: About is available from tab 0 and Back restores it
+00:09 +17: <minimum-sdk-copy>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:10 +18: <minimum-sdk-copy>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:11 +19: <minimum-sdk-copy>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:11 +20: <minimum-sdk-copy>/example/test/exploration_test.dart: pause holds controller time and resume excludes paused time
+00:11 +21: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +22: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +23: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +24: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +25: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +26: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:11 +27: <minimum-sdk-copy>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:12 +28: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +29: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +30: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +31: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +32: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +33: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:13 +34: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:14 +35: <minimum-sdk-copy>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:14 +36: <minimum-sdk-copy>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:14 +37: <minimum-sdk-copy>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:15 +38: <minimum-sdk-copy>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:15 +39: <minimum-sdk-copy>/example/test/example_test.dart: all demos fit 844.0 by 390.0
+00:16 +40: <minimum-sdk-copy>/example/test/exploration_test.dart: preset category preserves the catalog and exposes real chains
+00:16 +41: <minimum-sdk-copy>/example/test/exploration_test.dart: preset category preserves the catalog and exposes real chains
+00:16 +42: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:16 +43: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:17 +44: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:18 +45: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:18 +46: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:19 +47: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:19 +48: <minimum-sdk-copy>/example/test/exploration_test.dart: all sections support large text at phone width
+00:19 +49: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(390.0, 844.0)
+00:19 +50: <minimum-sdk-copy>/example/test/implicit_recipe_test.dart: reduced motion updates immediately and exposes its status
+00:20 +51: All tests passed!

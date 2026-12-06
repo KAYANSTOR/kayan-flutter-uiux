@@ -1,0 +1,112 @@
+import 'dart:math' as math;
+
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/effects.dart';
+import '../theme/tokens.dart';
+import 'checkbox.dart';
+import 'icon_button.dart';
+import 'select.dart';
+
+part 'data_table.g.dart';
+
+/// The application's DataTable recipe.
+///
+/// A table in a frame: `background` fill, `border` hairline and `radiusMd`
+/// corners around a header with no surface of its own. A row under the pointer
+/// sits on `muted` at half strength and a selected row on `muted`.
+///
+/// This recipe depends on other items (`checkbox`, `icon_button`, `select`):
+/// the selection column is a checkbox, the pager a pair of icon buttons and the
+/// page-size control a select, so the table is handed the application's own
+/// recipes rather than restating them.
+@MixWidget(target: RemixDataTable.new)
+DataTableStyler {{valuePrefix}}DataTableStyle({
+  DataTableStyler style = const DataTableStyler.create(),
+}) => DataTableStyler()
+    .color({{typePrefix}}Tokens.background())
+    .border(.color({{typePrefix}}Tokens.border()).width({{typePrefix}}Tokens.strokeHairline))
+    .borderRadius(.all(_frameRadius()))
+    .clipBehavior(Clip.antiAlias)
+    .headerRow(.border(_rowRule()))
+    .bodyRow(
+      BoxStyler()
+          .border(_rowRule())
+          .onHovered(.color({{valuePrefix}}Tint({{typePrefix}}Tokens.muted, 0.5)()))
+          .onSelected(.color({{typePrefix}}Tokens.muted())),
+    )
+    // Otherwise the last rule doubles up with the frame's bottom edge.
+    .lastBodyRow(.border(.bottom(.style(.none))))
+    // A header cell insets from the sides only; a body cell on every side.
+    .headerCell(.padding(.horizontal({{typePrefix}}Tokens.s2)))
+    .bodyCell(_cell())
+    .selectionCell(_cell())
+    .headerMinHeight({{typePrefix}}Tokens.controlLg)
+    .rowMinHeight({{typePrefix}}Tokens.controlMd)
+    .selectionColumnWidth({{typePrefix}}Tokens.controlLg)
+    // Medium weight is what makes a column name read as a label, not data.
+    .headerLabel(
+      .style(
+        {{typePrefix}}Tokens.textSm.mix(),
+      ).fontWeight(FontWeight.w500).color({{typePrefix}}Tokens.foreground()),
+    )
+    .cellText(
+      .style({{typePrefix}}Tokens.textSm.mix()).color({{typePrefix}}Tokens.foreground()),
+    )
+    .footerLabel(
+      .style({{typePrefix}}Tokens.textSm.mix()).color({{typePrefix}}Tokens.mutedForeground()),
+    )
+    .sortIcon(
+      .size({{typePrefix}}Tokens.iconSm).color({{typePrefix}}Tokens.mutedForeground()),
+    )
+    .sortIconSpacing({{typePrefix}}Tokens.s1)
+    .footer(
+      FlexBoxStyler()
+          .direction(.horizontal)
+          .crossAxisAlignment(.center)
+          .mainAxisAlignment(.end)
+          .minHeight({{typePrefix}}Tokens.controlLg)
+          .padding(
+            .symmetric(
+              horizontal: {{typePrefix}}Tokens.s3,
+              vertical: {{typePrefix}}Tokens.s2,
+            ),
+          )
+          .spacing({{typePrefix}}Tokens.s3)
+          .border(.top(_rule())),
+    )
+    .selectionCheckbox({{valuePrefix}}CheckboxStyle())
+    .pageButton({{valuePrefix}}IconButtonStyle(variant: .ghost, size: .small))
+    .pageSizeSelect({{valuePrefix}}SelectStyle())
+    .merge(style);
+
+/// The theme's control radius, clamped to half the header height.
+///
+/// The frame clips its rows, and the corner arc is carved out of the first and
+/// last rows, whose leading cell is the selection checkbox. Past this radius
+/// the clip would start cutting into the checkbox instead of trimming a fill.
+///
+/// A top-level final because `ContextToken` equality is resolver identity.
+final _frameRadius = ContextToken<Radius>((context) {
+  final radius = {{typePrefix}}Tokens.radiusMd.resolve(context);
+  const maximum = {{typePrefix}}Tokens.controlLg / 2;
+
+  return Radius.elliptical(
+    math.min(radius.x, maximum),
+    math.min(radius.y, maximum),
+  );
+});
+
+/// One `border` hairline, shared by every rule the table draws.
+BorderSideMix _rule() => BorderSideMix(
+  color: {{typePrefix}}Tokens.border(),
+  width: {{typePrefix}}Tokens.strokeHairline,
+);
+
+BoxBorderMix _rowRule() => .bottom(_rule());
+
+/// An 8px inset on every side, shared with the selection column so the
+/// columns line up.
+BoxStyler _cell() => BoxStyler().padding(.all({{typePrefix}}Tokens.s2));

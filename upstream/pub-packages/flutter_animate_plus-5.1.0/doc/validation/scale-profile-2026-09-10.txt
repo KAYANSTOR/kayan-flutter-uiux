@@ -1,0 +1,10 @@
+Samsung SM-S711B; Android 16 / API 36; Flutter 3.47.2; profile mode.
+Extracted renderer and SCALE_PROFILE records only; unrelated device logs omitted.
+One sequential pass with screen recording active; 1 s warmup + 3 s collection per case.
+
+[IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+SCALE_PROFILE {"case":"native","windowMs":3000,"frames":362,"buildP50us":688,"buildP95us":1319,"rasterP50us":2285,"rasterP95us":4711}
+SCALE_PROFILE {"case":"null","windowMs":3000,"frames":349,"buildP50us":805,"buildP95us":1740,"rasterP50us":1799,"rasterP95us":2937}
+SCALE_PROFILE {"case":"low","windowMs":3000,"frames":351,"buildP50us":845,"buildP95us":1429,"rasterP50us":2059,"rasterP95us":3238}
+SCALE_PROFILE {"case":"medium","windowMs":3000,"frames":351,"buildP50us":860,"buildP95us":1479,"rasterP50us":2270,"rasterP95us":3674}
+SCALE_PROFILE {"case":"high","windowMs":3000,"frames":364,"buildP50us":913,"buildP95us":1388,"rasterP50us":2398,"rasterP95us":3324}

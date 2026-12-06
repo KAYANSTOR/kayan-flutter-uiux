@@ -1,0 +1,24 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'skeleton.g.dart';
+
+/// The Fortal Skeleton recipe: a gray placeholder block that pulses.
+@MixWidget(target: RemixSkeleton.new)
+SkeletonStyler {{valuePrefix}}SkeletonStyle({
+  SkeletonStyler style = const SkeletonStyler.create(),
+}) {
+  return SkeletonStyler()
+      .container(
+        BoxStyler()
+            .minHeight({{typePrefix}}Tokens.space3())
+            .color({{typePrefix}}Tokens.grayA3())
+            .borderRadius(.all({{typePrefix}}Tokens.radius1())),
+      )
+      .pulseColor({{typePrefix}}Tokens.grayA4())
+      .duration({{typePrefix}}Tokens.skeletonPulseDuration())
+      .merge(style);
+}

@@ -1,0 +1,105 @@
+import 'dart:math' as math;
+
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'dialog.g.dart';
+
+/// The sizes a dialog comes in, from its padding and corners. Pixel values are
+/// at 100% theme scaling.
+enum {{typePrefix}}DialogSize {
+  /// 12px padding.
+  size1,
+
+  /// 16px padding.
+  size2,
+
+  /// 24px padding. The default.
+  size3,
+
+  /// 32px padding.
+  size4,
+}
+
+/// Padding that keeps the dialog off the screen edges: 16px at the sides and
+/// 32px at the top and bottom, or the safe area when that is larger. The
+/// bottom keeps at least 6% of the viewport height.
+final _dialogViewportInsets = ContextToken<EdgeInsetsGeometry>((context) {
+  final safeArea = MediaQuery.paddingOf(context);
+  final viewportHeight = MediaQuery.sizeOf(context).height;
+  final horizontal = {{typePrefix}}Tokens.space4.resolve(context);
+  final vertical = {{typePrefix}}Tokens.space6.resolve(context);
+
+  return EdgeInsets.fromLTRB(
+    math.max(safeArea.left, horizontal),
+    math.max(safeArea.top, vertical),
+    math.max(safeArea.right, horizontal),
+    math.max(safeArea.bottom, math.max(vertical, viewportHeight * 0.06)),
+  );
+});
+
+/// The Fortal Dialog recipe: a raised, blurred panel with a bold title.
+///
+/// The generated [{{typePrefix}}Dialog] defaults to [{{typePrefix}}DialogSize.size3],
+/// [Alignment.center], fills up to 600 logical pixels, preserves safe
+/// viewport insets, and is modal.
+@MixWidget(target: RemixDialog.new)
+DialogStyler {{valuePrefix}}DialogStyle({
+  {{typePrefix}}DialogSize size = .size3,
+  AlignmentGeometry align = Alignment.center,
+  DialogStyler style = const DialogStyler.create(),
+}) {
+  final radius = switch (size) {
+    .size1 || .size2 => {{typePrefix}}Tokens.radius4(),
+    .size3 || .size4 => {{typePrefix}}Tokens.radius5(),
+  };
+  final padding = switch (size) {
+    .size1 => {{typePrefix}}Tokens.space3(),
+    .size2 => {{typePrefix}}Tokens.space4(),
+    .size3 => {{typePrefix}}Tokens.space5(),
+    .size4 => {{typePrefix}}Tokens.space6(),
+  };
+
+  return DialogStyler()
+      .wrap(
+        .modifier(
+          PaddingModifierMix.create(padding: Prop.token(_dialogViewportInsets)),
+        ).align(alignment: align).orderOfModifiers([
+          PaddingModifier,
+          AlignModifier,
+        ]),
+      )
+      .title(
+        .style({{typePrefix}}Tokens.text5.mix())
+            .fontWeight({{typePrefix}}Tokens.fontWeightBold())
+            .color({{typePrefix}}Tokens.gray12())
+            .wrap(
+              .padding(EdgeInsetsMix.fromLTRB(0, 0, 0, {{typePrefix}}Tokens.space3())),
+            ),
+      )
+      .description(
+        TextStyler(
+          style: {{typePrefix}}Tokens.text3.mix(),
+        ).color({{typePrefix}}Tokens.gray12()),
+      )
+      .actions(
+        FlexBoxStyler()
+            .mainAxisAlignment(.end)
+            .spacing({{typePrefix}}Tokens.space3())
+            .margin(.top({{typePrefix}}Tokens.space5())),
+      )
+      .width({{typePrefix}}Tokens.dialogMaxWidth())
+      .padding(.all(padding))
+      .borderRadius(.all(radius))
+      .color({{typePrefix}}Tokens.colorPanel())
+      .decoration(
+        BoxDecorationMix.create(boxShadow: {{typePrefix}}Tokens.shadow6.mix()),
+      )
+      .containerEffects(
+        RemixBoxEffectsMix.backdropBlur({{typePrefix}}Tokens.panelBlur()),
+      )
+      .merge(style);
+}

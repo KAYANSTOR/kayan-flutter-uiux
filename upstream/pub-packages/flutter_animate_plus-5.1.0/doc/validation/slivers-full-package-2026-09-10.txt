@@ -1,0 +1,244 @@
+00:00 +0: loading <checkout>/test/animate_list_test.dart
+00:00 +0: <checkout>/test/extensions_test.dart: NumDurationExtensions
+00:00 +1: <checkout>/test/extensions_test.dart: OffsetCopyWithExtensions
+00:00 +2: <checkout>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:00 +3: <checkout>/test/reverse_curve_test.dart: reverse curve matches SDK across turns, endpoints and rebuilds
+00:00 +4: <checkout>/test/reverse_curve_test.dart: reverse curve matches SDK across turns, endpoints and rebuilds
+00:00 +5: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +6: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +7: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +8: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +9: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +10: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +11: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:00 +12: <checkout>/test/effect_builder_dependencies_test.dart: toggle builder updates inherited dependencies without toggling
+00:00 +13: <checkout>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:00 +14: <checkout>/test/value_notifier_transform_test.dart: direction uses transformed progress
+00:00 +15: <checkout>/test/value_notifier_transform_test.dart: transformed animated targets clamp and finish
+00:00 +16: <checkout>/test/value_notifier_transform_test.dart: non-finite transformation rejects attachment and updates
+00:00 +17: <checkout>/test/value_notifier_transform_test.dart: omitting transformer preserves raw values for controller bounds
+00:00 +18: <checkout>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:00 +19: <checkout>/test/scroll_unbounded_test.dart: unbounded scroll supports a finite explicit pixel range
+00:00 +20: <checkout>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:00 +21: <checkout>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:00 +22: <checkout>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:00 +23: <checkout>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:01 +24: <checkout>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:01 +25: <checkout>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:01 +26: <checkout>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:01 +27: <checkout>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:01 +28: <checkout>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:01 +29: <checkout>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:01 +29: <checkout>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +30: <checkout>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +31: <checkout>/test/size_effect_test.dart: fractional size follows available parent bounds
+00:01 +31: <checkout>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +32: <checkout>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +33: <checkout>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +34: <checkout>/test/size_effect_test.dart: height leaves width intrinsic and fractional width can overflow
+00:01 +34: <checkout>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: true)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:01 +35: <checkout>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: true)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+00:01 +36: <checkout>/test/size_effect_test.dart: size endpoints reject negative and nonfinite dimensions
+00:01 +37: <checkout>/test/size_effect_test.dart: pixel size updates the tappable layout during playback
+00:01 +38: <checkout>/test/size_effect_test.dart: fractional overflow follows parent hit-test boundaries
+00:01 +39: <checkout>/test/size_effect_test.dart: tight parent constraints win over an absolute endpoint
+00:01 +40: <checkout>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:01 +41: <checkout>/test/preset_effects_test.dart: every new preset is available in declarative and extension syntax
+00:01 +42: <checkout>/test/preset_effects_test.dart: every new preset is available in declarative and extension syntax
+00:01 +43: <checkout>/test/adapters_test.dart: animated adapters follow frame time and can reattach
+00:01 +44: <checkout>/test/preset_effects_test.dart: existing extension variations match declarative base-effect values
+00:01 +45: <checkout>/test/adapters_test.dart: animated zero-duration adapter reaches target immediately
+00:01 +46: <checkout>/test/adapters_test.dart: animated zero-duration adapter reaches target immediately
+00:01 +47: <checkout>/test/animate_defaults_test.dart: nested defaults resolve explicit, previous and local precedence
+00:01 +48: <checkout>/test/preset_effects_test.dart: all named presets render their endpoints and midpoint
+00:01 +49: <checkout>/test/preset_effects_test.dart: all named presets render their endpoints and midpoint
+00:01 +50: <checkout>/test/preset_effects_test.dart: all named presets render their endpoints and midpoint
+00:01 +51: <checkout>/test/preset_effects_test.dart: all named presets render their endpoints and midpoint
+00:01 +52: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +53: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +54: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +55: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +55: <checkout>/test/core_test.dart: warn
+[flutter_animate_plus] testing warn()
+00:01 +56: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +57: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +58: <checkout>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:01 +59: <checkout>/test/core_test.dart: curved tween w/ 1000s duration
+00:01 +60: <checkout>/test/core_test.dart: curved tween w/ 1000s duration
+00:01 +61: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +62: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +63: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +64: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +65: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +66: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +67: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +68: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +69: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:01 +70: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=false
+00:01 +71: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=true
+00:01 +72: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=false
+00:02 +73: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=true
+00:02 +74: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=false
+00:02 +75: <checkout>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=true
+00:02 +76: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +77: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +78: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +79: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +80: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +81: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +82: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +83: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +84: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +85: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +86: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +87: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +88: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:02 +89: <checkout>/test/effects/color_test.dart: ColorEffect: core
+00:02 +90: <checkout>/test/effects/elevation_test.dart: ElevationEffect: core
+00:02 +91: <checkout>/test/effects/box_shadow_test.dart: BoxShadowEffect: core
+00:02 +92: <checkout>/test/effects/shake_test.dart: ShakeEffect: shake
+00:02 +93: <checkout>/test/effects/custom_test.dart: CustomEffect: core
+00:02 +94: <checkout>/test/effects/custom_test.dart: CustomEffect: core
+00:02 +95: <checkout>/test/effects/shake_test.dart: ShakeEffect: shakeY
+00:02 +96: <checkout>/test/effects/flip_test.dart: FlipEffect: flip
+00:03 +97: <checkout>/test/effects/flip_test.dart: FlipEffect: flip
+00:03 +98: <checkout>/test/effects/slide_test.dart: SlideEffect: slide
+00:03 +99: <checkout>/test/effects/slide_test.dart: SlideEffect: slide
+00:03 +100: <checkout>/test/effects/slide_test.dart: SlideEffect: slide
+00:03 +101: <checkout>/test/effects/flip_test.dart: FlipEffect: flipV
+00:03 +102: <checkout>/test/effects/slide_test.dart: SlideEffect: slideX
+00:03 +103: <checkout>/test/effects/slide_test.dart: SlideEffect: slideY
+00:03 +104: <checkout>/test/effects/blur_test.dart: BlurEffect: blur
+00:03 +105: <checkout>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+00:03 +106: <checkout>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+00:03 +107: <checkout>/test/effects/blur_test.dart: BlurEffect: blurX
+00:03 +108: <checkout>/test/effects/scale_test.dart: ScaleEffect: scale
+00:03 +109: <checkout>/test/effects/scale_test.dart: ScaleEffect: scale
+00:03 +110: <checkout>/test/effects/scale_test.dart: ScaleEffect: scaleXY
+00:03 +111: <checkout>/test/effects/scale_test.dart: ScaleEffect: scaleX
+00:03 +112: <checkout>/test/effects/scale_test.dart: ScaleEffect: scaleY
+00:03 +113: <checkout>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+00:03 +114: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+00:03 +115: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+00:03 +116: <checkout>/test/effects/folow_path_test.dart: BlurEffect: blur
+00:03 +117: <checkout>/test/effects/folow_path_test.dart: BlurEffect: blur
+00:04 +118: <checkout>/test/effects/effect_test.dart: Effect: inherit duration
+00:04 +119: <checkout>/test/effects/move_test.dart: MoveEffect: move
+00:04 +120: <checkout>/test/effects/swap_test.dart: SwapEffect: core
+00:04 +121: <checkout>/test/effects/move_test.dart: MoveEffect: moveX
+00:04 +122: <checkout>/test/effects/swap_test.dart: SwapEffect: fade out/in using swap
+00:04 +123: <checkout>/test/effects/swap_test.dart: SwapEffect: fade out/in using swap
+00:04 +124: <checkout>/test/effects/rotate_test.dart: RotateEffect: core
+00:04 +125: <checkout>/test/effects/fade_test.dart: FadeEffect: core
+00:04 +126: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+00:04 +127: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+00:04 +128: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+00:04 +129: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+00:04 +130: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: maintain = true
+00:04 +131: <checkout>/test/effects/tint_test.dart: TintEffect: untint
+00:04 +132: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: maintain = false
+00:04 +133: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: hide
+00:04 +134: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: show
+00:04 +135: <checkout>/test/animation_adapter_test.dart: source progress, replacement, detach and ownership
+00:04 +136: <checkout>/test/animation_adapter_test.dart: source progress, replacement, detach and ownership
+00:04 +137: <checkout>/test/lifecycle_test.dart: unmounting leaves external controller usable without callbacks
+00:05 +138: <checkout>/test/animation_adapter_test.dart: switcher retains outgoing children through rapid replacements
+00:05 +139: <checkout>/test/animation_adapter_test.dart: switcher retains outgoing children through rapid replacements
+00:05 +140: <checkout>/test/animation_adapter_test.dart: switcher retains outgoing children through rapid replacements
+00:05 +140: <checkout>/test/lifecycle_test.dart: an updated target cancels pending delayed playback
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:05 +141: <checkout>/test/animation_adapter_test.dart: switcher retains outgoing children through rapid replacements
+00:05 +142: <checkout>/test/lifecycle_test.dart: zero-duration callbacks run init then play then complete
+00:05 +143: <checkout>/test/animation_adapter_test.dart: clamps source overshoot and rejects non-finite progress
+00:05 +144: <checkout>/test/lifecycle_test.dart: onPlay can still stop playback before it advances
+00:05 +145: <checkout>/test/lifecycle_test.dart: onPlay can replace playback with a repeating animation
+00:05 +146: <checkout>/test/lifecycle_test.dart: initial target ignores global delay
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:05 +147: <checkout>/test/lifecycle_test.dart: initial value ignores global delay when autoplaying
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+00:05 +148: <checkout>/test/lifecycle_test.dart: autoplay updates start and stop an existing animation
+00:05 +149: All tests passed!

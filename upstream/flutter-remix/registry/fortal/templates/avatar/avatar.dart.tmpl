@@ -1,0 +1,175 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'avatar.g.dart';
+
+/// The sizes an avatar comes in. Pixel values are at 100% theme scaling.
+enum {{typePrefix}}AvatarSize {
+  /// 24px square.
+  size1,
+
+  /// 32px square.
+  size2,
+
+  /// 40px square. The default.
+  size3,
+
+  /// 48px square.
+  size4,
+
+  /// 64px square.
+  size5,
+
+  /// 80px square.
+  size6,
+
+  /// 96px square.
+  size7,
+
+  /// 128px square.
+  size8,
+
+  /// 160px square.
+  size9,
+}
+
+/// The looks an avatar comes in.
+enum {{typePrefix}}AvatarVariant {
+  /// A tinted accent fill under accent text.
+  soft,
+
+  /// The accent's solid fill under its contrast text.
+  solid,
+}
+
+/// The Fortal Avatar recipe.
+///
+/// It reads top to bottom: the size and fallback text, then the variant's
+/// colors. The corners turn into a circle when the theme radius is `full`.
+///
+/// [highContrast] moves the solid fill, and the text of the soft variant, to
+/// accent step 12.
+///
+/// [fallbackLength] selects the pinned one- or two-character fallback
+/// typography. Pass `2` when [RemixAvatar.label] contains two initials.
+@MixWidget(target: RemixAvatar.new)
+AvatarStyler {{valuePrefix}}AvatarStyle({
+  {{typePrefix}}AvatarVariant variant = .soft,
+  {{typePrefix}}AvatarSize size = .size3,
+  bool highContrast = false,
+  int fallbackLength = 1,
+  AvatarStyler style = const AvatarStyler.create(),
+}) => _base(size, fallbackLength: fallbackLength)
+    .merge(switch (variant) {
+      .soft => _soft(highContrast),
+      .solid => _solid(highContrast),
+    })
+    .merge(style);
+
+/// The square, corner, fallback text and icon size of each step.
+AvatarStyler _base({{typePrefix}}AvatarSize size, {required int fallbackLength}) {
+  final (:dimension, :icon, :radius) = switch (size) {
+    .size1 => (
+      dimension: {{typePrefix}}Tokens.space5(),
+      icon: {{typePrefix}}Tokens.space3(),
+      radius: {{typePrefix}}Tokens.radius2OrFull(),
+    ),
+    .size2 => (
+      dimension: {{typePrefix}}Tokens.space6(),
+      icon: {{typePrefix}}Tokens.space4(),
+      radius: {{typePrefix}}Tokens.radius2OrFull(),
+    ),
+    .size3 => (
+      dimension: {{typePrefix}}Tokens.space7(),
+      icon: {{typePrefix}}Tokens.avatarIconSize3(),
+      radius: {{typePrefix}}Tokens.radius3OrFull(),
+    ),
+    .size4 => (
+      dimension: {{typePrefix}}Tokens.space8(),
+      icon: {{typePrefix}}Tokens.space5(),
+      radius: {{typePrefix}}Tokens.radius3OrFull(),
+    ),
+    .size5 => (
+      dimension: {{typePrefix}}Tokens.space9(),
+      icon: {{typePrefix}}Tokens.space6(),
+      radius: {{typePrefix}}Tokens.radius4OrFull(),
+    ),
+    .size6 => (
+      dimension: {{typePrefix}}Tokens.avatarSize6(),
+      icon: {{typePrefix}}Tokens.space7(),
+      radius: {{typePrefix}}Tokens.radius5OrFull(),
+    ),
+    .size7 => (
+      dimension: {{typePrefix}}Tokens.avatarSize7(),
+      icon: {{typePrefix}}Tokens.space8(),
+      radius: {{typePrefix}}Tokens.radius5OrFull(),
+    ),
+    .size8 => (
+      dimension: {{typePrefix}}Tokens.avatarSize8(),
+      icon: {{typePrefix}}Tokens.space9(),
+      radius: {{typePrefix}}Tokens.radius6OrFull(),
+    ),
+    .size9 => (
+      dimension: {{typePrefix}}Tokens.avatarSize9(),
+      icon: {{typePrefix}}Tokens.avatarIconSize9(),
+      radius: {{typePrefix}}Tokens.radius6OrFull(),
+    ),
+  };
+
+  return AvatarStyler()
+      .clipBehavior(.hardEdge)
+      .label(
+        TextStyler(
+          style: _fallbackText(size, fallbackLength).mix(),
+        ).fontWeight({{typePrefix}}Tokens.fontWeightMedium()),
+      )
+      .icon(.size(icon).color({{typePrefix}}Tokens.accentContentAlpha()))
+      .size(dimension, dimension)
+      .borderRadius(.all(radius));
+}
+
+/// The fallback text style. The first four sizes have a one-character and a
+/// two-character style; larger sizes have one.
+TextStyleToken _fallbackText({{typePrefix}}AvatarSize size, int fallbackLength) =>
+    switch ((size, fallbackLength == 2)) {
+      (.size1, false) => {{typePrefix}}Tokens.avatarFallback1One,
+      (.size1, true) => {{typePrefix}}Tokens.avatarFallback1Two,
+      (.size2, false) => {{typePrefix}}Tokens.avatarFallback2One,
+      (.size2, true) => {{typePrefix}}Tokens.avatarFallback2Two,
+      (.size3, false) => {{typePrefix}}Tokens.avatarFallback3One,
+      (.size3, true) => {{typePrefix}}Tokens.avatarFallback3Two,
+      (.size4, false) => {{typePrefix}}Tokens.avatarFallback4One,
+      (.size4, true) => {{typePrefix}}Tokens.avatarFallback4Two,
+      (.size5, _) => {{typePrefix}}Tokens.avatarFallback5,
+      (.size6, _) => {{typePrefix}}Tokens.avatarFallback6,
+      (.size7, _) => {{typePrefix}}Tokens.avatarFallback7,
+      (.size8, _) => {{typePrefix}}Tokens.avatarFallback8,
+      (.size9, _) => {{typePrefix}}Tokens.avatarFallback9,
+    };
+
+AvatarStyler _soft(bool highContrast) {
+  final content = highContrast
+      ? {{typePrefix}}Tokens.accent12()
+      : {{typePrefix}}Tokens.accentContentAlpha();
+
+  return AvatarStyler()
+      .color({{typePrefix}}Tokens.accentA3())
+      .labelColor(content)
+      .iconColor(content);
+}
+
+AvatarStyler _solid(bool highContrast) {
+  final content = highContrast
+      ? {{typePrefix}}Tokens.accent1()
+      : {{typePrefix}}Tokens.accentContrast();
+
+  return AvatarStyler()
+      .color(
+        highContrast ? {{typePrefix}}Tokens.accent12() : {{typePrefix}}Tokens.accentSolid(),
+      )
+      .labelColor(content)
+      .iconColor(content);
+}

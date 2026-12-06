@@ -1,0 +1,58 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'popover.g.dart';
+
+/// The sizes a popover comes in, from its padding and corners. Pixel values
+/// are at 100% theme scaling.
+enum {{typePrefix}}PopoverSize {
+  /// 12px padding.
+  size1,
+
+  /// 16px padding. The default.
+  size2,
+
+  /// 24px padding.
+  size3,
+
+  /// 32px padding.
+  size4,
+}
+
+/// The Fortal Popover recipe: a raised, blurred panel in a 1px frame.
+///
+/// The generated [{{typePrefix}}Popover] defaults to [{{typePrefix}}PopoverSize.size2], a
+/// 480-pixel maximum width, and no arrow.
+@MixWidget(target: RemixPopover.new)
+PopoverStyler {{valuePrefix}}PopoverStyle({
+  {{typePrefix}}PopoverSize size = .size2,
+  PopoverStyler style = const PopoverStyler.create(),
+}) {
+  final radius = switch (size) {
+    .size1 || .size2 => {{typePrefix}}Tokens.radius4(),
+    .size3 || .size4 => {{typePrefix}}Tokens.radius5(),
+  };
+  final padding = switch (size) {
+    .size1 => {{typePrefix}}Tokens.space3(),
+    .size2 => {{typePrefix}}Tokens.space4(),
+    .size3 => {{typePrefix}}Tokens.space5(),
+    .size4 => {{typePrefix}}Tokens.space6(),
+  };
+
+  return PopoverStyler()
+      .border(.color({{typePrefix}}Tokens.gray7()).width({{typePrefix}}Tokens.borderWidth1()))
+      .maxWidth({{typePrefix}}Tokens.popoverMaxWidth())
+      .padding(.all(padding))
+      .borderRadius(.all(radius))
+      .color({{typePrefix}}Tokens.colorPanel())
+      .decoration(
+        BoxDecorationMix.create(boxShadow: {{typePrefix}}Tokens.shadow5.mix()),
+      )
+      .containerEffects(
+        RemixBoxEffectsMix.backdropBlur({{typePrefix}}Tokens.panelBlur()),
+      )
+      .merge(style);
+}

@@ -1,0 +1,7 @@
+pubspec_overrides.yaml
+.vscode/*
+.cursor/*
+test/*
+# The generator, its lock, and its evidence stay in the repository; consumers
+# need only lib/. The SVG masters live outside this package, in design/icons.
+tool/*

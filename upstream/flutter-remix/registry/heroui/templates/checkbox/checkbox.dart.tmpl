@@ -1,0 +1,95 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+
+part 'checkbox.g.dart';
+
+/// HeroUI checkbox variants.
+enum {{typePrefix}}CheckboxVariant {
+  /// The field surface fill, with its shadow.
+  primary,
+
+  /// The `default` fill.
+  secondary,
+}
+
+/// HeroUI recipe for [RemixCheckbox].
+///
+/// [invalid] paints the error treatment; validation stays with the app.
+/// [minimumTapTargetSize] sets the widget's default tap target to 24px, the
+/// size of HeroUI's `touch-target` utility; the style itself does not read it.
+@MixWidget(target: RemixCheckbox.new)
+CheckboxStyler {{valuePrefix}}CheckboxStyle({
+  {{typePrefix}}CheckboxVariant variant = .primary,
+  bool invalid = false,
+  Size minimumTapTargetSize = {{valuePrefix}}CheckboxTapTarget,
+  CheckboxStyler style = const CheckboxStyler.create(),
+}) {
+  final field = switch (variant) {
+    .primary => {{valuePrefix}}PrimaryFieldFill,
+    .secondary => {{valuePrefix}}SecondaryFieldFill,
+  };
+  final fill = invalid ? {{typePrefix}}Tokens.danger : {{typePrefix}}Tokens.accent;
+  final mark = invalid
+      ? {{typePrefix}}Tokens.dangerForeground
+      : {{typePrefix}}Tokens.accentForeground;
+  final label = invalid ? {{typePrefix}}Tokens.danger : {{typePrefix}}Tokens.foreground;
+
+  return CheckboxStyler()
+      .size(_control, _control)
+      .alignment(.center)
+      .borderRadius(.all({{typePrefix}}Tokens.radiusMd()))
+      .color(field.rest())
+      .indicator(.size(_checkmark).color(mark()))
+      .label({{valuePrefix}}LabelText.color(label()))
+      .labelSpacing({{valuePrefix}}ControlGap)
+      .onSelected(.color(fill()))
+      .onIndeterminate(.color(fill()).indicator(.size(_indeterminate)))
+      .onFocusVisible(.containerEffects({{valuePrefix}}FocusRing()))
+      .animate({{typePrefix}}Tokens.selectionMotion)
+      .merge(
+        variant == .primary
+            ? CheckboxStyler().containerEffects({{valuePrefix}}SurfaceEffects())
+            : null,
+      )
+      .merge(
+        variant == .primary && !invalid
+            ? CheckboxStyler().onHovered(
+                CheckboxStyler().onSelected(.color({{typePrefix}}Tokens.accentHover())),
+              )
+            : null,
+      )
+      .merge(
+        invalid
+            // The 1px danger outline shows only while unselected.
+            ? CheckboxStyler()
+                  .containerEffects({{valuePrefix}}InvalidRing())
+                  .onSelected(.containerEffects(.outline(.style(.none))))
+                  .onIndeterminate(.containerEffects(.outline(.style(.none))))
+            : CheckboxStyler().onIndeterminate(
+                CheckboxStyler().onPressed(.color({{typePrefix}}Tokens.accentHover())),
+              ),
+      )
+      .onDisabled(
+        CheckboxStyler()
+            .label(.color({{valuePrefix}}DisabledLabelColor(danger: invalid)()))
+            .wrap(.opacity({{typePrefix}}Tokens.disabledOpacity)),
+      )
+      .merge(style);
+}
+
+/// The 24px square of the `touch-target` utility (`utilities/index.css`)
+/// around the 16px control. Upstream draws that utility as an overlay and
+/// `checkbox.css` 3.2.6 does not apply it; here it is a layout minimum.
+const {{valuePrefix}}CheckboxTapTarget = Size.square(24);
+
+/// `.checkbox__control`: `size-4`.
+const _control = 16.0;
+
+/// The check mark svg's `size-2.5` and the indeterminate line's `size-3`
+/// (`checkbox.css`). Remix's glyphs nearly fill their box, so the box sizes
+/// the mark.
+const _checkmark = 10.0;
+const _indeterminate = 12.0;

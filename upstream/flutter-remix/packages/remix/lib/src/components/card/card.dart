@@ -1,0 +1,13 @@
+library remix_card;
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:mix/mix.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+
+import '../../utilities/remix_style.dart';
+import '../../rendering/remix_box_effects.dart';
+
+part 'card_spec.dart';
+part 'card_widget.dart';
+part 'card.g.dart';

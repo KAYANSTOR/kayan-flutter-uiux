@@ -1,0 +1,738 @@
+import 'dart:collection' show UnmodifiableListView;
+import 'dart:math' as math;
+
+import 'package:flutter/foundation.dart' show listEquals;
+import 'package:flutter/widgets.dart';
+import 'package:remix/remix.dart';
+
+import 'computed.dart';
+import 'fortal_colors.dart' as colors;
+import 'palette.dart';
+import 'theme_scope.dart' show {{typePrefix}}Theme;
+import 'tokens.dart';
+
+/// Paired Fortal themes, named for Fortaleza landscapes and coastal materials.
+/// Each choice owns its accent and subtly tinted neutral scales. Error
+/// roles use a dedicated red palette that is not a selectable accent.
+enum {{typePrefix}}AccentColor { orla, mar, ceu, serra, sol, duna, caju }
+
+/// Theme-level radius multipliers.
+enum {{typePrefix}}Radius { none, small, medium, large, full }
+
+/// Background treatment used by floating panels.
+enum {{typePrefix}}PanelBackground { solid, translucent }
+
+/// Discrete theme scaling values supported by Fortal.
+enum {{typePrefix}}Scaling {
+  percent90(0.9),
+  percent95(0.95),
+  percent100(1.0),
+  percent105(1.05),
+  percent110(1.1);
+
+  const {{typePrefix}}Scaling(this.factor);
+
+  /// Numeric multiplier represented by this preset.
+  final double factor;
+}
+
+/// Appearance selection for a Fortal scope. A root defaults to system;
+/// a nested scope inherits its parent's selection when mode is omitted.
+enum {{typePrefix}}ThemeMode { system, light, dark }
+
+/// Partial theme values applied by a [{{typePrefix}}Theme].
+@immutable
+class {{typePrefix}}ThemeConfig {
+  const {{typePrefix}}ThemeConfig({
+    this.accent,
+    this.accentPalette,
+    this.brightness,
+    this.panelBackground,
+    this.radius,
+    this.scaling,
+    this.hasBackground,
+  });
+
+  final {{typePrefix}}AccentColor? accent;
+
+  /// Optional seed-generated brand palette, overriding the named accent.
+  final {{typePrefix}}ColorTheme? accentPalette;
+  final Brightness? brightness;
+  final {{typePrefix}}PanelBackground? panelBackground;
+  final {{typePrefix}}Radius? radius;
+  final {{typePrefix}}Scaling? scaling;
+  final bool? hasBackground;
+
+  bool get isDark => brightness == .dark;
+
+  {{typePrefix}}ThemeConfig copyWith({
+    {{typePrefix}}AccentColor? accent,
+    {{typePrefix}}ColorTheme? accentPalette,
+    Brightness? brightness,
+    {{typePrefix}}PanelBackground? panelBackground,
+    {{typePrefix}}Radius? radius,
+    {{typePrefix}}Scaling? scaling,
+    bool? hasBackground,
+  }) => {{typePrefix}}ThemeConfig(
+    accent: accent ?? this.accent,
+    accentPalette:
+        accentPalette ?? (accent == null ? this.accentPalette : null),
+    brightness: brightness ?? this.brightness,
+    panelBackground: panelBackground ?? this.panelBackground,
+    radius: radius ?? this.radius,
+    scaling: scaling ?? this.scaling,
+    hasBackground: hasBackground ?? this.hasBackground,
+  );
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is {{typePrefix}}ThemeConfig &&
+          accent == other.accent &&
+          accentPalette == other.accentPalette &&
+          brightness == other.brightness &&
+          panelBackground == other.panelBackground &&
+          radius == other.radius &&
+          scaling == other.scaling &&
+          hasBackground == other.hasBackground;
+
+  @override
+  int get hashCode => Object.hash(
+    accent,
+    accentPalette,
+    brightness,
+    panelBackground,
+    radius,
+    scaling,
+    hasBackground,
+  );
+}
+
+/// Fully resolved theme values inherited by a Fortal subtree.
+@immutable
+class {{typePrefix}}ThemeData extends {{typePrefix}}ThemeConfig {
+  const {{typePrefix}}ThemeData({
+    required {{typePrefix}}AccentColor super.accent,
+    super.accentPalette,
+    required Brightness super.brightness,
+    required {{typePrefix}}PanelBackground super.panelBackground,
+    required {{typePrefix}}Radius super.radius,
+    required {{typePrefix}}Scaling super.scaling,
+    required bool super.hasBackground,
+  });
+
+  /// The preset's light appearance, with editable design options.
+  const {{typePrefix}}ThemeData.light({
+    {{typePrefix}}AccentColor accent = {{typePrefix}}AccentColor.orla,
+    {{typePrefix}}ColorTheme? accentPalette,
+    {{typePrefix}}PanelBackground panelBackground = {{typePrefix}}PanelBackground.solid,
+    {{typePrefix}}Radius radius = {{typePrefix}}Radius.medium,
+    {{typePrefix}}Scaling scaling = {{typePrefix}}Scaling.percent100,
+    bool hasBackground = true,
+  }) : this(
+         accent: accent,
+         accentPalette: accentPalette,
+         brightness: Brightness.light,
+         panelBackground: panelBackground,
+         radius: radius,
+         scaling: scaling,
+         hasBackground: hasBackground,
+       );
+
+  /// The preset's dark appearance, with editable design options.
+  const {{typePrefix}}ThemeData.dark({
+    {{typePrefix}}AccentColor accent = {{typePrefix}}AccentColor.orla,
+    {{typePrefix}}ColorTheme? accentPalette,
+    {{typePrefix}}PanelBackground panelBackground = {{typePrefix}}PanelBackground.solid,
+    {{typePrefix}}Radius radius = {{typePrefix}}Radius.medium,
+    {{typePrefix}}Scaling scaling = {{typePrefix}}Scaling.percent100,
+    bool hasBackground = true,
+  }) : this(
+         accent: accent,
+         accentPalette: accentPalette,
+         brightness: Brightness.dark,
+         panelBackground: panelBackground,
+         radius: radius,
+         scaling: scaling,
+         hasBackground: hasBackground,
+       );
+
+  @override
+  {{typePrefix}}AccentColor get accent => super.accent!;
+  @override
+  Brightness get brightness => super.brightness!;
+  @override
+  {{typePrefix}}PanelBackground get panelBackground => super.panelBackground!;
+  @override
+  {{typePrefix}}Radius get radius => super.radius!;
+  @override
+  {{typePrefix}}Scaling get scaling => super.scaling!;
+  @override
+  bool get hasBackground => super.hasBackground!;
+
+  @override
+  bool get isDark => brightness == .dark;
+
+  @override
+  {{typePrefix}}ThemeData copyWith({
+    {{typePrefix}}AccentColor? accent,
+    {{typePrefix}}ColorTheme? accentPalette,
+    Brightness? brightness,
+    {{typePrefix}}PanelBackground? panelBackground,
+    {{typePrefix}}Radius? radius,
+    {{typePrefix}}Scaling? scaling,
+    bool? hasBackground,
+  }) => {{typePrefix}}ThemeData(
+    accent: accent ?? this.accent,
+    accentPalette:
+        accentPalette ?? (accent == null ? this.accentPalette : null),
+    brightness: brightness ?? this.brightness,
+    panelBackground: panelBackground ?? this.panelBackground,
+    radius: radius ?? this.radius,
+    scaling: scaling ?? this.scaling,
+    hasBackground: hasBackground ?? this.hasBackground,
+  );
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is {{typePrefix}}ThemeData &&
+          accent == other.accent &&
+          accentPalette == other.accentPalette &&
+          brightness == other.brightness &&
+          panelBackground == other.panelBackground &&
+          radius == other.radius &&
+          scaling == other.scaling &&
+          hasBackground == other.hasBackground;
+
+  @override
+  int get hashCode => Object.hash(
+    accent,
+    accentPalette,
+    brightness,
+    panelBackground,
+    radius,
+    scaling,
+    hasBackground,
+  );
+}
+
+/// The token maps already built, by theme.
+///
+/// A scope rebuilds whenever its parent does, and nested scopes are common: a
+/// table of status badges holds one per row. Building a map resolves every
+/// computed role, so each distinct theme is built once and then shared. The
+/// same instance also lets Mix skip comparing the map entry by entry.
+final _scopeTokens = <{{typePrefix}}ThemeData, Map<MixToken<Object?>, Object>>{};
+
+/// Themes kept before the cache starts over. An application has two
+/// appearances and a handful of nested accents; a theme animated through
+/// custom palettes must not grow the cache without bound.
+const _scopeTokensLimit = 64;
+
+/// Returns the token map for a Fortal scope. Used by [{{typePrefix}}Theme].
+///
+/// The map is shared between scopes with an equal [theme] and cannot be
+/// modified.
+Map<MixToken<Object?>, Object> build{{typePrefix}}ScopeTokens({{typePrefix}}ThemeData theme) {
+  final cached = _scopeTokens[theme];
+  if (cached != null) return cached;
+  if (_scopeTokens.length >= _scopeTokensLimit) _scopeTokens.clear();
+
+  return _scopeTokens[theme] = Map.unmodifiable(_buildScopeTokens(theme));
+}
+
+Map<MixToken<Object?>, Object> _buildScopeTokens({{typePrefix}}ThemeData theme) {
+  final tokens = resolve{{typePrefix}}Tokens(theme);
+  final scaling = theme.scaling.factor;
+  final shadows = build{{typePrefix}}Shadows(isDark: theme.isDark, colors: tokens);
+  // Error roles never follow the accent or a custom palette.
+  final error = theme.isDark
+      ? colors.{{valuePrefix}}Error.dark.scale
+      : colors.{{valuePrefix}}Error.light.scale;
+
+  final colorTokens = {
+    // Role and functional tokens
+    {{typePrefix}}Tokens.colorBackground: tokens.colorBackground,
+    {{typePrefix}}Tokens.colorSurface: tokens.colorSurface,
+    {{typePrefix}}Tokens.segmentedControlIndicatorBackground: theme.isDark
+        ? tokens.gray.scale.alphaStep(3)
+        : tokens.colorBackground,
+    {{typePrefix}}Tokens.colorPanelSolid: tokens.colorPanelSolid,
+    {{typePrefix}}Tokens.colorPanelTranslucent: tokens.colorPanelTranslucent,
+    {{typePrefix}}Tokens.colorPanel: theme.panelBackground == .solid
+        ? tokens.colorPanelSolid
+        : tokens.colorPanelTranslucent,
+    {{typePrefix}}Tokens.colorOverlay: tokens.colorOverlay,
+    {{typePrefix}}Tokens.controlBorder: tokens.controlBorder,
+    {{typePrefix}}Tokens.accentThumbRing: tokens.accentThumbRing,
+    {{typePrefix}}Tokens.sliderHighContrastOverlay: theme.isDark
+        ? const Color(0x00000000)
+        : tokens.blackAlpha[8]!,
+    {{typePrefix}}Tokens.error3: error.step(3),
+    {{typePrefix}}Tokens.error7: error.step(7),
+    {{typePrefix}}Tokens.error8: error.step(8),
+    {{typePrefix}}Tokens.error9: error.step(9),
+    {{typePrefix}}Tokens.error11: error.step(11),
+    {{typePrefix}}Tokens.error12: error.step(12),
+    {{typePrefix}}Tokens.errorA7: error.alphaStep(7),
+    ..._accentColorTokens(tokens),
+    // Gray steps
+    {{typePrefix}}Tokens.gray1: tokens.gray.scale.step(1),
+    {{typePrefix}}Tokens.gray2: tokens.gray.scale.step(2),
+    {{typePrefix}}Tokens.gray3: tokens.gray.scale.step(3),
+    {{typePrefix}}Tokens.gray4: tokens.gray.scale.step(4),
+    {{typePrefix}}Tokens.gray5: tokens.gray.scale.step(5),
+    {{typePrefix}}Tokens.gray6: tokens.gray.scale.step(6),
+    {{typePrefix}}Tokens.gray7: tokens.gray.scale.step(7),
+    {{typePrefix}}Tokens.gray8: tokens.gray.scale.step(8),
+    {{typePrefix}}Tokens.gray9: tokens.gray.scale.step(9),
+    {{typePrefix}}Tokens.gray10: tokens.gray.scale.step(10),
+    {{typePrefix}}Tokens.gray11: tokens.gray.scale.step(11),
+    {{typePrefix}}Tokens.gray12: tokens.gray.scale.step(12),
+    // Gray role tokens (from resolved colors)
+    {{typePrefix}}Tokens.graySurface: tokens.gray.surface,
+    {{typePrefix}}Tokens.grayIndicator: tokens.gray.indicator,
+    {{typePrefix}}Tokens.grayTrack: tokens.gray.track,
+    {{typePrefix}}Tokens.grayContrast: tokens.gray.contrast,
+    // Gray alpha a1..a12
+    {{typePrefix}}Tokens.grayA1: tokens.gray.scale.alphaStep(1),
+    {{typePrefix}}Tokens.grayA2: tokens.gray.scale.alphaStep(2),
+    {{typePrefix}}Tokens.grayA3: tokens.gray.scale.alphaStep(3),
+    {{typePrefix}}Tokens.grayA4: tokens.gray.scale.alphaStep(4),
+    {{typePrefix}}Tokens.grayA5: tokens.gray.scale.alphaStep(5),
+    {{typePrefix}}Tokens.grayA6: tokens.gray.scale.alphaStep(6),
+    {{typePrefix}}Tokens.grayA7: tokens.gray.scale.alphaStep(7),
+    {{typePrefix}}Tokens.grayA8: tokens.gray.scale.alphaStep(8),
+    {{typePrefix}}Tokens.grayA9: tokens.gray.scale.alphaStep(9),
+    {{typePrefix}}Tokens.grayA10: tokens.gray.scale.alphaStep(10),
+    {{typePrefix}}Tokens.grayA11: tokens.gray.scale.alphaStep(11),
+    {{typePrefix}}Tokens.grayA12: tokens.gray.scale.alphaStep(12),
+    // Neutral helpers derived from primitives
+    {{typePrefix}}Tokens.blackA1: tokens.blackAlpha[1]!,
+    {{typePrefix}}Tokens.blackA2: tokens.blackAlpha[2]!,
+    {{typePrefix}}Tokens.blackA3: tokens.blackAlpha[3]!,
+    {{typePrefix}}Tokens.blackA4: tokens.blackAlpha[4]!,
+    {{typePrefix}}Tokens.blackA5: tokens.blackAlpha[5]!,
+    {{typePrefix}}Tokens.blackA6: tokens.blackAlpha[6]!,
+    {{typePrefix}}Tokens.blackA7: tokens.blackAlpha[7]!,
+    {{typePrefix}}Tokens.blackA8: tokens.blackAlpha[8]!,
+    {{typePrefix}}Tokens.blackA9: tokens.blackAlpha[9]!,
+    {{typePrefix}}Tokens.blackA10: tokens.blackAlpha[10]!,
+    {{typePrefix}}Tokens.blackA11: tokens.blackAlpha[11]!,
+    {{typePrefix}}Tokens.blackA12: tokens.blackAlpha[12]!,
+    {{typePrefix}}Tokens.whiteA1: tokens.whiteAlpha[1]!,
+    {{typePrefix}}Tokens.whiteA2: tokens.whiteAlpha[2]!,
+    {{typePrefix}}Tokens.whiteA3: tokens.whiteAlpha[3]!,
+    {{typePrefix}}Tokens.whiteA4: tokens.whiteAlpha[4]!,
+    {{typePrefix}}Tokens.whiteA5: tokens.whiteAlpha[5]!,
+    {{typePrefix}}Tokens.whiteA6: tokens.whiteAlpha[6]!,
+    {{typePrefix}}Tokens.whiteA7: tokens.whiteAlpha[7]!,
+    {{typePrefix}}Tokens.whiteA8: tokens.whiteAlpha[8]!,
+    {{typePrefix}}Tokens.whiteA9: tokens.whiteAlpha[9]!,
+    {{typePrefix}}Tokens.whiteA10: tokens.whiteAlpha[10]!,
+    {{typePrefix}}Tokens.whiteA11: tokens.whiteAlpha[11]!,
+    {{typePrefix}}Tokens.whiteA12: tokens.whiteAlpha[12]!,
+    {{typePrefix}}Tokens.shadowStroke: tokens.shadowStroke,
+    {{typePrefix}}Tokens.grayStroke3: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(3),
+      tokens.gray.scale.step(3),
+      0.25,
+    ),
+    {{typePrefix}}Tokens.grayStroke4: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(4),
+      tokens.gray.scale.step(4),
+      0.25,
+    ),
+    {{typePrefix}}Tokens.grayStroke5: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(5),
+      tokens.gray.scale.step(5),
+      0.25,
+    ),
+    {{typePrefix}}Tokens.grayStroke6: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(6),
+      tokens.gray.scale.step(6),
+      0.25,
+    ),
+    {{typePrefix}}Tokens.grayStroke7: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(7),
+      tokens.gray.scale.step(7),
+      0.25,
+    ),
+    {{typePrefix}}Tokens.dataTableBorder: mixOklabPremultiplied(
+      tokens.gray.scale.alphaStep(5),
+      tokens.gray.scale.step(6),
+      0.5,
+    ),
+  };
+  final allTokens = <MixToken<Object?>, Object>{
+    ...colorTokens,
+    {{typePrefix}}Tokens.panelBlur:
+        theme.panelBackground == {{typePrefix}}PanelBackground.translucent ? 64.0 : 0.0,
+    {{typePrefix}}Tokens.activityMaxHeight: 200.0 * scaling,
+    {{typePrefix}}Tokens.dataTableSortIconSize1: 14.0 * scaling,
+    {{typePrefix}}Tokens.dataTableSortIconSize3: 18.0 * scaling,
+    // ignore: deprecated_member_use_from_same_package
+    {{typePrefix}}Tokens.planMaxHeight: 220.0 * scaling,
+    // ignore: deprecated_member_use_from_same_package
+    {{typePrefix}}Tokens.messageAvatarSize: 28.0 * scaling,
+    {{typePrefix}}Tokens.messageContentMaxWidth: 768.0 * scaling,
+    {{typePrefix}}Tokens.messageCollapsedHeight: 72.0 * scaling,
+    // ignore: deprecated_member_use_from_same_package
+    {{typePrefix}}Tokens.composerFieldMinHeight: 56.0 * scaling,
+    {{typePrefix}}Tokens.touchTargetMin: 40.0 * math.max(1.0, scaling),
+    {{typePrefix}}Tokens.sidebarDestinationMinHeight: 40.0 * math.max(1.0, scaling),
+    {{typePrefix}}Tokens.popoverMaxWidth: 480.0 * scaling,
+    {{typePrefix}}Tokens.dialogMaxWidth: 600.0 * scaling,
+    {{typePrefix}}Tokens.toastMaxWidth: 360.0 * scaling,
+    {{typePrefix}}Tokens.space1: 4.0 * scaling,
+    {{typePrefix}}Tokens.space2: 8.0 * scaling,
+    {{typePrefix}}Tokens.space3: 12.0 * scaling,
+    {{typePrefix}}Tokens.space4: 16.0 * scaling,
+    {{typePrefix}}Tokens.space5: 24.0 * scaling,
+    {{typePrefix}}Tokens.space6: 32.0 * scaling,
+    {{typePrefix}}Tokens.space7: 40.0 * scaling,
+    {{typePrefix}}Tokens.space8: 48.0 * scaling,
+    {{typePrefix}}Tokens.space9: 64.0 * scaling,
+    {{typePrefix}}Tokens.spinnerSize3: 20.0 * scaling,
+    {{typePrefix}}Tokens.avatarSize6: 80.0 * scaling,
+    {{typePrefix}}Tokens.avatarSize7: 96.0 * scaling,
+    {{typePrefix}}Tokens.avatarSize8: 128.0 * scaling,
+    {{typePrefix}}Tokens.avatarSize9: 160.0 * scaling,
+    {{typePrefix}}Tokens.avatarIconSize3: 20.0 * scaling,
+    {{typePrefix}}Tokens.avatarIconSize9: 80.0 * scaling,
+    {{typePrefix}}Tokens.badgePaddingY1: 2.0 * scaling,
+    {{typePrefix}}Tokens.checkboxSize1: 14.0 * scaling,
+    {{typePrefix}}Tokens.checkboxSize3: 20.0 * scaling,
+    {{typePrefix}}Tokens.checkboxIndicatorSize1: 9.0 * scaling,
+    {{typePrefix}}Tokens.checkboxIndicatorSize2: 10.0 * scaling,
+    {{typePrefix}}Tokens.radioIndicatorSize1: 5.6 * scaling,
+    {{typePrefix}}Tokens.radioIndicatorSize2: 6.4 * scaling,
+    {{typePrefix}}Tokens.checkboxRadius1: _scaledRadiusToken(
+      theme.radius,
+      scaling,
+      3.0 * 0.875,
+    ),
+    {{typePrefix}}Tokens.checkboxRadius3: _scaledRadiusToken(
+      theme.radius,
+      scaling,
+      3.0 * 1.25,
+    ),
+    {{typePrefix}}Tokens.switchHeight2: 20.0 * scaling,
+    {{typePrefix}}Tokens.switchWidth1: 28.0 * scaling,
+    {{typePrefix}}Tokens.switchWidth2: 36.0 * scaling,
+    {{typePrefix}}Tokens.switchWidth3: 44.0 * scaling,
+    {{typePrefix}}Tokens.switchThumbSize1: 16.0 * scaling - 2.0,
+    {{typePrefix}}Tokens.switchThumbSize2: 20.0 * scaling - 2.0,
+    {{typePrefix}}Tokens.switchThumbSize3: 24.0 * scaling - 2.0,
+    {{typePrefix}}Tokens.progressHeight2: 6.0 * scaling,
+    {{typePrefix}}Tokens.sliderTrackSize1: 6.0 * scaling,
+    {{typePrefix}}Tokens.sliderTrackSize3: 10.0 * scaling,
+    {{typePrefix}}Tokens.sliderThumbSize1: 13.0 * scaling,
+    {{typePrefix}}Tokens.sliderThumbSize3: 19.0 * scaling,
+    {{typePrefix}}Tokens.textAreaMinHeight3: 80.0,
+    {{typePrefix}}Tokens.dataListRowGap3: 20.0 * scaling,
+    {{typePrefix}}Tokens.dataListLabelMinWidth: 120.0,
+    {{typePrefix}}Tokens.tabInnerPaddingY1: 2.0 * scaling,
+    {{typePrefix}}Tokens.tabActiveLetterSpacing1: -0.12 * scaling,
+    {{typePrefix}}Tokens.tabActiveLetterSpacing2: -0.14 * scaling,
+    {{typePrefix}}Tokens.selectIndicatorWidth1: 20.0 * scaling,
+    {{typePrefix}}Tokens.selectIndicatorSize2: 10.0 * scaling,
+    {{typePrefix}}Tokens.selectTriggerIndicatorSize12: 9.0,
+    {{typePrefix}}Tokens.selectTriggerIndicatorSize3: 11.0,
+    {{typePrefix}}Tokens.selectGhostMarginX12: -8.0 * scaling,
+    {{typePrefix}}Tokens.selectGhostMarginY12: -4.0 * scaling,
+    {{typePrefix}}Tokens.selectGhostMarginX3: -12.0 * scaling,
+    {{typePrefix}}Tokens.selectGhostMarginY3: -6.0 * scaling,
+    ..._radiusTokensFor(theme.radius, scaling),
+
+    ...shadows,
+    {{typePrefix}}Tokens.baseButtonGhostMarginX12: -8.0 * scaling,
+    {{typePrefix}}Tokens.baseButtonGhostMarginY12: -4.0 * scaling,
+    {{typePrefix}}Tokens.baseButtonGhostMarginX3: -12.0 * scaling,
+    {{typePrefix}}Tokens.baseButtonGhostMarginY3: -8.0 * scaling,
+    {{typePrefix}}Tokens.baseButtonGhostMarginX4: -16.0 * scaling,
+    {{typePrefix}}Tokens.baseButtonGhostMarginY4: -8.0 * scaling,
+    {{typePrefix}}Tokens.iconButtonGhostMargin1: -4.0 * scaling,
+    {{typePrefix}}Tokens.iconButtonGhostMargin2: -8.0 * scaling,
+    {{typePrefix}}Tokens.iconButtonGhostMargin3: -8.0 * scaling,
+    {{typePrefix}}Tokens.iconButtonGhostMargin4: -12.0 * scaling,
+    {{typePrefix}}Tokens.cardGhostMargin1: -12.0 * scaling,
+    {{typePrefix}}Tokens.cardGhostMargin2: -16.0 * scaling,
+    {{typePrefix}}Tokens.cardGhostMargin3: -24.0 * scaling,
+    {{typePrefix}}Tokens.cardGhostMargin4: -32.0 * scaling,
+    {{typePrefix}}Tokens.cardGhostMargin5: -48.0 * scaling,
+    {{typePrefix}}Tokens.borderWidth1: 1.0,
+    {{typePrefix}}Tokens.borderWidth2: 2.0,
+    {{typePrefix}}Tokens.focusRingWidth: 2.0,
+    {{typePrefix}}Tokens.focusRingOffset: 2.0,
+    {{typePrefix}}Tokens.text1: TextStyle(
+      fontSize: 12.0 * scaling,
+      letterSpacing: 0.0025 * 12.0 * scaling,
+      height: 16.0 / 12.0,
+    ),
+    {{typePrefix}}Tokens.text2: TextStyle(
+      fontSize: 14.0 * scaling,
+      letterSpacing: 0.0,
+      height: 20.0 / 14.0,
+    ),
+    {{typePrefix}}Tokens.text3: TextStyle(
+      fontSize: 16.0 * scaling,
+      letterSpacing: 0.0,
+      height: 24.0 / 16.0,
+    ),
+    {{typePrefix}}Tokens.text4: TextStyle(
+      fontSize: 18.0 * scaling,
+      letterSpacing: -0.0025 * 18.0 * scaling,
+      height: 26.0 / 18.0,
+    ),
+    {{typePrefix}}Tokens.text5: TextStyle(
+      fontSize: 20.0 * scaling,
+      letterSpacing: -0.005 * 20.0 * scaling,
+      height: 28.0 / 20.0,
+    ),
+    {{typePrefix}}Tokens.text6: TextStyle(
+      fontSize: 24.0 * scaling,
+      letterSpacing: -0.00625 * 24.0 * scaling,
+      height: 30.0 / 24.0,
+    ),
+    {{typePrefix}}Tokens.text7: TextStyle(
+      fontSize: 28.0 * scaling,
+      letterSpacing: -0.0075 * 28.0 * scaling,
+      height: 36.0 / 28.0,
+    ),
+    {{typePrefix}}Tokens.text8: TextStyle(
+      fontSize: 36.0 * scaling,
+      letterSpacing: -0.01 * 36.0 * scaling,
+      height: 40.0 / 36.0,
+    ),
+    {{typePrefix}}Tokens.text9: TextStyle(
+      fontSize: 60.0 * scaling,
+      letterSpacing: -0.025 * 60.0 * scaling,
+      height: 1.0,
+    ),
+    {{typePrefix}}Tokens.avatarFallback1One: _avatarFallbackText(
+      fontSize: 14,
+      letterSpacing: 0.0025 * 12,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback1Two: _avatarFallbackText(
+      fontSize: 12,
+      letterSpacing: 0.0025 * 12,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback2One: _avatarFallbackText(
+      fontSize: 16,
+      letterSpacing: 0,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback2Two: _avatarFallbackText(
+      fontSize: 14,
+      letterSpacing: 0,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback3One: _avatarFallbackText(
+      fontSize: 18,
+      letterSpacing: 0,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback3Two: _avatarFallbackText(
+      fontSize: 16,
+      letterSpacing: 0,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback4One: _avatarFallbackText(
+      fontSize: 20,
+      letterSpacing: -0.0025 * 18,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback4Two: _avatarFallbackText(
+      fontSize: 18,
+      letterSpacing: -0.0025 * 18,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback5: _avatarFallbackText(
+      fontSize: 24,
+      letterSpacing: -0.00625 * 24,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback6: _avatarFallbackText(
+      fontSize: 28,
+      letterSpacing: -0.0075 * 28,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback7: _avatarFallbackText(
+      fontSize: 28,
+      letterSpacing: -0.0075 * 28,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback8: _avatarFallbackText(
+      fontSize: 36,
+      letterSpacing: -0.01 * 36,
+      scaling: scaling,
+    ),
+    {{typePrefix}}Tokens.avatarFallback9: _avatarFallbackText(
+      fontSize: 60,
+      letterSpacing: -0.025 * 60,
+      scaling: scaling,
+    ),
+
+    // Font weights (token values)
+    {{typePrefix}}Tokens.fontWeightLight: FontWeight.w300,
+    {{typePrefix}}Tokens.fontWeightRegular: FontWeight.w400,
+    {{typePrefix}}Tokens.fontWeightSemibold: FontWeight.w600,
+    {{typePrefix}}Tokens.fontWeightMedium: FontWeight.w500,
+    // Match Fortal font weights (bold = 700)
+    {{typePrefix}}Tokens.fontWeightBold: FontWeight.w700,
+
+    // Durations (token values)
+    // ignore: deprecated_member_use_from_same_package
+    {{typePrefix}}Tokens.transitionFast: const Duration(milliseconds: 100),
+    // ignore: deprecated_member_use_from_same_package
+    {{typePrefix}}Tokens.transitionSlow: const Duration(milliseconds: 300),
+    {{typePrefix}}Tokens.skeletonPulseDuration: const Duration(milliseconds: 1000),
+  };
+
+  return {
+    for (final MapEntry(:key, :value) in allTokens.entries)
+      key: switch (value) {
+        List<RemixBoxShadow>() => _ValueList(value),
+        List<BoxShadow>() => _ValueList(value),
+        _ => value,
+      },
+  };
+}
+
+/// An unmodifiable list that compares by value.
+///
+/// [MixScope] decides whether to notify token readers by comparing the old and
+/// new token maps value by value, and a plain [List] equals only itself. The
+/// shadow tokens are lists, so without this every rebuild of an unchanged
+/// theme would restyle every widget that reads a Fortal token.
+class _ValueList<E> extends UnmodifiableListView<E> {
+  _ValueList(super.source);
+
+  @override
+  bool operator ==(Object other) =>
+      other is _ValueList<E> && listEquals(this, other);
+
+  @override
+  int get hashCode => Object.hashAll(this);
+}
+
+TextStyle _avatarFallbackText({
+  required double fontSize,
+  required double letterSpacing,
+  required double scaling,
+}) => TextStyle(
+  fontSize: fontSize * scaling,
+  letterSpacing: letterSpacing * scaling,
+  height: 1,
+);
+
+Map<RadiusToken, Radius> _radiusTokensFor({{typePrefix}}Radius radius, double scaling) {
+  final factor = _radiusFactor(radius);
+  final thumb = switch (radius) {
+    .none || .small => const Radius.circular(0.5),
+    .medium || .large || .full => const Radius.circular(9999.0),
+  };
+  Radius scaled(double base) => Radius.circular(base * factor * scaling);
+  Radius larger(Radius first, Radius second) => Radius.elliptical(
+    first.x > second.x ? first.x : second.x,
+    first.y > second.y ? first.y : second.y,
+  );
+  final radius1 = scaled(3.0);
+  final radius2 = scaled(4.0);
+  final radius3 = scaled(6.0);
+  final radius4 = scaled(8.0);
+  final radius5 = scaled(12.0);
+  final radius6 = scaled(16.0);
+  final full = radius == .full ? const Radius.circular(9999.0) : Radius.zero;
+  Radius progressRadius(double height) {
+    final thumbBase = switch (radius) {
+      .none || .small => 0.5,
+      .medium || .large || .full => 9999.0,
+    };
+    return Radius.circular(math.max(factor * height / 3, factor * thumbBase));
+  }
+
+  return {
+    {{typePrefix}}Tokens.radius1: radius1,
+    {{typePrefix}}Tokens.radius2: radius2,
+    {{typePrefix}}Tokens.radius3: radius3,
+    {{typePrefix}}Tokens.radius4: radius4,
+    {{typePrefix}}Tokens.radius5: radius5,
+    {{typePrefix}}Tokens.radius6: radius6,
+    {{typePrefix}}Tokens.radiusFull: full,
+    {{typePrefix}}Tokens.radiusThumb: thumb,
+    {{typePrefix}}Tokens.radiusCircle: const Radius.circular(9999.0),
+    {{typePrefix}}Tokens.radius1OrFull: larger(radius1, full),
+    {{typePrefix}}Tokens.radius2OrFull: larger(radius2, full),
+    {{typePrefix}}Tokens.radius3OrFull: larger(radius3, full),
+    {{typePrefix}}Tokens.radius4OrFull: larger(radius4, full),
+    {{typePrefix}}Tokens.radius5OrFull: larger(radius5, full),
+    {{typePrefix}}Tokens.radius6OrFull: larger(radius6, full),
+    {{typePrefix}}Tokens.radius1OrThumb: larger(radius1, thumb),
+    {{typePrefix}}Tokens.radius2OrThumb: larger(radius2, thumb),
+    {{typePrefix}}Tokens.progressRadius1: progressRadius(4.0 * scaling),
+    {{typePrefix}}Tokens.progressRadius2: progressRadius(6.0 * scaling),
+    {{typePrefix}}Tokens.progressRadius3: progressRadius(8.0 * scaling),
+    {{typePrefix}}Tokens.sliderTrackRadius1: progressRadius(6.0 * scaling),
+    {{typePrefix}}Tokens.sliderTrackRadius2: progressRadius(8.0 * scaling),
+    {{typePrefix}}Tokens.sliderTrackRadius3: progressRadius(10.0 * scaling),
+  };
+}
+
+double _radiusFactor({{typePrefix}}Radius radius) => switch (radius) {
+  .none => 0.0,
+  .small => 0.75,
+  .medium => 1.0,
+  .large || .full => 1.5,
+};
+
+Radius _scaledRadiusToken({{typePrefix}}Radius radius, double scaling, double base) =>
+    Radius.circular(base * scaling * _radiusFactor(radius));
+
+Map<ColorToken, Color> _accentColorTokens({{typePrefix}}ThemeColors tokens) {
+  final scale = tokens.accent.scale;
+
+  return {
+    {{typePrefix}}Tokens.accentSurface: tokens.accent.surface,
+    {{typePrefix}}Tokens.accentIndicator: tokens.accent.indicator,
+    {{typePrefix}}Tokens.accentTrack: tokens.accent.track,
+    {{typePrefix}}Tokens.accentMarkHover: tokens.accent.markHover,
+    {{typePrefix}}Tokens.accentContrast: tokens.accent.contrast,
+    {{typePrefix}}Tokens.accentSolid: tokens.accent.solid,
+    {{typePrefix}}Tokens.accentSolidHover: tokens.accent.solidHover,
+    {{typePrefix}}Tokens.accentContent: tokens.accentContent,
+    {{typePrefix}}Tokens.accentContentAlpha: tokens.accentContentAlpha,
+    {{typePrefix}}Tokens.accentIndicatorContrast: tokens.accentIndicatorContrast,
+    {{typePrefix}}Tokens.focus8: tokens.focus8,
+    {{typePrefix}}Tokens.focusA5: tokens.focusA5,
+    {{typePrefix}}Tokens.focusA8: tokens.focusA8,
+    {{typePrefix}}Tokens.accent1: scale.step(1),
+    {{typePrefix}}Tokens.accent2: scale.step(2),
+    {{typePrefix}}Tokens.accent3: scale.step(3),
+    {{typePrefix}}Tokens.accent4: scale.step(4),
+    {{typePrefix}}Tokens.accent5: scale.step(5),
+    {{typePrefix}}Tokens.accent6: scale.step(6),
+    {{typePrefix}}Tokens.accent7: scale.step(7),
+    {{typePrefix}}Tokens.accent8: scale.step(8),
+    {{typePrefix}}Tokens.accent9: scale.step(9),
+    {{typePrefix}}Tokens.accent10: scale.step(10),
+    {{typePrefix}}Tokens.accent11: scale.step(11),
+    {{typePrefix}}Tokens.accent12: scale.step(12),
+    {{typePrefix}}Tokens.accentA1: scale.alphaStep(1),
+    {{typePrefix}}Tokens.accentA2: scale.alphaStep(2),
+    {{typePrefix}}Tokens.accentA3: scale.alphaStep(3),
+    {{typePrefix}}Tokens.accentA4: scale.alphaStep(4),
+    {{typePrefix}}Tokens.accentA5: scale.alphaStep(5),
+    {{typePrefix}}Tokens.accentA6: scale.alphaStep(6),
+    {{typePrefix}}Tokens.accentA7: scale.alphaStep(7),
+    {{typePrefix}}Tokens.accentA8: scale.alphaStep(8),
+    {{typePrefix}}Tokens.accentA9: scale.alphaStep(9),
+    {{typePrefix}}Tokens.accentA10: scale.alphaStep(10),
+    {{typePrefix}}Tokens.accentA11: scale.alphaStep(11),
+    {{typePrefix}}Tokens.accentA12: scale.alphaStep(12),
+  };
+}

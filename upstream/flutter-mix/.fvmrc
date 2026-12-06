@@ -1,0 +1,9 @@
+{
+  "flutter": "3.44.0",
+  "flavors": {
+    "prod": "stable",
+    "mincompat": "3.44.0"
+  },
+  "runPubGetOnSdkChanges": true,
+  "updateGitIgnore": false
+}

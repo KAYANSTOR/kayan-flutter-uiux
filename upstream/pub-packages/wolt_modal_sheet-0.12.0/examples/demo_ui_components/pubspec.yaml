@@ -1,0 +1,25 @@
+name: demo_ui_components
+description: Module to contain commonly shared ui components in example modules
+publish_to: "none"
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  equatable: ^2.0.5
+  collection: ^1.16.0
+  wolt_responsive_layout_grid: ^0.0.3
+  google_fonts: 6.0.0
+  wolt_modal_sheet:
+    path: ../..
+
+  material_ui: ^1.0.0
+dev_dependencies:
+  flutter_lints: ^2.0.1
+  test: ^1.18.2
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,152 @@
+# Miscellaneous
+*.class
+.superpowers/
+*.log
+*.pyc
+*.swp
+.DS_Store
+.context/
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Public skills live in /skills; keep CLI-installed local copies untracked.
+/.agents/
+/.claude/skills
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Ignoring native folders of the example as they can be re-generated easily using:
+# flutter create --platforms=android,ios,web,windows,macos .
+**/example/android/
+**/example/ios/
+**/example/web/
+**/example/windows/
+**/example/macos/
+**/example/linux/
+
+# Gallery web runners are tracked; other platforms can be generated locally.
+/examples/*/android/
+/examples/*/ios/
+/examples/*/windows/
+/examples/*/macos/
+/examples/*/linux/
+/examples/*/.metadata
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# MacOs related
+**/Pods/
+**/macos/Flutter/ephemeral
+**/xcuserdata/
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+
+# iOS/XCode related
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Exceptions to above rules.
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3
+demo/.fvm/flutter_sdk
+website/tsconfig.tsbuildinfo
+node_modules
+
+# FVM 
+
+.packages
+.pub/
+.dart_tool/
+pubspec_overrides.yaml
+pubspec.lock
+
+# FVM Version Cache
+.fvm/
+.flutter_env
+packages/remix/context.md
+packages/mix/.cody/ignore
+
+.cursor
+.orbit
+CLAUDE.md
+!packages/mix_winds/CLAUDE.md
+.augment/env/setup.sh
+
+# API compatibility reports
+api-compat-*.md
+website/.next/
+website/.yarn/
+website/.yarnrc.yml
+website/.pnp.*
+website/public/_pagefind/
+
+# Claude Code
+CLAUDE.md
+!packages/mix_winds/CLAUDE.md
+.claude/settings.local.json
+
+# Flutter web previews (generated via: packages/mix_docs_preview/scripts/build_web_previews.sh)
+# These are built and deployed separately, not committed to git
+website/public/previews/
+
+# Playwright
+website/playwright-report/
+website/test-results/
+
+# The mix_winds example has a hand-authored web showcase. Keep its source
+# in version control while excluding parity evidence generated during builds.
+!packages/mix_winds/example/web/
+!packages/mix_winds/example/web/**
+packages/mix_winds/example/web/generated/

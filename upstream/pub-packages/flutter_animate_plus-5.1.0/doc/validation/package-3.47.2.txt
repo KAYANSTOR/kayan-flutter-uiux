@@ -1,0 +1,84 @@
+00:00 +0: loading <checkout>/test/animate_list_test.dart
+00:00 +0: <checkout>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:00 +1: <checkout>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:01 +2: <checkout>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +3: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:05 +4: <checkout>/test/animate_list_test.dart: AnimateList: core
+00:06 +5: <checkout>/test/effect_builder_dependencies_test.dart: toggle builder updates inherited dependencies without toggling
+00:08 +6: <checkout>/test/zero_delay_test.dart: zero delay callbacks run after the first build
+00:09 +7: <checkout>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:09 +8: <checkout>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:09 +9: <checkout>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:10 +9: <checkout>/test/core_test.dart: warn
+[48;5;229m[38;5;0m[flutter_animate_plus] testing warn()[0m
+00:13 +10: <checkout>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:13 +11: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:13 +12: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:13 +13: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:13 +14: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:18 +15: <checkout>/test/effects/toggle_test.dart: ToggleEffect: core
+00:18 +16: <checkout>/test/core_test.dart: linear tween w/ 500ms duration
+00:19 +17: <checkout>/test/core_test.dart: delayed tween
+00:19 +18: <checkout>/test/core_test.dart: delayed animate
+00:20 +19: <checkout>/test/effects/then_test.dart: ThenEffect: core
+00:23 +20: <checkout>/test/effects/color_test.dart: ColorEffect: core
+00:25 +21: <checkout>/test/effects/elevation_test.dart: ElevationEffect: core
+00:26 +22: <checkout>/test/effects/box_shadow_test.dart: BoxShadowEffect: core
+00:30 +23: <checkout>/test/effects/custom_test.dart: CustomEffect: core
+00:37 +24: <checkout>/test/effects/shake_test.dart: ShakeEffect: shake
+00:59 +25: <checkout>/test/effects/saturate_test.dart: SaturateEffect: saturate
+01:00 +26: <checkout>/test/effects/saturate_test.dart: SaturateEffect: saturate
+01:01 +27: <checkout>/test/effects/saturate_test.dart: SaturateEffect: saturate
+01:01 +28: <checkout>/test/effects/slide_test.dart: SlideEffect: slide
+01:02 +29: <checkout>/test/effects/slide_test.dart: SlideEffect: slide
+01:04 +30: <checkout>/test/effects/flip_test.dart: FlipEffect: flip
+01:05 +31: <checkout>/test/effects/flip_test.dart: FlipEffect: flip
+01:07 +32: <checkout>/test/effects/flip_test.dart: FlipEffect: flip
+01:20 +33: <checkout>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+01:21 +34: <checkout>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+01:22 +35: <checkout>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+01:26 +36: <checkout>/test/effects/scale_test.dart: ScaleEffect: scale
+01:29 +37: <checkout>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+01:30 +38: <checkout>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+01:32 +39: <checkout>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+01:33 +40: <checkout>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+01:45 +41: <checkout>/test/effects/blur_test.dart: BlurEffect: blur
+01:45 +42: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+01:45 +43: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+01:46 +44: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+01:46 +45: <checkout>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+01:47 +46: <checkout>/test/effects/align_test.dart: AlignEffect: align
+01:49 +47: <checkout>/test/effects/folow_path_test.dart: BlurEffect: blur
+01:51 +48: <checkout>/test/effects/swap_test.dart: SwapEffect: core
+01:54 +49: <checkout>/test/effects/swap_test.dart: SwapEffect: core
+01:55 +50: <checkout>/test/effects/effect_test.dart: Effect: inherit duration
+01:55 +51: <checkout>/test/effects/effect_test.dart: Effect: inherit duration
+01:56 +52: <checkout>/test/effects/move_test.dart: MoveEffect: move
+01:59 +53: <checkout>/test/effects/move_test.dart: MoveEffect: moveX
+02:00 +54: <checkout>/test/effects/move_test.dart: MoveEffect: moveY
+02:01 +55: <checkout>/test/effects/rotate_test.dart: RotateEffect: core
+02:03 +56: <checkout>/test/effects/fade_test.dart: FadeEffect: core
+02:06 +57: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: maintain = true
+02:07 +58: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+02:07 +59: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+02:07 +60: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+02:07 +61: <checkout>/test/effects/tint_test.dart: TintEffect: tint
+02:07 +62: <checkout>/test/effects/visibility_test.dart: VisibilityEffect: hide
+02:07 +63: <checkout>/test/effects/tint_test.dart: TintEffect: untint
+02:07 +64: <checkout>/test/effects/tint_test.dart: TintEffect: untint
+02:07 +65: <checkout>/test/effects/tint_test.dart: TintEffect: untint
+02:07 +66: <checkout>/test/lifecycle_test.dart: disposing cancels delayed playback
+02:09 +67: <checkout>/test/lifecycle_test.dart: unmounting leaves external controller usable without callbacks
+02:09 +68: <checkout>/test/lifecycle_test.dart: replacing external controller removes previous status listener
+02:09 +69: <checkout>/test/lifecycle_test.dart: controllers can switch internal to external to internal
+02:09 +70: <checkout>/test/lifecycle_test.dart: an updated target cancels pending delayed playback
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.target[0m
+02:09 +71: <checkout>/test/lifecycle_test.dart: zero-duration callbacks run init then play then complete
+02:09 +72: <checkout>/test/lifecycle_test.dart: onPlay can still stop playback before it advances
+02:09 +73: <checkout>/test/lifecycle_test.dart: onPlay can replace playback with a repeating animation
+02:09 +74: <checkout>/test/lifecycle_test.dart: initial target ignores global delay
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.target[0m
+02:09 +75: <checkout>/test/lifecycle_test.dart: initial value ignores global delay when autoplaying
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.value[0m
+02:09 +76: <checkout>/test/lifecycle_test.dart: autoplay updates start and stop an existing animation
+02:09 +77: All tests passed!

@@ -1,0 +1,16 @@
+review still running: codex elapsed=60s pid=93104 cpu=1.0s/60s(2%) rss=46M state=S
+review still running: codex elapsed=120s pid=93104 cpu=0.1s/60s(0%) rss=79M state=S
+review still running: codex elapsed=180s pid=93104 cpu=0.1s/60s(0%) rss=83M state=S
+review still running: codex elapsed=240s pid=93104 cpu=0.2s/60s(0%) rss=74M state=S
+review still running: codex elapsed=300s pid=93104 cpu=0.2s/60s(0%) rss=76M state=S
+review still running: codex elapsed=360s pid=93104 cpu=0.1s/60s(0%) rss=76M state=S
+autoreview target: local
+branch: codex/issue-stages
+engine: codex
+model: gpt-5.5
+tools: on
+web_search: on
+bundle: 913617 chars
+autoreview clean: no accepted/actionable findings reported
+overall: patch is correct (0.72)
+I did not find any actionable defects in the reviewed change bundle within the requested scope. The new presence/spring APIs, public exports, example integration, links, and deployment metadata appear consistent with the stated contracts.

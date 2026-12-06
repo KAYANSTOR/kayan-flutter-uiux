@@ -1,0 +1,41 @@
+00:00 +0: loading <checkout>/example/test/repeat_demo_test.dart
+00:00 +0: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +1: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +2: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +3: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +4: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +5: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +6: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +7: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +8: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +9: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +10: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +11: <checkout>/example/test/visibility_recipe_test.dart: lazy rows wait for visibility and history survives disposal
+00:00 +12: <checkout>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:00 +13: <checkout>/example/test/repeat_demo_test.dart: pause holds the tile and restart begins a new sequence
+00:00 +14: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:00 +15: <checkout>/example/test/sliver_recipe_test.dart: overview opens the sliver recipe
+00:01 +16: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:01 +17: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:01 +18: <checkout>/example/test/example_test.dart: navigation adapts and replay recreates the selected demo
+00:01 +19: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +20: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +21: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +22: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +23: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +24: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +25: <checkout>/example/test/advanced_playback_demo_test.dart: first-frame comparison and initialization gate
+00:01 +26: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:01 +27: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:01 +28: <checkout>/example/test/implicit_recipe_test.dart: implicit controls work and footer scrolls at Size(320.0, 640.0)
+00:01 +29: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:02 +30: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:02 +31: <checkout>/example/test/exploration_test.dart: search, empty state, category and code copying work
+00:02 +32: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:02 +33: <checkout>/example/test/example_test.dart: all demos fit 768.0 by 1024.0
+00:02 +34: <checkout>/example/test/exploration_test.dart: preset category preserves the catalog and exposes real chains
+00:02 +35: <checkout>/example/test/exploration_test.dart: overview opens playback recipes
+00:02 +36: <checkout>/example/test/exploration_test.dart: reduced motion shows visible static content until opt in
+00:02 +37: <checkout>/example/test/exploration_test.dart: overview shortcuts navigate to their demo
+00:02 +38: <checkout>/example/test/exploration_test.dart: all sections support large text at phone width
+00:02 +39: All tests passed!

@@ -1,0 +1,318 @@
+{
+  "sidebar": [
+    {
+      "group": "Start here",
+      "pages": [
+        {
+          "title": "Introduction",
+          "href": "/"
+        },
+        {
+          "title": "Getting Started",
+          "href": "/getting-started"
+        },
+        {
+          "title": "Styling Components",
+          "href": "/guides/styling-components"
+        },
+        {
+          "title": "Styler API",
+          "href": "/styler-api"
+        },
+        {
+          "title": "Registries",
+          "href": "/guides/registries"
+        },
+        {
+          "title": "Icons",
+          "href": "/guides/icons"
+        }
+      ]
+    },
+    {
+      "group": "Open code",
+      "pages": [
+        {
+          "title": "How open code works",
+          "href": "/open-code"
+        },
+        {
+          "title": "Install and add your first item",
+          "href": "/open-code/install"
+        },
+        {
+          "title": "CLI reference",
+          "href": "/open-code/cli"
+        },
+        {
+          "title": "Updating and migrating",
+          "href": "/open-code/updating"
+        },
+        {
+          "title": "Preset catalogs",
+          "href": "/open-code/catalog"
+        }
+      ]
+    },
+    {
+      "group": "Tutorials",
+      "pages": [
+        {
+          "title": "Build a Settings Screen",
+          "href": "/tutorials/settings-screen"
+        }
+      ]
+    },
+    {
+      "group": "Actions and inputs",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Button",
+          "href": "/components/button"
+        },
+        {
+          "title": "IconButton",
+          "href": "/components/icon_button"
+        },
+        {
+          "title": "Checkbox",
+          "href": "/components/checkbox"
+        },
+        {
+          "title": "Checkbox Group",
+          "href": "/components/checkbox_group"
+        },
+        {
+          "title": "Radio",
+          "href": "/components/radio"
+        },
+        {
+          "title": "Combobox",
+          "href": "/components/combobox"
+        },
+        {
+          "title": "Select",
+          "href": "/components/select"
+        },
+        {
+          "title": "Calendar",
+          "href": "/components/calendar"
+        },
+        {
+          "title": "Range Calendar",
+          "href": "/components/range_calendar"
+        },
+        {
+          "title": "Date Picker",
+          "href": "/components/date_picker"
+        },
+        {
+          "title": "Date Range Picker",
+          "href": "/components/date_range_picker"
+        },
+        {
+          "title": "Slider",
+          "href": "/components/slider"
+        },
+        {
+          "title": "Switch",
+          "href": "/components/switch"
+        },
+        {
+          "title": "TextArea",
+          "href": "/components/textarea"
+        },
+        {
+          "title": "TextField",
+          "href": "/components/textfield"
+        },
+        {
+          "title": "Toggle",
+          "href": "/components/toggle"
+        },
+        {
+          "title": "Toggle Group",
+          "href": "/components/toggle_group"
+        }
+      ]
+    },
+    {
+      "group": "Navigation",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "App Bar",
+          "href": "/components/app_bar"
+        },
+        {
+          "title": "Link",
+          "href": "/components/link"
+        },
+        {
+          "title": "Menu",
+          "href": "/components/menu"
+        },
+        {
+          "title": "Segmented Control",
+          "href": "/components/segmented_control"
+        },
+        {
+          "title": "Sidebar",
+          "href": "/components/sidebar"
+        },
+        {
+          "title": "Tabs",
+          "href": "/components/tabs"
+        }
+      ]
+    },
+    {
+      "group": "Overlays",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Dialog",
+          "href": "/components/dialog"
+        },
+        {
+          "title": "Popover",
+          "href": "/components/popover"
+        },
+        {
+          "title": "Tooltip",
+          "href": "/components/tooltip"
+        },
+        {
+          "title": "Toast",
+          "href": "/components/toast"
+        }
+      ]
+    },
+    {
+      "group": "Feedback",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Callout",
+          "href": "/components/callout"
+        },
+        {
+          "title": "Progress",
+          "href": "/components/progress"
+        },
+        {
+          "title": "Skeleton",
+          "href": "/components/skeleton"
+        },
+        {
+          "title": "Spinner",
+          "href": "/components/spinner"
+        }
+      ]
+    },
+    {
+      "group": "Layout",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Accordion",
+          "href": "/components/accordion"
+        },
+        {
+          "title": "Card",
+          "href": "/components/card"
+        },
+        {
+          "title": "Disclosure",
+          "href": "/components/disclosure"
+        },
+        {
+          "title": "Divider",
+          "href": "/components/divider"
+        }
+      ]
+    },
+    {
+      "group": "Data display",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Avatar",
+          "href": "/components/avatar"
+        },
+        {
+          "title": "Badge",
+          "href": "/components/badge"
+        },
+        {
+          "title": "Data List",
+          "href": "/components/data_list"
+        },
+        {
+          "title": "Data Table",
+          "href": "/components/data_table"
+        }
+      ]
+    },
+    {
+      "group": "Fortal",
+      "pages": [
+        {
+          "title": "Overview",
+          "href": "/fortal"
+        },
+        {
+          "title": "Catalog",
+          "href": "/fortal/catalog"
+        },
+        {
+          "title": "Typography",
+          "href": "/fortal/typography"
+        }
+      ]
+    },
+    {
+      "group": "Agent surfaces",
+      "collapsible": true,
+      "pages": [
+        {
+          "title": "Conversation",
+          "href": "/agent/conversation"
+        },
+        {
+          "title": "Message",
+          "href": "/agent/message"
+        },
+        {
+          "title": "Steps",
+          "href": "/agent/steps"
+        },
+        {
+          "title": "Tool call",
+          "href": "/agent/tool-call"
+        },
+        {
+          "title": "Answer",
+          "href": "/agent/answer"
+        },
+        {
+          "title": "Sources",
+          "href": "/agent/sources"
+        },
+        {
+          "title": "Suggestions",
+          "href": "/agent/suggestions"
+        },
+        {
+          "title": "Composer",
+          "href": "/agent/composer"
+        },
+        {
+          "title": "Migration",
+          "href": "/agent/migrating"
+        }
+      ]
+    }
+  ]
+}

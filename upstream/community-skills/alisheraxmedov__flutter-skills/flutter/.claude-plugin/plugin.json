@@ -1,0 +1,26 @@
+{
+  "name": "flutter",
+  "description": "Flutter skills with an orchestrator entry point: Clean Architecture, Riverpod & BLoC state management, go_router navigation, dio & GraphQL networking, layout & constraints, custom painting & gestures, theming, forms, animation, responsive UI, i18n, error handling, testing, performance optimization, and code review",
+  "version": "3.3.0",
+  "author": {
+    "name": "alisherakhmedov",
+    "email": "alisheraxmedov4x4@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "flutter",
+    "riverpod",
+    "bloc",
+    "go_router",
+    "dio",
+    "graphql",
+    "layout",
+    "custom-paint",
+    "theming",
+    "architecture",
+    "testing",
+    "performance",
+    "code-review"
+  ],
+  "skills": "./skills/"
+}

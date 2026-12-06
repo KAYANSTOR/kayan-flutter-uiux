@@ -1,0 +1,41 @@
+[
+  {
+    "repository": "ariaramin/flutter-skills",
+    "url": "https://github.com/ariaramin/flutter-skills",
+    "status": "downloaded",
+    "license": "MIT",
+    "default_branch": "main",
+    "stars": 11,
+    "local_path": "upstream/community-skills/ariaramin__flutter-skills",
+    "commit": "17d516b0c3a035a37f188f5abf79d0a477715110"
+  },
+  {
+    "repository": "alisheraxmedov/flutter-skills",
+    "url": "https://github.com/alisheraxmedov/flutter-skills",
+    "status": "downloaded",
+    "license": "MIT",
+    "default_branch": "main",
+    "stars": 1,
+    "local_path": "upstream/community-skills/alisheraxmedov__flutter-skills",
+    "commit": "11d765487f13bec98c8bd35f34ba15e97d67e9ab"
+  },
+  {
+    "repository": "zakariaf/Flutter-Skills",
+    "url": "https://github.com/zakariaf/Flutter-Skills",
+    "status": "downloaded",
+    "license": "MIT",
+    "default_branch": "main",
+    "stars": 74,
+    "local_path": "upstream/community-skills/zakariaf__flutter-skills",
+    "commit": "e073e5ea10c963d2c52ab1e423bd314c28a56154"
+  },
+  {
+    "repository": "gen2-eslam/flutter_skills",
+    "url": "https://github.com/gen2-eslam/flutter_skills",
+    "status": "license-unconfirmed",
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "stars": 0,
+    "detail": "لم يثبت GitHub ترخيصاً مسموحاً؛ لم تنسخ الملفات."
+  }
+]

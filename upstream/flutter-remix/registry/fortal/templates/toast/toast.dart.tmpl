@@ -1,0 +1,137 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/theme.dart';
+import 'button.dart';
+import 'icon_button.dart';
+
+part 'toast.g.dart';
+
+/// The sizes a toast comes in. Pixel values are at 100% theme scaling.
+enum {{typePrefix}}ToastSize {
+  /// 12px text with 12px padding.
+  size1,
+
+  /// 14px text with 16px padding. The default.
+  size2,
+
+  /// 16px text with 24px padding.
+  size3,
+}
+
+/// How far a toast floats above the page.
+enum {{typePrefix}}ToastVariant {
+  /// A quiet shadow.
+  surface,
+
+  /// A deeper shadow. The default.
+  classic,
+}
+
+/// The color role of the leading icon.
+///
+/// Visual only: it never changes [RemixToastData.priority]. Choose
+/// [RemixToastPriority.assertive] explicitly when a message needs an
+/// immediate announcement.
+enum {{typePrefix}}ToastIntent {
+  /// The accent's text color.
+  accent,
+
+  /// Gray.
+  neutral,
+
+  /// The error color.
+  error,
+}
+
+/// The Fortal Toast recipe, for [RemixToast] and [RemixToastScope].
+///
+/// A toast is a raised, blurred panel in a 1px frame, with a ghost action and
+/// close button. It caps at 360px and shrinks with the available width.
+///
+/// ```dart
+/// RemixToastScope(style: {{valuePrefix}}ToastStyle(), child: const Shell())
+/// ```
+@MixWidget(target: RemixToast.new)
+ToastStyler {{valuePrefix}}ToastStyle({
+  {{typePrefix}}ToastVariant variant = .classic,
+  {{typePrefix}}ToastSize size = .size2,
+  {{typePrefix}}ToastIntent intent = .accent,
+  ToastStyler style = const ToastStyler.create(),
+}) {
+  final metrics = _metrics(size);
+
+  return ToastStyler(
+        container: FlexBoxStyler().spacing(metrics.gap),
+        content: FlexBoxStyler().spacing({{typePrefix}}Tokens.space1()),
+        icon: IconStyler().size(metrics.iconSize).color(_intentColor(intent)),
+        title: TextStyler(style: metrics.text.mix())
+            .fontWeight({{typePrefix}}Tokens.fontWeightMedium())
+            .color({{typePrefix}}Tokens.gray12()),
+        description: TextStyler(
+          style: metrics.text.mix(),
+        ).color({{typePrefix}}Tokens.gray11()),
+        action: {{valuePrefix}}ButtonStyle(variant: .ghost, size: .size1),
+        closeButton: {{valuePrefix}}IconButtonStyle(variant: .ghost, size: .size1).merge(
+          IconButtonStyler().icon(IconStyler().color({{typePrefix}}Tokens.gray11())),
+        ),
+      )
+      .padding(.all(metrics.padding))
+      .borderRadius(.all(metrics.radius))
+      .maxWidth({{typePrefix}}Tokens.toastMaxWidth())
+      .containerEffects(
+        RemixBoxEffectsMix.backdropBlur({{typePrefix}}Tokens.panelBlur()),
+      )
+      .color({{typePrefix}}Tokens.colorPanel())
+      .border(
+        .all(.color({{typePrefix}}Tokens.gray6()).width({{typePrefix}}Tokens.borderWidth1())),
+      )
+      .decoration(
+        BoxDecorationMix.create(
+          boxShadow:
+              (variant == .surface
+                      ? {{typePrefix}}Tokens.shadow3
+                      : {{typePrefix}}Tokens.shadow4)
+                  .mix(),
+        ),
+      )
+      .merge(style);
+}
+
+({
+  double padding,
+  double gap,
+  double iconSize,
+  Radius radius,
+  TextStyleToken text,
+})
+_metrics({{typePrefix}}ToastSize size) => switch (size) {
+  .size1 => (
+    padding: {{typePrefix}}Tokens.space3(),
+    gap: {{typePrefix}}Tokens.space2(),
+    iconSize: {{typePrefix}}Tokens.space4(),
+    radius: {{typePrefix}}Tokens.radius3(),
+    text: {{typePrefix}}Tokens.text1,
+  ),
+  .size2 => (
+    padding: {{typePrefix}}Tokens.space4(),
+    gap: {{typePrefix}}Tokens.space3(),
+    iconSize: {{typePrefix}}Tokens.space4(),
+    radius: {{typePrefix}}Tokens.radius4(),
+    text: {{typePrefix}}Tokens.text2,
+  ),
+  .size3 => (
+    padding: {{typePrefix}}Tokens.space5(),
+    gap: {{typePrefix}}Tokens.space3(),
+    iconSize: {{typePrefix}}Tokens.space5(),
+    radius: {{typePrefix}}Tokens.radius5(),
+    text: {{typePrefix}}Tokens.text3,
+  ),
+};
+
+Color _intentColor({{typePrefix}}ToastIntent intent) => switch (intent) {
+  .accent => {{typePrefix}}Tokens.accentContent(),
+  .neutral => {{typePrefix}}Tokens.gray11(),
+  .error => {{typePrefix}}Tokens.error11(),
+};

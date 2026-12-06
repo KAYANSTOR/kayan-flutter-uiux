@@ -1,0 +1,55 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'separator.dart';
+
+// **************************************************************************
+// MixWidgetGenerator
+// **************************************************************************
+
+/// HeroUI recipe for [RemixDivider]: a 1px line that spans its container.
+class UiSeparator extends StatelessWidget {
+  const UiSeparator({
+    super.key,
+    this.variant = .defaultSeparator,
+    this.orientation = Axis.horizontal,
+    this.style = const DividerStyler.create(),
+  });
+
+  /// The `separator` color.
+  const UiSeparator.defaultSeparator({
+    super.key,
+    this.orientation = Axis.horizontal,
+    this.style = const DividerStyler.create(),
+  }) : variant = UiSeparatorVariant.defaultSeparator;
+
+  /// The `separator-secondary` color.
+  const UiSeparator.secondary({
+    super.key,
+    this.orientation = Axis.horizontal,
+    this.style = const DividerStyler.create(),
+  }) : variant = UiSeparatorVariant.secondary;
+
+  /// The `separator-tertiary` color.
+  const UiSeparator.tertiary({
+    super.key,
+    this.orientation = Axis.horizontal,
+    this.style = const DividerStyler.create(),
+  }) : variant = UiSeparatorVariant.tertiary;
+
+  final UiSeparatorVariant variant;
+
+  final Axis orientation;
+
+  final DividerStyler style;
+
+  @override
+  Widget build(BuildContext _) {
+    return RemixDivider(
+      style: uiSeparatorStyle(
+        variant: variant,
+        orientation: orientation,
+        style: style,
+      ),
+    );
+  }
+}

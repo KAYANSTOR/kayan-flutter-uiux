@@ -1,0 +1,4 @@
+interface:
+  display_name: "Building Remix Design Systems"
+  short_description: "Build Remix presets and design-system registries"
+  default_prompt: "Use $building-remix-design-system to build this design system on Remix, choosing the first-party preset or third-party registry route before implementation."

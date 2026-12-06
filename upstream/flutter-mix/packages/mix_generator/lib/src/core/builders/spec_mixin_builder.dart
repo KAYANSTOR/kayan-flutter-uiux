@@ -1,0 +1,165 @@
+import '../models/annotation_config.dart';
+import '../models/field_model.dart';
+import '../helpers/field_emitter.dart';
+import '../helpers/generated_contract_emitter.dart';
+import '../resolvers/diagnostic_resolver.dart';
+import '../resolvers/lerp_resolver.dart';
+
+/// Builds the `_$XSpec` mixin for a Spec class.
+class SpecMixinBuilder {
+  final String specName;
+  final List<FieldModel> fields;
+  final MixableSpecAnnotationConfig config;
+
+  const SpecMixinBuilder({
+    required this.specName,
+    required this.fields,
+    required this.config,
+  });
+
+  FieldEmitter<FieldModel> _fieldEmitter() => .new(fields);
+
+  String _buildAbstractGetters() {
+    return _fieldEmitter().abstractGetters(
+      typeCode: (field) => field.effectiveSpecType,
+      getterName: (field) => field.name,
+    );
+  }
+
+  String _buildCopyWith() {
+    final buffer = StringBuffer();
+
+    buffer.writeln('  @override');
+    buffer.writeln('  $specName copyWith({');
+
+    for (final field in fields) {
+      final type = field.effectiveSpecType;
+      final optionalType = type.endsWith('?') ? type : '$type?';
+      buffer.writeln('    $optionalType ${field.name},');
+    }
+
+    buffer.writeln('  }) {');
+    buffer.writeln('    return $specName(');
+
+    for (final field in fields) {
+      buffer.writeln(
+        '      ${field.name}: ${field.name} ?? this.${field.name},',
+      );
+    }
+
+    buffer.writeln('    );');
+    buffer.writeln('  }');
+
+    return buffer.toString();
+  }
+
+  String _buildLerp() {
+    final buffer = StringBuffer();
+
+    buffer.writeln('  @override');
+    buffer.writeln('  $specName lerp($specName? other, double t) {');
+    buffer.writeln('    return $specName(');
+
+    _fieldEmitter().linesInto(buffer, (field) {
+      final lerpCode = generateLerpCode(field);
+
+      return '      ${field.name}: $lerpCode,';
+    });
+
+    buffer.writeln('    );');
+    buffer.writeln('  }');
+
+    return buffer.toString();
+  }
+
+  /// Emits `debugFillProperties` without a `super` call — `implements`
+  /// Diagnosticable means there's no parent to delegate to.
+  String _buildDebugFillProperties() {
+    return _fieldEmitter().debugFillProperties(
+      callSuper: false,
+      propertyCode: generateSpecDiagnosticCode,
+    );
+  }
+
+  String _buildProps() {
+    // `@override`: `Equatable` (mixed into `Spec<T>`) declares `props` abstractly.
+    return _fieldEmitter().inlineProps(propCode: (field) => field.name);
+  }
+
+  String _buildTypeGetter() {
+    final buffer = StringBuffer();
+    buffer.writeln('  @override');
+    buffer.writeln('  Type get type => $specName;');
+
+    return buffer.toString();
+  }
+
+  /// Emits a deprecated typedef from the pre-2.0 mixin name to the
+  /// current rich mixin.
+  ///
+  /// The new mixin has no `on` constraint, so the legacy host shape resolves
+  /// cleanly through the alias.
+  ///
+  /// `\$` escapes are required: the emitted message lives inside a Dart
+  /// string literal in the `.g.dart` file, so a bare `$` would re-trigger
+  /// interpolation and fail to resolve (`BoxSpecMethods` is not a symbol).
+  String _buildLegacyTypedef() {
+    final buffer = StringBuffer();
+    buffer.writeln(
+      "@Deprecated('Rename to `_\\\$$specName` and migrate the class "
+      "declaration to `class $specName with _\\\$$specName`. The "
+      "`_\\\$${specName}Methods` alias will be removed in mix_generator 3.0.')",
+    );
+    // Suppress `unused_element`: callers on the new host shape never
+    // reference the alias, so the hint would fire on every spec.
+    buffer.writeln(
+      'typedef $_legacyMixinName = $mixinName; // ignore: unused_element',
+    );
+
+    return buffer.toString();
+  }
+
+  /// Pre-2.0 generator name, kept as a deprecated alias so legacy
+  /// `class X extends Spec<X> with Diagnosticable, _$XSpecMethods`
+  /// declarations keep compiling against the 2.0+ generator.
+  String get _legacyMixinName => '_\$${specName}Methods';
+
+  /// The generated mixin name, e.g. `_$BoxSpec`.
+  String get mixinName => '_\$$specName';
+
+  /// Builds the full `mixin _$<SpecName> implements Spec<T>, Diagnosticable`
+  /// so a `class X with _$X` declaration is a complete Spec.
+  String build() {
+    final buffer = StringBuffer();
+
+    buffer.writeln(
+      'mixin $mixinName implements Spec<$specName>, Diagnosticable {',
+    );
+
+    buffer.writeln(_buildAbstractGetters());
+    buffer.writeln(_buildTypeGetter());
+
+    if (config.generateCopyWith) {
+      buffer.writeln(_buildCopyWith());
+    }
+
+    if (config.generateLerp) {
+      buffer.writeln(_buildLerp());
+    }
+
+    // `props` is opt-out (`skipEquals`); the equality surface always emits.
+    if (config.generateProps) {
+      buffer.writeln(_buildProps());
+    }
+    buffer.writeln(buildEquatableSurface(specName));
+
+    buffer.writeln(buildDiagnosticableSurface());
+    buffer.writeln(_buildDebugFillProperties());
+
+    buffer.writeln('}');
+    buffer.writeln();
+    buffer.write(_buildLegacyTypedef());
+
+    return buffer.toString();
+  }
+}

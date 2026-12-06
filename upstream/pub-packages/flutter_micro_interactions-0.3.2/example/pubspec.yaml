@@ -1,0 +1,24 @@
+name: flutter_micro_interactions_example
+description: Component gallery for the flutter_micro_interactions package.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_micro_interactions:
+    path: ../
+  cupertino_icons: ^1.0.2
+  google_fonts: ^8.2.1
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true 

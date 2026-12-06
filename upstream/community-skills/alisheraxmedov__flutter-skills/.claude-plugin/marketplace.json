@@ -1,0 +1,21 @@
+{
+  "name": "flutter-dart-marketplace",
+  "version": "3.3.0",
+  "description": "39 production-grade Flutter & Dart skills for Claude Code — Clean Architecture, Riverpod & BLoC, go_router, dio & GraphQL, layout & rendering, custom painting, theming, native interop, security, release & CI — with an orchestrator entry point and an evals harness.",
+  "owner": {
+    "name": "alisherakhmedov",
+    "email": "alisheraxmedov4x4@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "dart",
+      "description": "Dart code-quality skills: idiomatic Dart 3, async/streams/isolates, data models (freezed), static analysis, testing, optimization",
+      "source": "./dart"
+    },
+    {
+      "name": "flutter",
+      "description": "Flutter skills: Clean Architecture, Riverpod & BLoC, go_router navigation, dio & GraphQL networking, layout & constraints, custom painting & gestures, forms, animation, responsive, i18n, testing, performance",
+      "source": "./flutter"
+    }
+  ]
+}

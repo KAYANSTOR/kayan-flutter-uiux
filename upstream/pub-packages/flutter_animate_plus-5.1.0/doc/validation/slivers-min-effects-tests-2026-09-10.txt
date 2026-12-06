@@ -1,0 +1,27 @@
+00:00 +0: loading <minimum-sdk-checkout>/test/sliver_effects_test.dart
+00:00 +0: list keeps geometry and next section fixed
+00:00 +1: grid keeps geometry and next section fixed
+00:00 +2: AnimateList staggers a list and grid with move and fade
+00:00 +3: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.rtl transformHitTests=false
+00:00 +4: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.rtl transformHitTests=true
+00:00 +5: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.ltr transformHitTests=false
+00:00 +6: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.ltr transformHitTests=true
+00:00 +7: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=false
+00:00 +8: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=true
+00:00 +9: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=false
+00:00 +10: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=true
+00:00 +11: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=false
+00:00 +12: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=true
+00:00 +13: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.ltr transformHitTests=false
+00:00 +14: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.ltr transformHitTests=true
+00:00 +15: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.rtl transformHitTests=false
+00:00 +16: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.rtl transformHitTests=true
+00:00 +17: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.ltr transformHitTests=false
+00:00 +18: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.ltr transformHitTests=true
+00:00 +19: translated hits can cross the original sliver extent inside viewport
+00:00 +20: viewport rejects translated content outside its bounds and restores after scroll
+00:00 +21: reverse growth before the viewport center keeps physical pointer offsets
+00:00 +22: paint is clipped at viewport even when its sliver has no scroll overflow
+00:00 +23: fade at zero retains geometry and hit testing but hides semantics
+00:00 +24: curves, interruption and controller replacement preserve lifecycle
+00:00 +25: All tests passed!

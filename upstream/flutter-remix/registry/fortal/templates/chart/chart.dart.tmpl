@@ -1,0 +1,298 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:mix_chart/mix_chart.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/fortal_colors.dart';
+import '../theme/palette.dart';
+import '../theme/theme.dart';
+
+part 'chart.g.dart';
+
+/// Returns the series colors for Fortal charts in the current scope.
+///
+/// The accent's `accentIndicator` comes first, then the other named color
+/// families, each at a step that keeps 3:1 on the page and panels (see
+/// [computeChartSeries]). Set [highContrast] to use step 12 throughout.
+List<Color> {{valuePrefix}}ChartPalette(
+  BuildContext context, {
+  bool highContrast = false,
+}) {
+  final theme = {{typePrefix}}Theme.of(context);
+  final colors = resolve{{typePrefix}}Tokens(theme);
+  final namedAccent = theme.accentPalette == null ? theme.accent : null;
+  Color series({{typePrefix}}ColorScale scale, {Color? preferred}) => highContrast
+      ? scale.step(12)
+      : computeChartSeries(scale, colors.markSurfaces, preferred: preferred);
+
+  return List<Color>.unmodifiable({
+    series(colors.accent.scale, preferred: colors.accent.indicator),
+    for (final (accent, family) in _seriesFamilies)
+      if (accent != namedAccent)
+        series((theme.isDark ? family.dark : family.light).scale),
+  });
+}
+
+/// The label color for a pie slice filled with [slice]: white or Orla's
+/// `#111111` ink, whichever contrasts more.
+///
+/// ```dart
+/// final palette = {{valuePrefix}}ChartPalette(context);
+///
+/// PieSlice(
+///   id: 'mobile',
+///   label: 'Mobile',
+///   value: 64,
+///   style: PieSliceStyler().label(
+///     TextStyler().color({{valuePrefix}}PieSliceLabelColor(palette[0])),
+///   ),
+/// )
+/// ```
+Color {{valuePrefix}}PieSliceLabelColor(Color slice) {
+  const white = Color(0xFFFFFFFF);
+  final ink = orla.dark.scale.step(1);
+
+  return computeContrastRatio(white, slice) >= computeContrastRatio(ink, slice)
+      ? white
+      : ink;
+}
+
+/// The color families after the accent. Teal, orange and blue lead because
+/// they are the most distinct from one another; gray, the least, is last.
+const _seriesFamilies = <({{typePrefix}}AccentColor, {{typePrefix}}ColorTheme)>[
+  (.mar, mar),
+  (.caju, caju),
+  (.ceu, ceu),
+  (.serra, serra),
+  (.sol, sol),
+  (.duna, duna),
+  (.orla, orla),
+];
+
+/// The Fortal LineChart recipe, for a Mix line or area chart.
+///
+/// Generates [{{typePrefix}}LineChart] through `mix_generator`. The plot remains
+/// transparent so callers can compose it inside any surface.
+@MixWidget(target: LineChart.new)
+LineChartStyler {{valuePrefix}}LineChartStyle({
+  bool highContrast = false,
+  bool showMarkers = false,
+  List<Color>? palette,
+  LineChartStyler style = const LineChartStyler.create(),
+}) {
+  return LineChartStyler()
+      .frame(_{{valuePrefix}}FrameStyle())
+      .axis(_{{valuePrefix}}AxisStyle())
+      // Value ticks stay centered on their values, so the end ticks overhang
+      // the plot by half a line.
+      .yAxis(ChartAxisStyler().fitInside(false))
+      .topAxis(_hiddenAxisStyle())
+      .rightAxis(_hiddenAxisStyle())
+      .grid(_{{valuePrefix}}GridStyle())
+      .series(
+        LineSeriesStyler()
+            .curve(.curved)
+            .smoothness(0.18)
+            .preventCurveOvershooting(true)
+            .roundStrokeCap(true)
+            .roundStrokeJoin(true)
+            .stroke(
+              ChartStrokeStyler().width(
+                highContrast
+                    ? _highContrastLineWidthToken()
+                    : _lineWidthToken(),
+              ),
+            )
+            .marker(
+              ChartMarkerStyler()
+                  .show(showMarkers)
+                  .radius({{typePrefix}}Tokens.space1())
+                  .borderColor({{typePrefix}}Tokens.colorPanel())
+                  .borderWidth({{typePrefix}}Tokens.borderWidth2()),
+            ),
+      )
+      .tooltip(_{{valuePrefix}}TooltipStyle())
+      .merge(
+        LineChartStyler.create(
+          palette: _paletteProp(highContrast: highContrast, palette: palette),
+        ),
+      )
+      .merge(style);
+}
+
+/// The Fortal BarChart recipe: grouped, stacked or floating bars.
+///
+/// Generates [{{typePrefix}}BarChart] through `mix_generator`.
+@MixWidget(target: BarChart.new)
+BarChartStyler {{valuePrefix}}BarChartStyle({
+  bool highContrast = false,
+  List<Color>? palette,
+  BarChartStyler style = const BarChartStyler.create(),
+}) {
+  final bar = BarStyler.create(
+    borderRadius: Prop.token(_barRadiusToken),
+  ).width({{typePrefix}}Tokens.space4());
+  return BarChartStyler()
+      .frame(_{{valuePrefix}}FrameStyle())
+      .axis(_{{valuePrefix}}AxisStyle())
+      .topAxis(_hiddenAxisStyle())
+      .rightAxis(_hiddenAxisStyle())
+      .grid(_{{valuePrefix}}GridStyle())
+      .bar(bar)
+      .groupSpacing({{typePrefix}}Tokens.space4())
+      .barSpacing({{typePrefix}}Tokens.space2())
+      .tooltip(_{{valuePrefix}}TooltipStyle())
+      .merge(
+        BarChartStyler.create(
+          palette: _paletteProp(highContrast: highContrast, palette: palette),
+        ),
+      )
+      .merge(style);
+}
+
+/// The Fortal PieChart recipe, for a Mix pie or donut chart.
+///
+/// A positive [centerRadius] renders a donut. Labels are hidden by default so
+/// category names can be presented in a caller-owned legend without forcing
+/// low-contrast text onto arbitrary categorical colors; with [showLabels], set
+/// each slice's label color with [{{valuePrefix}}PieSliceLabelColor]. Generates
+/// [{{typePrefix}}PieChart] through `mix_generator`. For advanced chart-level geometry,
+/// pass this recipe directly to [PieChart.style] and merge a [PieSliceStyler].
+///
+/// The default slice radius is at most 80 logical pixels and shrinks to fit
+/// the available box, accounting for the center hole and selection expansion.
+/// An explicit `PieSliceStyler().radius(...)` keeps caller-controlled sizing.
+@MixWidget(target: PieChart.new)
+PieChartStyler {{valuePrefix}}PieChartStyle({
+  bool highContrast = false,
+  double centerRadius = 0,
+  bool showLabels = false,
+  List<Color>? palette,
+  PieChartStyler style = const PieChartStyler.create(),
+}) {
+  return PieChartStyler()
+      .frame(_{{valuePrefix}}FrameStyle())
+      .centerRadius(centerRadius)
+      // The hole shows whatever the chart sits on. A panel-colored disc stands
+      // out on the page and doubles the tint of a translucent panel.
+      .centerColor(MixColors.transparent)
+      .sliceSpacing({{typePrefix}}Tokens.borderWidth2())
+      .selectedSliceRadiusOffset({{typePrefix}}Tokens.space2())
+      .slice(
+        PieSliceStyler()
+            .showLabel(showLabels)
+            .cornerRadius({{typePrefix}}Tokens.borderWidth2())
+            .label(
+              TextStyler()
+                  .style({{typePrefix}}Tokens.text1.mix())
+                  .fontWeight(.w600)
+                  .color({{typePrefix}}Tokens.accentContrast()),
+            ),
+      )
+      .tooltip(_{{valuePrefix}}TooltipStyle())
+      .merge(
+        PieChartStyler.create(
+          palette: _paletteProp(highContrast: highContrast, palette: palette),
+        ),
+      )
+      .merge(style);
+}
+
+Prop<List<Color>> _paletteProp({
+  required bool highContrast,
+  required List<Color>? palette,
+}) {
+  if (palette != null) return Prop.value(List<Color>.unmodifiable(palette));
+
+  return Prop.token(
+    highContrast ? _highContrastPaletteToken : _standardPaletteToken,
+  );
+}
+
+ChartFrameStyler _{{valuePrefix}}FrameStyle() => ChartFrameStyler()
+    .backgroundColor(MixColors.transparent)
+    .showBorder(false)
+    .clip(true);
+
+ChartAxisStyler _{{valuePrefix}}AxisStyle() => ChartAxisStyler()
+    .showLabels(true)
+    .label(
+      TextStyler().style({{typePrefix}}Tokens.text1.mix()).color({{typePrefix}}Tokens.gray11()),
+    )
+    .labelSpace({{typePrefix}}Tokens.space2())
+    .fitInside(true)
+    .fitInsideDistance({{typePrefix}}Tokens.space1())
+    .drawBelowEverything(true);
+
+ChartAxisStyler _hiddenAxisStyle() => ChartAxisStyler().showLabels(false);
+
+ChartGridStyler _{{valuePrefix}}GridStyle() => ChartGridStyler()
+    .show(true)
+    .showHorizontal(true)
+    .showVertical(false)
+    .stroke(
+      ChartStrokeStyler()
+          .color({{typePrefix}}Tokens.grayA5())
+          .width({{typePrefix}}Tokens.borderWidth1()),
+    );
+
+ChartTooltipStyler _{{valuePrefix}}TooltipStyle() =>
+    ChartTooltipStyler.create(
+          border: Prop.token(_tooltipBorderToken),
+          borderRadius: Prop.token(_tooltipRadiusToken),
+          padding: Prop.token(_tooltipPaddingToken),
+        )
+        .backgroundColor({{typePrefix}}Tokens.colorPanel())
+        .margin({{typePrefix}}Tokens.space2())
+        .maxWidth(280)
+        .fitHorizontally(true)
+        .fitVertically(true)
+        .text(
+          TextStyler()
+              .style({{typePrefix}}Tokens.text1.mix())
+              .fontWeight(.w500)
+              .color({{typePrefix}}Tokens.gray12()),
+        );
+
+/// The series colors of the active theme.
+final _standardPaletteToken = ContextToken<List<Color>>(
+  (context) => {{valuePrefix}}ChartPalette(context),
+);
+
+/// The series colors of the active theme, all at step 12.
+final _highContrastPaletteToken = ContextToken<List<Color>>(
+  (context) => {{valuePrefix}}ChartPalette(context, highContrast: true),
+);
+
+/// The tooltip's 1px frame.
+final _tooltipBorderToken = ContextToken<BorderSide>(
+  (context) => BorderSide(
+    color: {{typePrefix}}Tokens.grayStroke6.resolve(context),
+    width: {{typePrefix}}Tokens.borderWidth1.resolve(context),
+  ),
+);
+
+final _tooltipRadiusToken = ContextToken<BorderRadius>(
+  (context) => BorderRadius.all({{typePrefix}}Tokens.radius3.resolve(context)),
+);
+
+final _tooltipPaddingToken = ContextToken<EdgeInsets>(
+  (context) => EdgeInsets.symmetric(
+    horizontal: {{typePrefix}}Tokens.space3.resolve(context),
+    vertical: {{typePrefix}}Tokens.space2.resolve(context),
+  ),
+);
+
+final _barRadiusToken = ContextToken<BorderRadius>(
+  (context) => BorderRadius.all({{typePrefix}}Tokens.radius2.resolve(context)),
+);
+
+/// A line's width: 2px at 100% theme scaling.
+final _lineWidthToken = ContextToken<double>(
+  (context) => 2 * {{typePrefix}}Theme.of(context).scaling.factor,
+);
+
+/// A line's width under high contrast: 3px at 100% theme scaling.
+final _highContrastLineWidthToken = ContextToken<double>(
+  (context) => 3 * {{typePrefix}}Theme.of(context).scaling.factor,
+);

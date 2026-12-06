@@ -1,0 +1,425 @@
+import 'dart:math' as math;
+
+import 'package:flutter/widgets.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/tokens.dart';
+import '../theme/effects.dart';
+import 'icon_button.dart';
+import 'select.dart';
+
+/// The application's Calendar style recipe: theme typography, transparent
+/// resting days and the day states. The focus band is inset because the
+/// scrolling grid would clip an outside ring.
+CalendarStyler {{valuePrefix}}CalendarStyle({
+  CalendarStyler style = const CalendarStyler.create(),
+}) {
+  final clear = {{valuePrefix}}Tint({{typePrefix}}Tokens.foreground, 0)();
+
+  return CalendarStyler()
+      .padding(.all({{typePrefix}}Tokens.s3))
+      .headerSpacing({{typePrefix}}Tokens.s2)
+      .weekdaySpacing({{typePrefix}}Tokens.s1)
+      .rowSpacing({{typePrefix}}Tokens.s0_5)
+      .selectorSpacing({{typePrefix}}Tokens.s2)
+      .weekday(
+        .style(
+          {{typePrefix}}Tokens.textXs.mix(),
+        ).color({{typePrefix}}Tokens.mutedForeground()),
+      )
+      .day(
+        CalendarDayStyler()
+            .minWidth({{typePrefix}}Tokens.s12)
+            .minHeight({{typePrefix}}Tokens.s12)
+            .alignment(.center)
+            .color(clear)
+            .border(.color(clear).width({{typePrefix}}Tokens.strokeHairline))
+            .borderRadius(
+              .only(
+                topStart: {{typePrefix}}Tokens.radiusSm(),
+                topEnd: {{typePrefix}}Tokens.radiusSm(),
+                bottomStart: {{typePrefix}}Tokens.radiusSm(),
+                bottomEnd: {{typePrefix}}Tokens.radiusSm(),
+              ),
+            )
+            .label(
+              .style(
+                {{typePrefix}}Tokens.textSm.mix(),
+              ).color({{typePrefix}}Tokens.foreground()),
+            )
+            .onToday(
+              CalendarDayStyler()
+                  .border(.color({{typePrefix}}Tokens.mutedForeground()))
+                  .label(.fontWeight(FontWeight.w600)),
+            )
+            .onSelected(
+              CalendarDayStyler()
+                  .color({{typePrefix}}Tokens.primary())
+                  .label(.color({{typePrefix}}Tokens.primaryForeground())),
+            )
+            // Declared empty so the range keys sit before the pointer states: Mix
+            // keeps a key's first position when the range recipe fills them in.
+            .onRangeStart(CalendarDayStyler())
+            .onRangeMiddle(CalendarDayStyler())
+            .onRangeEnd(CalendarDayStyler())
+            .onRangeSingle(CalendarDayStyler())
+            .onRangePreview(CalendarDayStyler())
+            .onHovered(
+              CalendarDayStyler()
+                  .color({{typePrefix}}Tokens.accent())
+                  .label(.color({{typePrefix}}Tokens.accentForeground()))
+                  .onSelected(
+                    CalendarDayStyler()
+                        .color({{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.9)())
+                        .label(.color({{typePrefix}}Tokens.primaryForeground())),
+                  )
+                  .onRangeMiddle(
+                    CalendarDayStyler()
+                        .color(
+                          {{valuePrefix}}Tint(
+                            {{typePrefix}}Tokens.primary,
+                            0.15,
+                            dark: 0.32,
+                          )(),
+                        )
+                        .label(.color({{typePrefix}}Tokens.foreground())),
+                  )
+                  .onRangePreview(
+                    CalendarDayStyler()
+                        .color(
+                          {{valuePrefix}}Tint(
+                            {{typePrefix}}Tokens.primary,
+                            0.18,
+                            dark: 0.28,
+                          )(),
+                        )
+                        .label(.color({{typePrefix}}Tokens.foreground())),
+                  ),
+            )
+            .onPressed(
+              CalendarDayStyler()
+                  .color({{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.22, dark: 0.32)())
+                  .label(.color({{typePrefix}}Tokens.foreground()))
+                  .onSelected(
+                    CalendarDayStyler()
+                        .color({{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.8)())
+                        .label(.color({{typePrefix}}Tokens.primaryForeground())),
+                  )
+                  .onRangeMiddle(
+                    CalendarDayStyler()
+                        .color(
+                          {{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.22, dark: 0.4)(),
+                        )
+                        .label(.color({{typePrefix}}Tokens.foreground())),
+                  )
+                  .onRangePreview(
+                    CalendarDayStyler()
+                        .color(
+                          {{valuePrefix}}Tint(
+                            {{typePrefix}}Tokens.primary,
+                            0.24,
+                            dark: 0.36,
+                          )(),
+                        )
+                        .label(.color({{typePrefix}}Tokens.foreground())),
+                  ),
+            )
+            .onFocusVisible(
+              CalendarDayStyler()
+                  .border(.all(.color(clear).width(0).style(BorderStyle.none)))
+                  .containerEffects(
+                    RemixBoxEffectsMix(
+                      outline: BorderSideMix(
+                        color: _focusContour(),
+                        width: {{typePrefix}}Tokens.strokeIndicator,
+                      ),
+                      outlineOffset: -{{typePrefix}}Tokens.strokeIndicator,
+                    ),
+                  ),
+            )
+            .onDisabled(
+              CalendarDayStyler()
+                  .label(.color({{typePrefix}}Tokens.mutedForeground()))
+                  .wrap(.opacity({{typePrefix}}Tokens.disabledOpacity))
+                  .onSelected(
+                    CalendarDayStyler()
+                        .color(_quietSelected())
+                        .label(.color({{typePrefix}}Tokens.mutedForeground()))
+                        .wrap(.opacity(1)),
+                  ),
+            )
+            .onUnavailable(
+              CalendarDayStyler()
+                  .label(
+                    .color(
+                      {{typePrefix}}Tokens.mutedForeground(),
+                    ).decoration(TextDecoration.lineThrough),
+                  )
+                  .wrap(.opacity(1))
+                  .variant(
+                    _calendarDisabled,
+                    CalendarDayStyler().wrap(
+                      .opacity({{typePrefix}}Tokens.disabledOpacity),
+                    ),
+                  ),
+            ),
+      )
+      .variant(
+        _calendarDisabled,
+        CalendarStyler().weekday(
+          .color(
+            {{typePrefix}}Tokens.mutedForeground(),
+          ).wrap(.opacity({{typePrefix}}Tokens.disabledOpacity)),
+        ),
+      )
+      .merge(style);
+}
+
+final _calendarDisabled = ContextVariant(
+  '{{valuePrefix}}.calendar.disabled',
+  (context) =>
+      (NakedCalendarState.maybeOf(context)?.states ??
+              NakedRangeCalendarState.maybeOf(context)?.states ??
+              const <WidgetState>{})
+          .contains(WidgetState.disabled),
+);
+
+// One inset outline follows the resolved day or range-cap shape: primary
+// foreground on a solid day, foreground otherwise.
+final _focusContour = ContextToken<Color>((context) {
+  final day = NakedCalendarDayState.maybeOf(context);
+  final range = NakedRangeCalendarState.maybeOf(context);
+  final states = day?.states ?? const <WidgetState>{};
+  final solid =
+      states.contains(WidgetState.selected) &&
+      !states.contains(WidgetState.disabled) &&
+      (range == null ||
+          (range.preview == null &&
+              day?.rangePosition != NakedRangePosition.middle));
+  return (solid ? {{typePrefix}}Tokens.primaryForeground : {{typePrefix}}Tokens.foreground)
+      .resolve(context)
+      .withValues(alpha: 0.65);
+});
+
+/// The day cell size: scaled with the text when space allows, compact in
+/// narrow views, where growing the grid would hide columns from a
+/// vertical-only scroll after focus moves the viewport.
+double {{valuePrefix}}CalendarDayWidth(BuildContext context) {
+  final available =
+      MediaQuery.sizeOf(context).width -
+      {{typePrefix}}Tokens.s3 * 2 -
+      {{typePrefix}}Tokens.s1 * 2 -
+      {{typePrefix}}Tokens.strokeHairline * 2 -
+      {{typePrefix}}Tokens.s2 * 2;
+  return math.max(
+    {{typePrefix}}Tokens.s12,
+    math.min(
+      MediaQuery.textScalerOf(context).scale({{typePrefix}}Tokens.s12),
+      available / DateTime.daysPerWeek,
+    ),
+  );
+}
+
+/// The application's Calendar recipe, wiring [{{valuePrefix}}CalendarStyle], the ghost
+/// icon button and the Select recipe.
+///
+/// `CalendarSpec` has no generator target, so this facade composes the child
+/// recipes by hand and has no generated part.
+class {{typePrefix}}Calendar extends StatelessWidget {
+  const {{typePrefix}}Calendar({
+    super.key,
+    required this.value,
+    required this.firstDate,
+    required this.lastDate,
+    this.onChanged,
+    this.currentDate,
+    this.isDateUnavailable,
+    this.firstDayOfWeek = DateTime.sunday,
+    this.enabled = true,
+    this.semanticLabel,
+    this.focusNode,
+    this.autofocus = false,
+    this.labels = const RemixCalendarLabels(),
+    this.headerBuilder,
+    this.navigationStyle = const IconButtonStyler.create(),
+    this.selectorStyle = const SelectStyler.create(),
+    this.style = const CalendarStyler.create(),
+    this.styleSpec,
+  });
+
+  /// Parent-owned selected date, compared by year/month/day fields.
+  final DateTime? value;
+
+  /// Inclusive earliest selectable date; time and UTC flag are ignored.
+  final DateTime firstDate;
+
+  /// Inclusive latest selectable date, on or after [firstDate].
+  final DateTime lastDate;
+
+  /// Requests a selected date. Null disables the calendar.
+  ///
+  /// The parent decides whether to accept it by updating [value].
+  final ValueChanged<DateTime>? onChanged;
+
+  /// Today, for the `onToday` variant and fallback focus; defaults to now.
+  final DateTime? currentDate;
+
+  /// Marks in-range dates unselectable; they stay keyboard-focusable.
+  final bool Function(DateTime)? isDateUnavailable;
+
+  /// First weekday column, from Monday=1 through Sunday=7.
+  final int firstDayOfWeek;
+
+  /// Whether navigation, focus and selection are enabled.
+  final bool enabled;
+
+  /// Accessible name of the calendar group.
+  final String? semanticLabel;
+
+  /// Focus entry point; requesting it focuses the current day.
+  final FocusNode? focusNode;
+
+  /// Whether to focus the current day on mount.
+  final bool autofocus;
+
+  /// Caller-owned labels and date formatters; English by default.
+  final RemixCalendarLabels labels;
+
+  /// Replaces header visuals/navigation only. Day behavior remains owned.
+  final Widget Function(BuildContext, NakedCalendarState)? headerBuilder;
+
+  /// Independent button styling, resolved in each navigation button state.
+  final IconButtonStyler navigationStyle;
+
+  /// Independent month/year selector styling.
+  final SelectStyler selectorStyle;
+
+  /// Calendar and day styling, resolved in each part's own state.
+  final CalendarStyler style;
+
+  /// Raw resolved spec; bypasses [style] and inherited styles.
+  final CalendarSpec? styleSpec;
+
+  @override
+  Widget build(BuildContext context) => RemixCalendar(
+    value: value,
+    firstDate: firstDate,
+    lastDate: lastDate,
+    onChanged: onChanged,
+    currentDate: currentDate,
+    isDateUnavailable: isDateUnavailable,
+    firstDayOfWeek: firstDayOfWeek,
+    enabled: enabled,
+    semanticLabel: semanticLabel,
+    focusNode: focusNode,
+    autofocus: autofocus,
+    labels: labels,
+    headerBuilder: headerBuilder,
+    navigationStyle: {{valuePrefix}}IconButtonStyle(
+      variant: .ghost,
+      style: IconButtonStyler()
+          .size(
+            {{valuePrefix}}CalendarDayWidth(context),
+            {{valuePrefix}}CalendarDayWidth(context),
+          )
+          .icon(
+            .size(MediaQuery.textScalerOf(context).scale({{typePrefix}}Tokens.icon)),
+          )
+          .merge(navigationStyle),
+    ),
+    selectorStyle: {{valuePrefix}}SelectStyle(
+      style: SelectStyler()
+          .content({{valuePrefix}}CalendarSelectorContentStyle())
+          .trigger(
+            SelectTriggerStyler()
+                .indicator(
+                  .size(
+                    MediaQuery.textScalerOf(context).scale({{typePrefix}}Tokens.s2_5),
+                  ),
+                )
+                .minHeight({{valuePrefix}}CalendarDayWidth(context))
+                .maxWidth(double.infinity)
+                .minWidth(
+                  MediaQuery.textScalerOf(
+                    context,
+                  ).scale({{typePrefix}}Tokens.s16 + {{typePrefix}}Tokens.s12),
+                ),
+          )
+          .merge(selectorStyle),
+    ),
+    style: {{valuePrefix}}CalendarStyle(
+      style: CalendarStyler()
+          .day(
+            CalendarDayStyler()
+                .minWidth({{valuePrefix}}CalendarDayWidth(context))
+                .minHeight({{valuePrefix}}CalendarDayWidth(context)),
+          )
+          .merge(style),
+    ),
+    styleSpec: styleSpec,
+  );
+}
+
+final _quietSelected = ContextToken<Color>((context) {
+  final value = NakedRangeCalendarState.maybeOf(context)?.value;
+  if (value == null) {
+    return {{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.12, dark: 0.2).resolve(context);
+  }
+  final day = NakedCalendarDayState.maybeOf(context)?.date;
+  final cap =
+      day != null &&
+      (compareCivilDates(day, value.start) == 0 ||
+          compareCivilDates(day, value.end) == 0);
+  return (cap
+          ? {{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.09, dark: 0.16)
+          : {{valuePrefix}}Tint({{typePrefix}}Tokens.primary, 0.07, dark: 0.12))
+      .resolve(context);
+});
+
+/// Keeps the scrollbar of the bounded month and year panels visible.
+SelectContentStyler {{valuePrefix}}CalendarSelectorContentStyle() =>
+    SelectContentStyler().wrap(
+      WidgetModifierConfig.modifier(const _CalendarScrollCueMix()),
+    );
+
+final class _CalendarScrollCueMix extends ModifierMix<_CalendarScrollCue> {
+  const _CalendarScrollCueMix();
+  @override
+  _CalendarScrollCue resolve(BuildContext context) =>
+      const _CalendarScrollCue();
+  @override
+  _CalendarScrollCueMix merge(_CalendarScrollCueMix? other) => other ?? this;
+  @override
+  List<Object?> get props => const [];
+}
+
+final class _CalendarScrollCue extends WidgetModifier<_CalendarScrollCue> {
+  const _CalendarScrollCue();
+  @override
+  Widget build(Widget child) => ScrollConfiguration(
+    behavior: const _CalendarScrollBehavior(),
+    child: child,
+  );
+  @override
+  _CalendarScrollCue copyWith() => this;
+  @override
+  _CalendarScrollCue lerp(_CalendarScrollCue? other, double t) => this;
+  @override
+  List<Object?> get props => const [];
+}
+
+class _CalendarScrollBehavior extends ScrollBehavior {
+  const _CalendarScrollBehavior();
+  @override
+  Widget buildScrollbar(
+    BuildContext context,
+    Widget child,
+    ScrollableDetails details,
+  ) => RawScrollbar(
+    controller: details.controller,
+    thumbVisibility: true,
+    thumbColor: {{typePrefix}}Tokens.mutedForeground.resolve(context),
+    thickness: {{typePrefix}}Tokens.s1,
+    child: child,
+  );
+}

@@ -1,0 +1,36 @@
+name: remix
+description: Remix is a modern, expressive design system built on top of Naked and Mix.
+repository: https://github.com/btwld/remix
+homepage: https://fluttermix.com/remix/
+documentation: https://fluttermix.com/remix/docs/
+issue_tracker: https://github.com/btwld/remix/issues
+license: BSD-3-Clause
+resolution: workspace
+topics:
+  - design-system
+  - ui
+  - widgets
+  - styling
+  - mix
+
+version: 1.0.0-rc.7
+
+# Consumer floor, matching `mix` 2.5.0, the oldest Mix this package accepts.
+# Enforced by tool/check_toolchain.dart.
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mix: ^2.5.0
+  mix_annotations: ^2.2.0-beta.1
+  naked_ui: ^2.0.0-rc.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.10.1
+  meta: ^1.18.0
+  mix_generator: ^2.3.0

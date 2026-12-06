@@ -1,0 +1,209 @@
+---
+title: Spinner
+description: An animated loading spinner component for indicating ongoing processes
+keywords: [flutter, remix, spinner, loading, progress, indicator, circular]
+---
+
+An animated loading spinner component for indicating ongoing processes.
+
+## When to use this
+
+- **Loading states**: Show that content or data is being loaded
+- **Processing**: Indicate that a background process is running
+- **Async operations**: Display during API calls or file uploads
+- **Indeterminate progress**: When the completion time is unknown
+
+## Basic implementation
+
+<CodeGroup title="Basic implementation" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'package:remix/remix.dart';
+
+class SpinnerExample extends StatelessWidget {
+  const SpinnerExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      spacing: 16,
+      children: [
+        RemixSpinner(style: styleDefault),
+        RemixSpinner(style: styleWithTrack),
+        RemixSpinner(style: styleCustomColors),
+      ],
+    );
+  }
+
+  SpinnerStyler get styleDefault {
+    return SpinnerStyler().indicatorColor(Colors.blue);
+  }
+
+  SpinnerStyler get styleWithTrack {
+    return SpinnerStyler()
+        .indicatorColor(Colors.green)
+        .trackColor(Colors.green.withValues(alpha: 0.2));
+  }
+
+  SpinnerStyler get styleCustomColors {
+    return SpinnerStyler()
+        .indicatorColor(Colors.redAccent)
+        .trackColor(Colors.red.withValues(alpha: 0.15))
+        .duration(2.s);
+  }
+}
+```
+</CodeGroup>
+
+## Arc shape
+
+The circular indicator draws a third of a turn with flat ends. Set
+`sweepAngle` (in radians) and `strokeCap` to change its shape, for example a
+three-quarter arc with round ends:
+
+<CodeGroup title="Arc shape" defaultLanguage="dart">
+```dart
+import 'dart:math';
+
+import 'package:flutter/widgets.dart';
+import 'package:remix/remix.dart';
+
+final roundArc = SpinnerStyler()
+    .sweepAngle(3 * pi / 2)
+    .strokeCap(StrokeCap.round);
+
+Widget savingSpinner() => RemixSpinner(
+  semanticsLabel: 'Saving',
+  style: roundArc,
+);
+```
+</CodeGroup>
+
+Both apply to the circular indicator only. The leaf spinner, selected by
+`color`, `opacity` or `leafRadius`, ignores them.
+
+## Fortal widgets
+
+The application-owned Fortal preset provides a themed widget for this component:
+
+<CodeGroup title="Fortal widget" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'ui/ui.dart';
+
+class FortalSpinnerExample extends StatelessWidget {
+  const FortalSpinnerExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      spacing: 16,
+      children: [
+        FortalSpinner(size: FortalSpinnerSize.size2),
+        FortalSpinner(size: FortalSpinnerSize.size3),
+      ],
+    );
+  }
+}
+```
+</CodeGroup>
+
+<Info>
+  See the [fortalSpinnerStyle source code](https://github.com/btwld/remix/blob/main/registry_source/lib/src/fortal/components/spinner.dart) for all available options.
+</Info>
+
+## Reduced motion
+
+The spinner keeps turning under reduced motion: its movement communicates an
+ongoing process rather than a decorative transition. See
+[Reduced motion](/guides/styling-components#reduced-motion) for the decorative
+motion Remix suppresses.
+
+## Constructor
+<CodeGroup title="Constructor" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'package:remix/remix.dart';
+
+RemixSpinner remixSpinnerConstructor({
+  Key? key,
+  String? semanticsLabel,
+  String? semanticsValue,
+  SpinnerStyler style = const SpinnerStyler.create(),
+  SpinnerSpec? styleSpec,
+}) => throw UnimplementedError();
+```
+</CodeGroup>
+
+
+## Properties
+### Widget Properties
+
+#### `style` → `SpinnerStyler`
+
+Optional. The style configuration for the spinner. Customize colors, sizing, stroke, and animation duration.
+
+#### `styleSpec` → `SpinnerSpec?`
+
+Optional. A pre-resolved style spec that bypasses style resolution. Useful for performance when sharing resolved styles across multiple instances.
+
+#### `key` → `Key?`
+
+Optional. Controls how one widget replaces another widget in the tree.
+
+#### `semanticsLabel` → `String?`
+
+Optional. The accessible name for a non-decorative loading spinner. When omitted, the spinner remains decorative.
+
+#### `semanticsValue` → `String?`
+
+Optional. Status text announced with `semanticsLabel`.
+
+
+### Style Methods
+
+#### `size(double value)`
+
+Sets the spinner size (width and height).
+
+#### `indicatorColor(Color value)`
+
+Sets the color of the spinning indicator.
+
+#### `trackColor(Color value)`
+
+Sets the color of the track (background ring).
+
+#### `strokeWidth(double value)`
+
+Sets the stroke width of the indicator.
+
+#### `trackStrokeWidth(double value)`
+
+Sets the stroke width of the track.
+
+#### `duration(Duration value)`
+
+Sets the duration of one full rotation.
+
+#### `sweepAngle(double value)`
+
+Sets the length of the indicator arc, in radians. The default is a third of a
+turn (`2 * pi / 3`). A full turn or more draws a closed ring.
+
+#### `strokeCap(StrokeCap value)`
+
+Sets the shape of the indicator arc's ends. The default is `StrokeCap.butt`.
+
+#### `animate(AnimationConfig value)`
+
+Configures implicit animation for style transitions.
+
+#### `wrap(WidgetModifierConfig value)`
+
+Applies widget modifiers such as clipping, opacity, or scaling.
+
+#### `call({Key? key, String? semanticsLabel, String? semanticsValue})`
+
+Creates a `RemixSpinner` widget with this style applied.

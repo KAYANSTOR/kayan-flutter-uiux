@@ -1,0 +1,32 @@
+Further issue work — observed UI QA, 2026-09-10
+
+Scope: current Flutter 3.47.2 release builds and three newly added demo routes.
+These observations are manual UI checks, not a universal platform certification.
+
+Native Android
+Environment: Samsung SM-S711B, Android 16, current release APK.
+- Implicit endpoints: rapid selection, Dim and Lift exercised.
+- Startup controls: onInit gate off retained initial visual state; pre-render off
+  showed first opacity 1, pre-render on plus Replay showed first opacity 0.
+- Idle repeats: Pause held pixel-identical content between captures; Restart
+  worked; a recording showed moving and resting intervals.
+- The same app process remained alive. The filtered process log contained no
+  E/flutter, FATAL or Exception entries. A later capture showed the app correctly.
+- Private phone screenshots and recordings are not public repository artifacts.
+
+Web
+Environment: current release web build served locally; Codex In-app Browser,
+1280x720 viewport. This observation is not attributed to Chrome or Safari.
+- Navigated to all three new demos.
+- Implicit endpoints: Tile 2, Dim, Lift and Tile 3; both switches finished enabled.
+- Startup controls: allow=false retained the initial state; pre-render=false
+  showed first opacity 1, and pre-render=true plus Replay showed first opacity 0.
+- Idle repeats: Pause, Restart, Pause; visible state text matched the controls.
+- Inspected CUA screenshots showed the routes without visible overflow.
+- The browser developer-log query for warning/error entries returned [].
+
+Limits
+Safari remains without stable visual validation; the further diagnostic control
+also became blank with forced CPU CanvasKit despite first-frame emission.
+iOS and the historical HTML renderer are not validated by these checks.
+Optional scale filtering is not a universal jitter fix.

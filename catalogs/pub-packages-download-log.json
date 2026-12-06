@@ -1,0 +1,636 @@
+[
+  {
+    "name": "shadcn_flutter",
+    "status": "license-unconfirmed",
+    "package_url": "https://pub.dev/packages/shadcn_flutter",
+    "version": "0.0.55",
+    "archive_url": "https://pub.dev/api/archives/shadcn_flutter-0.0.55.tar.gz",
+    "expected_sha256": "da1cb2f93176f62f1e869e38f2ff944d1af0a24ddf7fc8f02f7ef3066f397886",
+    "sha256": "da1cb2f93176f62f1e869e38f2ff944d1af0a24ddf7fc8f02f7ef3066f397886",
+    "bytes": 7971391,
+    "pubspec_license": null,
+    "license_file_candidates": [
+      "LICENSE",
+      "lib/src/vendor/phonecodes/LICENSE",
+      "lib/src/vendor/email_validator/LICENSE",
+      "lib/fonts/LICENSE.txt",
+      "icons/bootstrap/LICENSE"
+    ],
+    "detail": "أُزيل الأرشيف بعد فحصه؛ لا يوجد معرّف ترخيص مفتوح مؤكد. احتُفظ بالرابط فقط."
+  },
+  {
+    "name": "lottie",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/lottie",
+    "version": "3.8.2",
+    "archive_url": "https://pub.dev/api/archives/lottie-3.8.2.tar.gz",
+    "expected_sha256": "3ce005da56c2ce38b97d2fe8ca812627d12aae3d13bb611f735c4a506cdf46b9",
+    "sha256": "3ce005da56c2ce38b97d2fe8ca812627d12aae3d13bb611f735c4a506cdf46b9",
+    "bytes": 198617,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/lottie-3.8.2"
+  },
+  {
+    "name": "animations",
+    "status": "license-unconfirmed",
+    "package_url": "https://pub.dev/packages/animations",
+    "version": "3.0.0",
+    "archive_url": "https://pub.dev/api/archives/animations-3.0.0.tar.gz",
+    "expected_sha256": "5ec868ffa78851e6f3f32e9377b780c7ae2087a5523d8b5e6df59bd8287ac5dd",
+    "sha256": "5ec868ffa78851e6f3f32e9377b780c7ae2087a5523d8b5e6df59bd8287ac5dd",
+    "bytes": 37456175,
+    "pubspec_license": null,
+    "license_file_candidates": [
+      "LICENSE"
+    ],
+    "detail": "أُزيل الأرشيف بعد فحصه؛ لا يوجد معرّف ترخيص مفتوح مؤكد. احتُفظ بالرابط فقط."
+  },
+  {
+    "name": "motor",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/motor",
+    "version": "1.1.0",
+    "archive_url": "https://pub.dev/api/archives/motor-1.1.0.tar.gz",
+    "expected_sha256": "cbd49f21b00e568c2b1a55f134ed803614a107782f4fea7769693bca32940c58",
+    "sha256": "cbd49f21b00e568c2b1a55f134ed803614a107782f4fea7769693bca32940c58",
+    "bytes": 3260265,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/motor-1.1.0"
+  },
+  {
+    "name": "flutter_physics",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_physics",
+    "version": "0.2.3",
+    "archive_url": "https://pub.dev/api/archives/flutter_physics-0.2.3.tar.gz",
+    "expected_sha256": "4793098e1cb0dbf5652aeb53c149ccac2a5b4710d36f2c967daaf598e65b6a43",
+    "sha256": "4793098e1cb0dbf5652aeb53c149ccac2a5b4710d36f2c967daaf598e65b6a43",
+    "bytes": 34797840,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_physics-0.2.3"
+  },
+  {
+    "name": "fluid_motions",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/fluid_motions",
+    "version": "0.0.5",
+    "archive_url": "https://pub.dev/api/archives/fluid_motions-0.0.5.tar.gz",
+    "expected_sha256": "891900f407cbb7a02a8ed8ee78741b62fe2d883fdddc759df552b8f6ee3738b3",
+    "sha256": "891900f407cbb7a02a8ed8ee78741b62fe2d883fdddc759df552b8f6ee3738b3",
+    "bytes": 18745967,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/fluid_motions-0.0.5"
+  },
+  {
+    "name": "flutter_animate_plus",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_animate_plus",
+    "version": "5.1.0",
+    "archive_url": "https://pub.dev/api/archives/flutter_animate_plus-5.1.0.tar.gz",
+    "expected_sha256": "1a88ab4de148b2797f72c79887f06c3f7ed70466c8c2c836a3fc0a0eac9e2e38",
+    "sha256": "1a88ab4de148b2797f72c79887f06c3f7ed70466c8c2c836a3fc0a0eac9e2e38",
+    "bytes": 5109042,
+    "pubspec_license": null,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_animate_plus-5.1.0"
+  },
+  {
+    "name": "liquid_glass_renderer",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/liquid_glass_renderer",
+    "version": "1.0.0-dev.3",
+    "archive_url": "https://pub.dev/api/archives/liquid_glass_renderer-1.0.0-dev.3.tar.gz",
+    "expected_sha256": "a7597021a821bef6d7d883e132ed01fa09c6b1770239220058e94d6020954c3a",
+    "sha256": "a7597021a821bef6d7d883e132ed01fa09c6b1770239220058e94d6020954c3a",
+    "bytes": 2250700,
+    "pubspec_license": null,
+    "license": [
+      "Apache-2.0"
+    ],
+    "license_files": [
+      "third_party/inigo_quilez/LICENSE",
+      "third_party/flutter/LICENSE",
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/liquid_glass_renderer-1.0.0-dev.3"
+  },
+  {
+    "name": "mesh",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/mesh",
+    "version": "0.5.3",
+    "archive_url": "https://pub.dev/api/archives/mesh-0.5.3.tar.gz",
+    "expected_sha256": "2396c5d6b143c0d5056c1e11a10665a04646d51f85c232d0e2740effe50e15ab",
+    "sha256": "2396c5d6b143c0d5056c1e11a10665a04646d51f85c232d0e2740effe50e15ab",
+    "bytes": 938187,
+    "pubspec_license": null,
+    "license": [
+      "MPL-2.0"
+    ],
+    "license_files": [
+      "LICENSE",
+      "example/LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/mesh-0.5.3"
+  },
+  {
+    "name": "flutter_shader_kit",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_shader_kit",
+    "version": "0.1.1",
+    "archive_url": "https://pub.dev/api/archives/flutter_shader_kit-0.1.1.tar.gz",
+    "expected_sha256": "4aafa493ea2a1a1b38a9e957dfc9fac15267b6770cba34e37edd4f67010010ca",
+    "sha256": "4aafa493ea2a1a1b38a9e957dfc9fac15267b6770cba34e37edd4f67010010ca",
+    "bytes": 9947139,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_shader_kit-0.1.1"
+  },
+  {
+    "name": "liquid_glass_toolkit",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/liquid_glass_toolkit",
+    "version": "1.0.0",
+    "archive_url": "https://pub.dev/api/archives/liquid_glass_toolkit-1.0.0.tar.gz",
+    "expected_sha256": "8559d77c872089dcec806b71dec44fb0cb8fa01c52e56fbaec3af8ebda160faf",
+    "sha256": "8559d77c872089dcec806b71dec44fb0cb8fa01c52e56fbaec3af8ebda160faf",
+    "bytes": 2802198,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/liquid_glass_toolkit-1.0.0"
+  },
+  {
+    "name": "flutter_micro_interactions",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_micro_interactions",
+    "version": "0.3.2",
+    "archive_url": "https://pub.dev/api/archives/flutter_micro_interactions-0.3.2.tar.gz",
+    "expected_sha256": "40ee692e564ca44d91453c5c66159be1b54b46f2dcc224f1a869a213332759b9",
+    "sha256": "40ee692e564ca44d91453c5c66159be1b54b46f2dcc224f1a869a213332759b9",
+    "bytes": 979940,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_micro_interactions-0.3.2"
+  },
+  {
+    "name": "transition_lab",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/transition_lab",
+    "version": "0.3.0",
+    "archive_url": "https://pub.dev/api/archives/transition_lab-0.3.0.tar.gz",
+    "expected_sha256": "86a82cd018a25eb9c47df564f3555b12dd7ac13e18121303b702b98e2e48f24b",
+    "sha256": "86a82cd018a25eb9c47df564f3555b12dd7ac13e18121303b702b98e2e48f24b",
+    "bytes": 3763328,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/transition_lab-0.3.0"
+  },
+  {
+    "name": "skeletonizer",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/skeletonizer",
+    "version": "3.0.0",
+    "archive_url": "https://pub.dev/api/archives/skeletonizer-3.0.0.tar.gz",
+    "expected_sha256": "f67c2ce8a3fedea63d885afe61a136f3adb59f2c28faa6e79102a5280973c64f",
+    "sha256": "f67c2ce8a3fedea63d885afe61a136f3adb59f2c28faa6e79102a5280973c64f",
+    "bytes": 38829,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/skeletonizer-3.0.0"
+  },
+  {
+    "name": "smooth_sheets",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/smooth_sheets",
+    "version": "1.4.0",
+    "archive_url": "https://pub.dev/api/archives/smooth_sheets-1.4.0.tar.gz",
+    "expected_sha256": "cdaf11bddac1e756a33bd5b5317fa0548cd6344ed2243d1541ac23b9ad1efd43",
+    "sha256": "cdaf11bddac1e756a33bd5b5317fa0548cd6344ed2243d1541ac23b9ad1efd43",
+    "bytes": 46902566,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/smooth_sheets-1.4.0"
+  },
+  {
+    "name": "wolt_modal_sheet",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/wolt_modal_sheet",
+    "version": "0.12.0",
+    "archive_url": "https://pub.dev/api/archives/wolt_modal_sheet-0.12.0.tar.gz",
+    "expected_sha256": "70bbe760958ddcca4042698c2668cc3489dfe556c9fbf50ebc480cb74256e5ac",
+    "sha256": "70bbe760958ddcca4042698c2668cc3489dfe556c9fbf50ebc480cb74256e5ac",
+    "bytes": 38150133,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/wolt_modal_sheet-0.12.0"
+  },
+  {
+    "name": "toastification",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/toastification",
+    "version": "3.2.2",
+    "archive_url": "https://pub.dev/api/archives/toastification-3.2.2.tar.gz",
+    "expected_sha256": "e06b82a66dffb866af2923cc04012f52ae96ec50ab9215efa07be8d6ec6486fb",
+    "sha256": "e06b82a66dffb866af2923cc04012f52ae96ec50ab9215efa07be8d6ec6486fb",
+    "bytes": 2762102,
+    "pubspec_license": null,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/toastification-3.2.2"
+  },
+  {
+    "name": "snacktoast",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/snacktoast",
+    "version": "0.1.0",
+    "archive_url": "https://pub.dev/api/archives/snacktoast-0.1.0.tar.gz",
+    "expected_sha256": "9812ef78da9bc93baa87e43a497a000266c76aa402b60fd36568b099191d20e2",
+    "sha256": "9812ef78da9bc93baa87e43a497a000266c76aa402b60fd36568b099191d20e2",
+    "bytes": 21996281,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/snacktoast-0.1.0"
+  },
+  {
+    "name": "flutter_slidable",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_slidable",
+    "version": "5.2.0",
+    "archive_url": "https://pub.dev/api/archives/flutter_slidable-5.2.0.tar.gz",
+    "expected_sha256": "373a94a50169bc4732267539af312b3cc6c5ab5b5b240364163255ff4c9a8adc",
+    "sha256": "373a94a50169bc4732267539af312b3cc6c5ab5b5b240364163255ff4c9a8adc",
+    "bytes": 93904,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_slidable-5.2.0"
+  },
+  {
+    "name": "fluid_side_menu",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/fluid_side_menu",
+    "version": "1.1.0",
+    "archive_url": "https://pub.dev/api/archives/fluid_side_menu-1.1.0.tar.gz",
+    "expected_sha256": "6731c1a738916402f46222d036c76612075c149b05cfb5babe2f55a3e1a5a965",
+    "sha256": "6731c1a738916402f46222d036c76612075c149b05cfb5babe2f55a3e1a5a965",
+    "bytes": 2750247,
+    "pubspec_license": null,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/fluid_side_menu-1.1.0"
+  },
+  {
+    "name": "flare_bottom_bar",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flare_bottom_bar",
+    "version": "1.0.0",
+    "archive_url": "https://pub.dev/api/archives/flare_bottom_bar-1.0.0.tar.gz",
+    "expected_sha256": "53fbb8d8274d4bf44634d713de86423b13c62dcb31fb0bc9ecb5ca8ec11910ee",
+    "sha256": "53fbb8d8274d4bf44634d713de86423b13c62dcb31fb0bc9ecb5ca8ec11910ee",
+    "bytes": 4494181,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flare_bottom_bar-1.0.0"
+  },
+  {
+    "name": "liquid_glass_bottom_nav",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/liquid_glass_bottom_nav",
+    "version": "0.0.14",
+    "archive_url": "https://pub.dev/api/archives/liquid_glass_bottom_nav-0.0.14.tar.gz",
+    "expected_sha256": "8ec32b9928e619c537a4c86bfb6d144c045bb24ff9609bcee04793adaae6611f",
+    "sha256": "8ec32b9928e619c537a4c86bfb6d144c045bb24ff9609bcee04793adaae6611f",
+    "bytes": 405783,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/liquid_glass_bottom_nav-0.0.14"
+  },
+  {
+    "name": "confetti",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/confetti",
+    "version": "0.8.0",
+    "archive_url": "https://pub.dev/api/archives/confetti-0.8.0.tar.gz",
+    "expected_sha256": "79376a99648efbc3f23582f5784ced0fe239922bd1a0fb41f582051eba750751",
+    "sha256": "79376a99648efbc3f23582f5784ced0fe239922bd1a0fb41f582051eba750751",
+    "bytes": 485922,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/confetti-0.8.0"
+  },
+  {
+    "name": "fl_chart",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/fl_chart",
+    "version": "1.3.2",
+    "archive_url": "https://pub.dev/api/archives/fl_chart-1.3.2.tar.gz",
+    "expected_sha256": "19e4b58179f77b0858ddb9f2db321394e466cba7b2b918b0af7abd79754a1de9",
+    "sha256": "19e4b58179f77b0858ddb9f2db321394e466cba7b2b918b0af7abd79754a1de9",
+    "bytes": 29828382,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/fl_chart-1.3.2"
+  },
+  {
+    "name": "portal",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/portal",
+    "version": "1.0.0+3",
+    "archive_url": "https://pub.dev/api/archives/portal-1.0.0%2B3.tar.gz",
+    "expected_sha256": "a5494a81b9c21a0d83e501bbdce85f59a06f97901913f5b6a305c03bd244644f",
+    "sha256": "a5494a81b9c21a0d83e501bbdce85f59a06f97901913f5b6a305c03bd244644f",
+    "bytes": 942080,
+    "pubspec_license": null,
+    "license": [
+      "Apache-2.0"
+    ],
+    "license_files": [
+      "LICENSE",
+      "docs/assets/LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/portal-1.0.0+3"
+  },
+  {
+    "name": "flutter_lucide_animated",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flutter_lucide_animated",
+    "version": "0.0.4",
+    "archive_url": "https://pub.dev/api/archives/flutter_lucide_animated-0.0.4.tar.gz",
+    "expected_sha256": "fa27f8289befe5a2028dc1aa2ec825a9db29d1c691650749a637291cfa92d6a4",
+    "sha256": "fa27f8289befe5a2028dc1aa2ec825a9db29d1c691650749a637291cfa92d6a4",
+    "bytes": 138506,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flutter_lucide_animated-0.0.4"
+  },
+  {
+    "name": "phosphor_flutter",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/phosphor_flutter",
+    "version": "2.1.0",
+    "archive_url": "https://pub.dev/api/archives/phosphor_flutter-2.1.0.tar.gz",
+    "expected_sha256": "8a14f238f28a0b54842c5a4dc20676598dd4811fcba284ed828bd5a262c11fde",
+    "sha256": "8a14f238f28a0b54842c5a4dc20676598dd4811fcba284ed828bd5a262c11fde",
+    "bytes": 2206467,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/phosphor_flutter-2.1.0"
+  },
+  {
+    "name": "rive_animated_icon",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/rive_animated_icon",
+    "version": "2.1.1",
+    "archive_url": "https://pub.dev/api/archives/rive_animated_icon-2.1.1.tar.gz",
+    "expected_sha256": "ca703cf1dc77c8dc8466182d303d1654e484e45979f8d992155a8381241be498",
+    "sha256": "ca703cf1dc77c8dc8466182d303d1654e484e45979f8d992155a8381241be498",
+    "bytes": 162592,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/rive_animated_icon-2.1.1"
+  },
+  {
+    "name": "not_static_icons",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/not_static_icons",
+    "version": "0.54.0",
+    "archive_url": "https://pub.dev/api/archives/not_static_icons-0.54.0.tar.gz",
+    "expected_sha256": "153102cf0a11534c643d9cbbd0ba09ef82877b2bdb1e5e16b24612ddca5c3a81",
+    "sha256": "153102cf0a11534c643d9cbbd0ba09ef82877b2bdb1e5e16b24612ddca5c3a81",
+    "bytes": 966210,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/not_static_icons-0.54.0"
+  },
+  {
+    "name": "widgetbook",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/widgetbook",
+    "version": "3.25.0",
+    "archive_url": "https://pub.dev/api/archives/widgetbook-3.25.0.tar.gz",
+    "expected_sha256": "88b10102d294d0bec64ca294c81f15b1a620ce66df950067ff8f89274f1c95e8",
+    "sha256": "88b10102d294d0bec64ca294c81f15b1a620ce66df950067ff8f89274f1c95e8",
+    "bytes": 1473099,
+    "pubspec_license": null,
+    "license": [
+      "MIT"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/widgetbook-3.25.0"
+  },
+  {
+    "name": "alchemist",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/alchemist",
+    "version": "0.15.0",
+    "archive_url": "https://pub.dev/api/archives/alchemist-0.15.0.tar.gz",
+    "expected_sha256": "a83a511d731671c7f50623ce0dc70b4d6d3588bd8375243fc7978546c1556776",
+    "sha256": "a83a511d731671c7f50623ce0dc70b4d6d3588bd8375243fc7978546c1556776",
+    "bytes": 843695,
+    "pubspec_license": null,
+    "license": [
+      "Apache-2.0"
+    ],
+    "license_files": [
+      "assets/fonts/Roboto/LICENSE.txt",
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/alchemist-0.15.0"
+  },
+  {
+    "name": "flex_color_scheme",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/flex_color_scheme",
+    "version": "9.0.0",
+    "archive_url": "https://pub.dev/api/archives/flex_color_scheme-9.0.0.tar.gz",
+    "expected_sha256": "77973145524ae7aab669cd1debe4971f4ec256771b205f3da1ac33f147df5f79",
+    "sha256": "77973145524ae7aab669cd1debe4971f4ec256771b205f3da1ac33f147df5f79",
+    "bytes": 5493188,
+    "pubspec_license": null,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "example/LICENSE",
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/flex_color_scheme-9.0.0"
+  },
+  {
+    "name": "patrol",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/patrol",
+    "version": "4.12.0",
+    "archive_url": "https://pub.dev/api/archives/patrol-4.12.0.tar.gz",
+    "expected_sha256": "502271abc5499663e38ba8f51da00d252f723fd3df1bf512dddf1b2626b1411a",
+    "sha256": "502271abc5499663e38ba8f51da00d252f723fd3df1bf512dddf1b2626b1411a",
+    "bytes": 13368853,
+    "pubspec_license": null,
+    "license": [
+      "Apache-2.0"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/patrol-4.12.0"
+  },
+  {
+    "name": "shadcn_flutter",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/shadcn_flutter",
+    "version": "0.0.55",
+    "archive_url": "https://pub.dev/api/archives/shadcn_flutter-0.0.55.tar.gz",
+    "expected_sha256": "da1cb2f93176f62f1e869e38f2ff944d1af0a24ddf7fc8f02f7ef3066f397886",
+    "sha256": "da1cb2f93176f62f1e869e38f2ff944d1af0a24ddf7fc8f02f7ef3066f397886",
+    "bytes": 7971391,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/shadcn_flutter-0.0.55",
+    "verification_note": "license manually classified as BSD-3-Clause from the full standard three-clause LICENSE text"
+  },
+  {
+    "name": "animations",
+    "status": "downloaded",
+    "package_url": "https://pub.dev/packages/animations",
+    "version": "3.0.0",
+    "archive_url": "https://pub.dev/api/archives/animations-3.0.0.tar.gz",
+    "expected_sha256": "5ec868ffa78851e6f3f32e9377b780c7ae2087a5523d8b5e6df59bd8287ac5dd",
+    "sha256": "5ec868ffa78851e6f3f32e9377b780c7ae2087a5523d8b5e6df59bd8287ac5dd",
+    "bytes": 37456175,
+    "license": [
+      "BSD-3-Clause"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "local_path": "upstream/pub-packages/animations-3.0.0",
+    "verification_note": "license manually classified as BSD-3-Clause from the full standard three-clause LICENSE text"
+  }
+]

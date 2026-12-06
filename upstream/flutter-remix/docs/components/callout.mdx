@@ -1,0 +1,253 @@
+---
+title: Callout
+description: A prominent component for displaying important information, warnings, or messages with optional icons
+keywords: [flutter, remix, callout, alert, message, notification, info, warning]
+---
+
+A component for displaying important information or messages with optional icons.
+
+## When to use this
+
+- **Important information**: Highlight critical information that users need to see
+- **Warnings**: Display warning messages or cautionary notes
+- **Tips and hints**: Show helpful tips or contextual guidance
+- **Status messages**: Communicate system status or updates
+
+## Basic implementation
+
+<CodeGroup title="Basic implementation" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'package:remix/remix.dart';
+
+class CalloutExample extends StatelessWidget {
+  const CalloutExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return RemixCallout(
+      text: 'Callout important information for the user.',
+      icon: Icons.info_outline,
+      style: style,
+    );
+  }
+
+  CalloutStyler get style {
+    return CalloutStyler()
+        .color(Colors.grey.shade200)
+        .spacing(12)
+        .height(60)
+        .padding(.right(12))
+        .icon(
+          IconStyler()
+              .size(24)
+              .color(Colors.white)
+              .wrap(
+                .box(
+                  BoxStyler()
+                      .color(Colors.blue.shade900)
+                      .padding(.horizontal(12))
+                      .height(double.infinity),
+                ),
+              ),
+        )
+        .mainAxisSize(MainAxisSize.min);
+  }
+}
+```
+</CodeGroup>
+
+## Fortal widgets
+
+The application-owned Fortal preset provides a themed widget for this component:
+
+<CodeGroup title="Fortal variants" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'ui/ui.dart';
+
+class FortalCalloutExample extends StatelessWidget {
+  const FortalCalloutExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      spacing: 16,
+      children: [
+        FortalCallout.surface(
+          text: 'Surface callout',
+          icon: Icons.info_outline,
+        ),
+        FortalCallout.soft(
+          text: 'Soft callout',
+          icon: Icons.lightbulb_outline,
+        ),
+        FortalCallout.outline(
+          text: 'Outline callout',
+          icon: Icons.border_outer,
+        ),
+      ],
+    );
+  }
+}
+```
+</CodeGroup>
+
+<Info>
+  See the [fortalCalloutStyle source code](https://github.com/btwld/remix/blob/main/registry_source/lib/src/fortal/components/callout.dart) for all available options.
+</Info>
+
+## Constructor
+<CodeGroup title="Constructor" defaultLanguage="dart">
+```dart
+import 'package:flutter/material.dart';
+import 'package:remix/remix.dart';
+
+RemixCallout remixCalloutConstructor({
+  Key? key,
+  String? text,
+  IconData? icon,
+  Widget? child,
+  CalloutStyler style = const CalloutStyler.create(),
+  CalloutSpec? styleSpec,
+}) => throw UnimplementedError();
+```
+</CodeGroup>
+
+
+## Properties
+### Widget Properties
+
+#### `style` → `CalloutStyler`
+
+Optional. The style configuration for the callout. Customize colors, sizing, spacing, and state-based styling.
+
+#### `styleSpec` → `CalloutSpec?`
+
+Optional. A pre-resolved style spec that bypasses style resolution. Useful for performance when sharing resolved styles across multiple instances.
+
+#### `key` → `Key?`
+
+Optional. Controls how one widget replaces another widget in the tree.
+
+#### `text` → `String?`
+
+Optional. The text to display in the callout.
+
+#### `icon` → `IconData?`
+
+Optional. The icon to display in the callout.
+
+#### `child` → `Widget?`
+
+Optional. Optional custom child content for the callout body.
+
+### Style Methods
+
+#### `padding(EdgeInsetsGeometryMix value)`
+
+Sets container padding
+
+#### `margin(EdgeInsetsGeometryMix value)`
+
+Sets container margin
+
+#### `shape(ShapeBorderMix value)`
+
+Sets the shape of the callout
+
+#### `borderRadius(BorderRadiusGeometryMix radius)`
+
+Sets container border radius
+
+#### `decoration(DecorationMix value)`
+
+Sets container decoration
+
+#### `alignment(Alignment value)`
+
+Sets container alignment
+
+#### `spacing(double value)`
+
+Sets flex spacing
+
+#### `iconColor(Color value)`
+
+Sets icon color
+
+#### `textColor(Color value)`
+
+Sets text color
+
+#### `wrap(WidgetModifierConfig value)`
+
+Applies widget modifiers such as clipping, opacity, or scaling.
+
+#### `animate(AnimationConfig value)`
+
+Configures implicit animation for style transitions.
+
+#### `constraints(BoxConstraintsMix value)`
+
+Sets size constraints on the component.
+
+#### `foregroundDecoration(DecorationMix value)`
+
+Sets a foreground decoration painted on top of the component.
+
+#### `transform(Matrix4 value, AlignmentGeometry alignment = Alignment.center)`
+
+Applies a matrix transformation to the component.
+
+#### `icon(IconStyler value)`
+
+Configures the icon style using an IconStyler.
+
+#### `text(TextStyler value)`
+
+Configures the text style using a TextStyler.
+
+#### `iconSize(double value)`
+
+Sets icon size
+
+#### `iconOpacity(double value)`
+
+Sets icon opacity
+
+#### `iconWeight(double value)`
+
+Sets icon weight (useful for variable icons like Material Symbols)
+
+#### `iconGrade(double value)`
+
+Sets icon grade (useful for Material Icons)
+
+#### `iconFill(double value)`
+
+Sets icon fill (useful for Material Icons filled variants)
+
+#### `iconOpticalSize(double value)`
+
+Sets icon optical size (useful for Material Icons)
+
+#### `iconBlendMode(BlendMode value)`
+
+Sets icon blend mode
+
+#### `iconTextDirection(TextDirection value)`
+
+Sets icon text direction
+
+#### `iconShadows(List<ShadowMix> value)`
+
+Sets icon shadows
+
+#### `iconShadow(ShadowMix value)`
+
+Sets single icon shadow
+
+#### `call({Key? key, String? text, IconData? icon, Widget? child})`
+
+Creates a `RemixCallout` widget with this style applied.

@@ -1,0 +1,675 @@
+import 'package:remix/remix.dart';
+
+import 'theme_scope.dart' show {{typePrefix}}Theme;
+
+/// Design tokens for the Fortal UI system and its paired color themes.
+///
+/// Provides color scales (12-step accent/gray), spacing (9-step), radius (6-step),
+/// shadows (6-level), typography (9-size), and functional colors.
+///
+/// Example:
+/// ```dart
+/// ButtonStyler().color({{typePrefix}}Tokens.accentSolid())
+/// ```
+///
+/// Must be used within [{{typePrefix}}Theme] to resolve actual values.
+abstract final class {{typePrefix}}Tokens {
+  static const activityMaxHeight = DoubleToken('{{valuePrefix}}.activity.max-height');
+
+  @Deprecated(
+    'Use app-owned sizing. Will be removed in a future registry revision.',
+  )
+  static const planMaxHeight = DoubleToken('{{valuePrefix}}.plan.max-height');
+
+  @Deprecated(
+    'Use app-owned sizing. Will be removed in a future registry revision.',
+  )
+  static const messageAvatarSize = DoubleToken('{{valuePrefix}}.message.avatar-size');
+  static const messageContentMaxWidth = DoubleToken(
+    '{{valuePrefix}}.message.content-max-width',
+  );
+  static const messageCollapsedHeight = DoubleToken(
+    '{{valuePrefix}}.message.collapsed-height',
+  );
+
+  @Deprecated(
+    'Use app-owned sizing. Will be removed in a future registry revision.',
+  )
+  static const composerFieldMinHeight = DoubleToken(
+    '{{valuePrefix}}.composer-field-min-height',
+  );
+
+  static const touchTargetMin = DoubleToken('{{valuePrefix}}.touch-target-min');
+  static const popoverMaxWidth = DoubleToken('{{valuePrefix}}.popover-max-width');
+  static const dialogMaxWidth = DoubleToken('{{valuePrefix}}.dialog-max-width');
+  static const toastMaxWidth = DoubleToken('{{valuePrefix}}.toast-max-width');
+  static const sidebarDestinationMinHeight = DoubleToken(
+    '{{valuePrefix}}.sidebar.destination-min-height',
+  );
+
+  /// Sort icons retain their optical sizes where the spacing scale has no step.
+  static const dataTableSortIconSize1 = DoubleToken(
+    '{{valuePrefix}}.data-table.sort-icon-size.1',
+  );
+  static const dataTableSortIconSize3 = DoubleToken(
+    '{{valuePrefix}}.data-table.sort-icon-size.3',
+  );
+
+  /// Page background color selected for the active brightness.
+  static const colorBackground = ColorToken('{{valuePrefix}}.color.background');
+
+  /// Neutral surface color for input fields and controls.
+  static const colorSurface = ColorToken('{{valuePrefix}}.color.surface');
+
+  /// Selected SegmentedControl surface for the active brightness.
+  static const segmentedControlIndicatorBackground = ColorToken(
+    '{{valuePrefix}}.segmented-control.indicator-background',
+  );
+
+  /// Solid panel background selected for the active brightness.
+  static const colorPanelSolid = ColorToken('{{valuePrefix}}.color.panel.solid');
+
+  /// Translucent panel background with alpha transparency.
+  static const colorPanelTranslucent = ColorToken(
+    '{{valuePrefix}}.color.panel.translucent',
+  );
+
+  /// Panel background selected by [{{typePrefix}}PanelBackground].
+  static const colorPanel = ColorToken('{{valuePrefix}}.color.panel');
+
+  /// Backdrop blur applied to translucent floating panels.
+  static const panelBlur = DoubleToken('{{valuePrefix}}.panel.blur');
+
+  /// Dark overlay for modals and dialogs.
+  static const colorOverlay = ColorToken('{{valuePrefix}}.color.overlay');
+
+  /// Subtle accent surface for soft button variants and chips.
+  static const accentSurface = ColorToken('{{valuePrefix}}.accent.surface');
+
+  /// Mark fill of selected checkboxes, radios and tab indicators; white or
+  /// [accentIndicatorContrast] marks keep 3:1 on it.
+  static const accentIndicator = ColorToken('{{valuePrefix}}.accent.indicator');
+
+  /// Selected switch track and slider and progress range, under a light
+  /// thumb outlined by [accentThumbRing].
+  static const accentTrack = ColorToken('{{valuePrefix}}.accent.track');
+
+  /// Hovered or pressed selected mark/track fill, paired with its mark ink.
+  static const accentMarkHover = ColorToken('{{valuePrefix}}.accent.mark-hover');
+
+  /// Mode-aware overlay used by high-contrast slider ranges.
+  static const sliderHighContrastOverlay = ColorToken(
+    '{{valuePrefix}}.slider.high-contrast-overlay',
+  );
+
+  /// Label colour on [accentSolid] and [accentSolidHover] (4.5:1 or more).
+  static const accentContrast = ColorToken('{{valuePrefix}}.accent.contrast');
+
+  /// Labelled solid fill of buttons, icon buttons, solid badges, avatars,
+  /// code and highlighted menu and select items. It can be deeper than
+  /// raw [accent9]. Small-control marks use [accentIndicator].
+  static const accentSolid = ColorToken('{{valuePrefix}}.accent.solid');
+
+  /// Hovered [accentSolid]; pressed fills are derived from it.
+  static const accentSolidHover = ColorToken('{{valuePrefix}}.accent.solid-hover');
+
+  /// Check and radio-dot ink on [accentIndicator] (3:1 or more): white where
+  /// it fits, otherwise a dark ink.
+  static const accentIndicatorContrast = ColorToken(
+    '{{valuePrefix}}.accent.indicator-contrast',
+  );
+
+  /// Outline of a white switch or slider thumb: the track colour where white
+  /// stands out on the track, [controlBorder] where the track is too light
+  /// against the page, and a dark ink on bright tracks.
+  static const accentThumbRing = ColorToken('{{valuePrefix}}.accent.thumb-ring');
+
+  /// Neutral boundary of active empty controls (unchecked checkbox and radio,
+  /// off switch, surface text input), at least 3:1 against page and panel.
+  static const controlBorder = ColorToken('{{valuePrefix}}.control.border');
+
+  /// Source accent step 8 fitted to the focus ring's 3:1 contrast contract.
+  static const focus8 = ColorToken('{{valuePrefix}}.focus.8');
+
+  /// Translucent text-selection color (accent alpha step 5).
+  static const focusA5 = ColorToken('{{valuePrefix}}.focus.a5');
+
+  /// Translucent focus ring color with alpha transparency.
+  static const focusA8 = ColorToken('{{valuePrefix}}.focus.a8');
+
+  /// Mode-aware red roles used by documented validation extensions.
+  static const error3 = ColorToken('{{valuePrefix}}.error.3');
+  static const error7 = ColorToken('{{valuePrefix}}.error.7');
+  static const error8 = ColorToken('{{valuePrefix}}.error.8');
+  static const error9 = ColorToken('{{valuePrefix}}.error.9');
+  static const error11 = ColorToken('{{valuePrefix}}.error.11');
+  static const error12 = ColorToken('{{valuePrefix}}.error.12');
+  static const errorA7 = ColorToken('{{valuePrefix}}.error.a7');
+
+  /// Accent step 1 - App background, most subtle.
+  static const accent1 = ColorToken('{{valuePrefix}}.accent.1');
+
+  /// Accent step 2 - Subtle background.
+  static const accent2 = ColorToken('{{valuePrefix}}.accent.2');
+
+  /// Accent step 3 - Component background at rest.
+  static const accent3 = ColorToken('{{valuePrefix}}.accent.3');
+
+  /// Accent step 4 - Component background on hover.
+  static const accent4 = ColorToken('{{valuePrefix}}.accent.4');
+
+  /// Accent step 5 - Component background when active/pressed.
+  static const accent5 = ColorToken('{{valuePrefix}}.accent.5');
+
+  /// Accent step 6 - Subtle borders and separators.
+  static const accent6 = ColorToken('{{valuePrefix}}.accent.6');
+
+  /// Accent step 7 - Component borders at rest.
+  static const accent7 = ColorToken('{{valuePrefix}}.accent.7');
+
+  /// Accent step 8 - Component borders on hover and focus.
+  static const accent8 = ColorToken('{{valuePrefix}}.accent.8');
+
+  /// Accent step 9 - The most chromatic step: the mark fill behind
+  /// [accentIndicator] and [accentTrack], and accent dots and icons. Labelled
+  /// fills use [accentSolid].
+  static const accent9 = ColorToken('{{valuePrefix}}.accent.9');
+
+  /// Accent step 10 - Pressed or hovered mark fill. Labelled fills use
+  /// [accentSolidHover].
+  static const accent10 = ColorToken('{{valuePrefix}}.accent.10');
+
+  /// Accent step 11 - Low contrast text.
+  static const accent11 = ColorToken('{{valuePrefix}}.accent.11');
+
+  /// Normal content fitted to the theme's soft and neutral surfaces.
+  static const accentContent = ColorToken('{{valuePrefix}}.accent.content');
+
+  /// Alpha content retained or fitted to the same contrast contract.
+  static const accentContentAlpha = ColorToken('{{valuePrefix}}.accent.content-alpha');
+
+  /// Accent step 12 - High contrast text.
+  static const accent12 = ColorToken('{{valuePrefix}}.accent.12');
+
+  /// Gray step 1 - Page background.
+  static const gray1 = ColorToken('{{valuePrefix}}.gray.1');
+
+  /// Gray step 2 - Panel and card backgrounds.
+  static const gray2 = ColorToken('{{valuePrefix}}.gray.2');
+
+  /// Gray step 3 - Input backgrounds and pressed states.
+  static const gray3 = ColorToken('{{valuePrefix}}.gray.3');
+
+  /// Gray step 4 - Input backgrounds on hover.
+  static const gray4 = ColorToken('{{valuePrefix}}.gray.4');
+
+  /// Gray step 5 - Active states and disabled backgrounds.
+  static const gray5 = ColorToken('{{valuePrefix}}.gray.5');
+
+  /// Gray step 6 - Subtle borders and dividers.
+  static const gray6 = ColorToken('{{valuePrefix}}.gray.6');
+
+  /// Gray step 7 - Standard borders and outlines.
+  static const gray7 = ColorToken('{{valuePrefix}}.gray.7');
+
+  /// Gray step 8 - Borders on hover and focus.
+  static const gray8 = ColorToken('{{valuePrefix}}.gray.8');
+
+  /// Gray step 9 - Solid neutral backgrounds.
+  static const gray9 = ColorToken('{{valuePrefix}}.gray.9');
+
+  /// Gray step 10 - Solid neutral backgrounds on hover.
+  static const gray10 = ColorToken('{{valuePrefix}}.gray.10');
+
+  /// Gray step 11 - Low contrast text and secondary content.
+  static const gray11 = ColorToken('{{valuePrefix}}.gray.11');
+
+  /// Gray step 12 - High contrast text and primary content.
+  static const gray12 = ColorToken('{{valuePrefix}}.gray.12');
+
+  /// Neutral surface baseline for the selected gray scale.
+  static const graySurface = ColorToken('{{valuePrefix}}.gray.surface');
+
+  /// Neutral indicator color (typically gray step 9)
+  static const grayIndicator = ColorToken('{{valuePrefix}}.gray.indicator');
+
+  /// Neutral track color (typically gray step 9)
+  static const grayTrack = ColorToken('{{valuePrefix}}.gray.track');
+
+  /// Contrast color for content over neutral solid backgrounds (white)
+  static const grayContrast = ColorToken('{{valuePrefix}}.gray.contrast');
+
+  // Accent alpha steps a1..a12
+  static const accentA1 = ColorToken('{{valuePrefix}}.accent.a1');
+  static const accentA2 = ColorToken('{{valuePrefix}}.accent.a2');
+  static const accentA3 = ColorToken('{{valuePrefix}}.accent.a3');
+  static const accentA4 = ColorToken('{{valuePrefix}}.accent.a4');
+  static const accentA5 = ColorToken('{{valuePrefix}}.accent.a5');
+  static const accentA6 = ColorToken('{{valuePrefix}}.accent.a6');
+  static const accentA7 = ColorToken('{{valuePrefix}}.accent.a7');
+  static const accentA8 = ColorToken('{{valuePrefix}}.accent.a8');
+  static const accentA9 = ColorToken('{{valuePrefix}}.accent.a9');
+  static const accentA10 = ColorToken('{{valuePrefix}}.accent.a10');
+  static const accentA11 = ColorToken('{{valuePrefix}}.accent.a11');
+  static const accentA12 = ColorToken('{{valuePrefix}}.accent.a12');
+
+  // Gray alpha steps a1..a12
+  static const grayA1 = ColorToken('{{valuePrefix}}.gray.a1');
+  static const grayA2 = ColorToken('{{valuePrefix}}.gray.a2');
+  static const grayA3 = ColorToken('{{valuePrefix}}.gray.a3');
+  static const grayA4 = ColorToken('{{valuePrefix}}.gray.a4');
+  static const grayA5 = ColorToken('{{valuePrefix}}.gray.a5');
+  static const grayA6 = ColorToken('{{valuePrefix}}.gray.a6');
+  static const grayA7 = ColorToken('{{valuePrefix}}.gray.a7');
+  static const grayA8 = ColorToken('{{valuePrefix}}.gray.a8');
+  static const grayA9 = ColorToken('{{valuePrefix}}.gray.a9');
+  static const grayA10 = ColorToken('{{valuePrefix}}.gray.a10');
+  static const grayA11 = ColorToken('{{valuePrefix}}.gray.a11');
+  static const grayA12 = ColorToken('{{valuePrefix}}.gray.a12');
+
+  /// Translucent black steps, independent of the selected theme.
+  static const blackA1 = ColorToken('{{valuePrefix}}.black.a1');
+  static const blackA2 = ColorToken('{{valuePrefix}}.black.a2');
+  static const blackA3 = ColorToken('{{valuePrefix}}.black.a3');
+  static const blackA4 = ColorToken('{{valuePrefix}}.black.a4');
+  static const blackA5 = ColorToken('{{valuePrefix}}.black.a5');
+  static const blackA6 = ColorToken('{{valuePrefix}}.black.a6');
+  static const blackA7 = ColorToken('{{valuePrefix}}.black.a7');
+  static const blackA8 = ColorToken('{{valuePrefix}}.black.a8');
+  static const blackA9 = ColorToken('{{valuePrefix}}.black.a9');
+  static const blackA10 = ColorToken('{{valuePrefix}}.black.a10');
+  static const blackA11 = ColorToken('{{valuePrefix}}.black.a11');
+  static const blackA12 = ColorToken('{{valuePrefix}}.black.a12');
+
+  /// White alpha steps for transparent decoration and overlays.
+  static const whiteA1 = ColorToken('{{valuePrefix}}.white.a1');
+  static const whiteA2 = ColorToken('{{valuePrefix}}.white.a2');
+  static const whiteA3 = ColorToken('{{valuePrefix}}.white.a3');
+  static const whiteA4 = ColorToken('{{valuePrefix}}.white.a4');
+  static const whiteA5 = ColorToken('{{valuePrefix}}.white.a5');
+  static const whiteA6 = ColorToken('{{valuePrefix}}.white.a6');
+  static const whiteA7 = ColorToken('{{valuePrefix}}.white.a7');
+  static const whiteA8 = ColorToken('{{valuePrefix}}.white.a8');
+  static const whiteA9 = ColorToken('{{valuePrefix}}.white.a9');
+  static const whiteA10 = ColorToken('{{valuePrefix}}.white.a10');
+  static const whiteA11 = ColorToken('{{valuePrefix}}.white.a11');
+  static const whiteA12 = ColorToken('{{valuePrefix}}.white.a12');
+
+  /// Mode-aware mixed shadow stroke.
+  static const shadowStroke = ColorToken('{{valuePrefix}}.shadow.stroke');
+
+  static const grayStroke3 = ColorToken('{{valuePrefix}}.gray.stroke.3');
+  static const grayStroke4 = ColorToken('{{valuePrefix}}.gray.stroke.4');
+  static const grayStroke5 = ColorToken('{{valuePrefix}}.gray.stroke.5');
+  static const grayStroke6 = ColorToken('{{valuePrefix}}.gray.stroke.6');
+  static const grayStroke7 = ColorToken('{{valuePrefix}}.gray.stroke.7');
+
+  /// Space step 1 - 4px.
+  static const space1 = SpaceToken('{{valuePrefix}}.space.1');
+
+  /// Space step 2 - 8px.
+  static const space2 = SpaceToken('{{valuePrefix}}.space.2');
+
+  /// Space step 3 - 12px.
+  static const space3 = SpaceToken('{{valuePrefix}}.space.3');
+
+  /// Space step 4 - 16px.
+  static const space4 = SpaceToken('{{valuePrefix}}.space.4');
+
+  /// Space step 5 - 24px.
+  static const space5 = SpaceToken('{{valuePrefix}}.space.5');
+
+  /// Space step 6 - 32px.
+  static const space6 = SpaceToken('{{valuePrefix}}.space.6');
+
+  /// Space step 7 - 40px.
+  static const space7 = SpaceToken('{{valuePrefix}}.space.7');
+
+  /// Space step 8 - 48px.
+  static const space8 = SpaceToken('{{valuePrefix}}.space.8');
+
+  /// Space step 9 - 64px.
+  static const space9 = SpaceToken('{{valuePrefix}}.space.9');
+
+  /// Spinner size 3 - 20px at 100% scaling.
+  static const spinnerSize3 = DoubleToken('{{valuePrefix}}.spinner.size.3');
+
+  /// Avatar sizes expressed as scaled pixels rather than spacing steps.
+  static const avatarSize6 = DoubleToken('{{valuePrefix}}.avatar.size.6');
+  static const avatarSize7 = DoubleToken('{{valuePrefix}}.avatar.size.7');
+  static const avatarSize8 = DoubleToken('{{valuePrefix}}.avatar.size.8');
+  static const avatarSize9 = DoubleToken('{{valuePrefix}}.avatar.size.9');
+
+  static const avatarIconSize3 = DoubleToken('{{valuePrefix}}.avatar.icon-size.3');
+  static const avatarIconSize9 = DoubleToken('{{valuePrefix}}.avatar.icon-size.9');
+
+  static const badgePaddingY1 = DoubleToken('{{valuePrefix}}.badge.padding-y.1');
+
+  /// Checkbox dimensions expressed as scaled pixels by Fortal.
+  static const checkboxSize1 = DoubleToken('{{valuePrefix}}.checkbox.size.1');
+  static const checkboxSize3 = DoubleToken('{{valuePrefix}}.checkbox.size.3');
+  static const checkboxIndicatorSize1 = DoubleToken(
+    '{{valuePrefix}}.checkbox.indicator-size.1',
+  );
+  static const checkboxIndicatorSize2 = DoubleToken(
+    '{{valuePrefix}}.checkbox.indicator-size.2',
+  );
+
+  /// Radio indicators are 40% of their control size in Fortal.
+  ///
+  /// These values need dedicated tokens because arithmetic on an unresolved
+  /// token reference would destroy its identity before Mix can resolve it.
+  static const radioIndicatorSize1 = DoubleToken(
+    '{{valuePrefix}}.radio.indicator-size.1',
+  );
+  static const radioIndicatorSize2 = DoubleToken(
+    '{{valuePrefix}}.radio.indicator-size.2',
+  );
+
+  /// Checkbox radii derived from fractional radius-step expressions.
+  static const checkboxRadius1 = RadiusToken('{{valuePrefix}}.checkbox.radius.1');
+  static const checkboxRadius3 = RadiusToken('{{valuePrefix}}.checkbox.radius.3');
+
+  /// Switch geometry that cannot be derived from unresolved token references.
+  static const switchHeight2 = DoubleToken('{{valuePrefix}}.switch.height.2');
+  static const switchWidth1 = DoubleToken('{{valuePrefix}}.switch.width.1');
+  static const switchWidth2 = DoubleToken('{{valuePrefix}}.switch.width.2');
+  static const switchWidth3 = DoubleToken('{{valuePrefix}}.switch.width.3');
+  static const switchThumbSize1 = DoubleToken('{{valuePrefix}}.switch.thumb-size.1');
+  static const switchThumbSize2 = DoubleToken('{{valuePrefix}}.switch.thumb-size.2');
+  static const switchThumbSize3 = DoubleToken('{{valuePrefix}}.switch.thumb-size.3');
+
+  static const progressHeight2 = DoubleToken('{{valuePrefix}}.progress.height.2');
+  static const progressRadius1 = RadiusToken('{{valuePrefix}}.progress.radius.1');
+  static const progressRadius2 = RadiusToken('{{valuePrefix}}.progress.radius.2');
+  static const progressRadius3 = RadiusToken('{{valuePrefix}}.progress.radius.3');
+
+  static const sliderTrackSize1 = DoubleToken('{{valuePrefix}}.slider.track-size.1');
+  static const sliderTrackSize3 = DoubleToken('{{valuePrefix}}.slider.track-size.3');
+  static const sliderThumbSize1 = DoubleToken('{{valuePrefix}}.slider.thumb-size.1');
+  static const sliderThumbSize3 = DoubleToken('{{valuePrefix}}.slider.thumb-size.3');
+  static const sliderTrackRadius1 = RadiusToken('{{valuePrefix}}.slider.track-radius.1');
+  static const sliderTrackRadius2 = RadiusToken('{{valuePrefix}}.slider.track-radius.2');
+  static const sliderTrackRadius3 = RadiusToken('{{valuePrefix}}.slider.track-radius.3');
+
+  /// TextArea metrics that cannot be expressed by existing spacing tokens.
+  static const textAreaMinHeight3 = DoubleToken(
+    '{{valuePrefix}}.text-area.min-height.3',
+  );
+
+  /// DataList metrics that cannot be expressed by existing spacing tokens.
+  static const dataListRowGap3 = DoubleToken('{{valuePrefix}}.data-list.row-gap.3');
+  static const dataListLabelMinWidth = DoubleToken(
+    '{{valuePrefix}}.data-list.label-min-width',
+  );
+
+  /// Exact uppercase fallback typography for each Avatar size.
+  static const avatarFallback1One = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.1.one',
+  );
+  static const avatarFallback1Two = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.1.two',
+  );
+  static const avatarFallback2One = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.2.one',
+  );
+  static const avatarFallback2Two = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.2.two',
+  );
+  static const avatarFallback3One = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.3.one',
+  );
+  static const avatarFallback3Two = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.3.two',
+  );
+  static const avatarFallback4One = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.4.one',
+  );
+  static const avatarFallback4Two = TextStyleToken(
+    '{{valuePrefix}}.avatar.fallback.4.two',
+  );
+  static const avatarFallback5 = TextStyleToken('{{valuePrefix}}.avatar.fallback.5');
+  static const avatarFallback6 = TextStyleToken('{{valuePrefix}}.avatar.fallback.6');
+  static const avatarFallback7 = TextStyleToken('{{valuePrefix}}.avatar.fallback.7');
+  static const avatarFallback8 = TextStyleToken('{{valuePrefix}}.avatar.fallback.8');
+  static const avatarFallback9 = TextStyleToken('{{valuePrefix}}.avatar.fallback.9');
+
+  /// Tabs size 1 inner vertical padding - 2px at 100% scaling.
+  static const tabInnerPaddingY1 = DoubleToken('{{valuePrefix}}.tabs.inner-padding-y.1');
+
+  /// Tabs size 1 active tracking - -0.12px at 100% scaling.
+  static const tabActiveLetterSpacing1 = DoubleToken(
+    '{{valuePrefix}}.tabs.active-letter-spacing.1',
+  );
+
+  /// Tabs size 2 active tracking - -0.14px at 100% scaling.
+  static const tabActiveLetterSpacing2 = DoubleToken(
+    '{{valuePrefix}}.tabs.active-letter-spacing.2',
+  );
+
+  /// Table surface border - `color-mix(in oklab, gray-a5, gray-6)`.
+  ///
+  /// The existing `grayStroke*` tokens blend an alpha step with the *same*
+  /// numbered solid step at 25%; Table blends step 5 with step 6 at 50%.
+  static const dataTableBorder = ColorToken('{{valuePrefix}}.data-table.border');
+
+  /// Select size-1 indicator column width (20px at 100% scaling).
+  static const selectIndicatorWidth1 = DoubleToken(
+    '{{valuePrefix}}.select.indicator-width.1',
+  );
+
+  /// Select size-2/3 check size (10px at 100% scaling).
+  static const selectIndicatorSize2 = DoubleToken(
+    '{{valuePrefix}}.select.indicator-size.2',
+  );
+
+  /// Select trigger chevron, sizes 1-2 (9px; does not follow scaling).
+  static const selectTriggerIndicatorSize12 = DoubleToken(
+    '{{valuePrefix}}.select.trigger-indicator-size.1-2',
+  );
+
+  /// Select trigger chevron, size 3 (11px; does not follow scaling).
+  static const selectTriggerIndicatorSize3 = DoubleToken(
+    '{{valuePrefix}}.select.trigger-indicator-size.3',
+  );
+
+  /// Negative margins that cancel Select ghost-trigger padding.
+  static const selectGhostMarginX12 = DoubleToken(
+    '{{valuePrefix}}.select.ghost-margin-x.1-2',
+  );
+  static const selectGhostMarginY12 = DoubleToken(
+    '{{valuePrefix}}.select.ghost-margin-y.1-2',
+  );
+  static const selectGhostMarginX3 = DoubleToken(
+    '{{valuePrefix}}.select.ghost-margin-x.3',
+  );
+  static const selectGhostMarginY3 = DoubleToken(
+    '{{valuePrefix}}.select.ghost-margin-y.3',
+  );
+
+  /// Radius step 1 - 3px.
+  static const radius1 = RadiusToken('{{valuePrefix}}.radius.1');
+
+  /// Radius step 2 - 4px.
+  static const radius2 = RadiusToken('{{valuePrefix}}.radius.2');
+
+  /// Radius step 3 - 6px.
+  static const radius3 = RadiusToken('{{valuePrefix}}.radius.3');
+
+  /// Radius step 4 - 8px.
+  static const radius4 = RadiusToken('{{valuePrefix}}.radius.4');
+
+  /// Radius step 5 - 12px.
+  static const radius5 = RadiusToken('{{valuePrefix}}.radius.5');
+
+  /// Radius step 6 - 16px.
+  static const radius6 = RadiusToken('{{valuePrefix}}.radius.6');
+
+  /// Theme-level full radius, enabled only by [{{typePrefix}}Radius.full].
+  static const radiusFull = RadiusToken('{{valuePrefix}}.radius.full');
+
+  /// Radius used by control thumbs.
+  static const radiusThumb = RadiusToken('{{valuePrefix}}.radius.thumb');
+
+  /// Fixed circle radius for shapes that stay circular across theme presets.
+  static const radiusCircle = RadiusToken('{{valuePrefix}}.radius.circle');
+
+  /// Radius step 1 promoted to a pill when the theme radius is full.
+  static const radius1OrFull = RadiusToken('{{valuePrefix}}.radius.1-or-full');
+
+  /// Radius step 2 promoted to a pill when the theme radius is full.
+  static const radius2OrFull = RadiusToken('{{valuePrefix}}.radius.2-or-full');
+
+  /// Radius step 3 promoted to a pill when the theme radius is full.
+  static const radius3OrFull = RadiusToken('{{valuePrefix}}.radius.3-or-full');
+
+  /// Radius step 4 promoted to a pill when the theme radius is full.
+  static const radius4OrFull = RadiusToken('{{valuePrefix}}.radius.4-or-full');
+
+  /// Radius step 5 promoted to a pill when the theme radius is full.
+  static const radius5OrFull = RadiusToken('{{valuePrefix}}.radius.5-or-full');
+
+  /// Radius step 6 promoted to a pill when the theme radius is full.
+  static const radius6OrFull = RadiusToken('{{valuePrefix}}.radius.6-or-full');
+
+  /// Radius step 1 promoted to the control-thumb radius when larger.
+  static const radius1OrThumb = RadiusToken('{{valuePrefix}}.radius.1-or-thumb');
+
+  /// Radius step 2 promoted to the control-thumb radius when larger.
+  static const radius2OrThumb = RadiusToken('{{valuePrefix}}.radius.2-or-thumb');
+
+  /// Shadow level 1 - Subtle elevation.
+  static const shadow1 = BoxShadowToken('{{valuePrefix}}.shadow.1');
+
+  /// Shadow level 1 as a [RemixBoxShadow] list.
+  static const shadow1Layers = RemixBoxShadowListToken(
+    '{{valuePrefix}}.shadow.1.layers',
+  );
+
+  /// Shadow level 2 - Low elevation.
+  static const shadow2 = BoxShadowToken('{{valuePrefix}}.shadow.2');
+
+  /// Shadow level 3 - Medium elevation.
+  static const shadow3 = BoxShadowToken('{{valuePrefix}}.shadow.3');
+
+  /// Shadow level 4 - High elevation.
+  static const shadow4 = BoxShadowToken('{{valuePrefix}}.shadow.4');
+
+  /// Shadow level 5 - Very high elevation.
+  static const shadow5 = BoxShadowToken('{{valuePrefix}}.shadow.5');
+
+  /// Shadow level 6 - Maximum elevation.
+  static const shadow6 = BoxShadowToken('{{valuePrefix}}.shadow.6');
+
+  static const baseButtonGhostMarginX12 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-x.1-2',
+  );
+  static const baseButtonGhostMarginY12 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-y.1-2',
+  );
+  static const baseButtonGhostMarginX3 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-x.3',
+  );
+  static const baseButtonGhostMarginY3 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-y.3',
+  );
+  static const baseButtonGhostMarginX4 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-x.4',
+  );
+  static const baseButtonGhostMarginY4 = DoubleToken(
+    '{{valuePrefix}}.base-button.ghost.margin-y.4',
+  );
+  static const iconButtonGhostMargin1 = DoubleToken(
+    '{{valuePrefix}}.icon-button.ghost.margin.1',
+  );
+  static const iconButtonGhostMargin2 = DoubleToken(
+    '{{valuePrefix}}.icon-button.ghost.margin.2',
+  );
+  static const iconButtonGhostMargin3 = DoubleToken(
+    '{{valuePrefix}}.icon-button.ghost.margin.3',
+  );
+  static const iconButtonGhostMargin4 = DoubleToken(
+    '{{valuePrefix}}.icon-button.ghost.margin.4',
+  );
+  static const cardGhostMargin1 = DoubleToken('{{valuePrefix}}.card.ghost.margin.1');
+  static const cardGhostMargin2 = DoubleToken('{{valuePrefix}}.card.ghost.margin.2');
+  static const cardGhostMargin3 = DoubleToken('{{valuePrefix}}.card.ghost.margin.3');
+  static const cardGhostMargin4 = DoubleToken('{{valuePrefix}}.card.ghost.margin.4');
+  static const cardGhostMargin5 = DoubleToken('{{valuePrefix}}.card.ghost.margin.5');
+
+  /// Standard border width (1px).
+  static const borderWidth1 = SpaceToken('{{valuePrefix}}.border.width.1');
+
+  /// Thick border width (2px).
+  static const borderWidth2 = SpaceToken('{{valuePrefix}}.border.width.2');
+
+  /// Focus ring border width (2px).
+  static const focusRingWidth = SpaceToken('{{valuePrefix}}.focus.ring.width');
+
+  /// Focus ring offset distance from element edge.
+  static const focusRingOffset = SpaceToken('{{valuePrefix}}.focus.ring.offset');
+
+  /// Text size 1 - 12px (Small labels and metadata).
+  static const text1 = TextStyleToken('{{valuePrefix}}.text.1');
+
+  /// Text size 2 - 14px (Standard UI text).
+  static const text2 = TextStyleToken('{{valuePrefix}}.text.2');
+
+  /// Text size 3 - 16px (Body text and primary content).
+  static const text3 = TextStyleToken('{{valuePrefix}}.text.3');
+
+  /// Text size 4 - 18px (Prominent body text).
+  static const text4 = TextStyleToken('{{valuePrefix}}.text.4');
+
+  /// Text size 5 - 20px (Small headings).
+  static const text5 = TextStyleToken('{{valuePrefix}}.text.5');
+
+  /// Text size 6 - 24px (Medium headings).
+  static const text6 = TextStyleToken('{{valuePrefix}}.text.6');
+
+  /// Text size 7 - 28px (Large headings).
+  static const text7 = TextStyleToken('{{valuePrefix}}.text.7');
+
+  /// Text size 8 - 36px (Extra large headings).
+  static const text8 = TextStyleToken('{{valuePrefix}}.text.8');
+
+  /// Text size 9 - 60px (Display text).
+  static const text9 = TextStyleToken('{{valuePrefix}}.text.9');
+
+  /// Light font weight (300).
+  static const fontWeightLight = FontWeightToken('{{valuePrefix}}.font.weight.light');
+
+  /// Regular font weight (400).
+  static const fontWeightRegular = FontWeightToken(
+    '{{valuePrefix}}.font.weight.regular',
+  );
+
+  /// Medium font weight (500).
+  static const fontWeightMedium = FontWeightToken('{{valuePrefix}}.font.weight.medium');
+
+  /// Semibold font weight (600).
+  static const fontWeightSemibold = FontWeightToken(
+    '{{valuePrefix}}.font.weight.semibold',
+  );
+
+  /// Bold font weight (700).
+  static const fontWeightBold = FontWeightToken('{{valuePrefix}}.font.weight.bold');
+
+  /// Fast animation duration (100ms).
+  @Deprecated(
+    'Use Duration(milliseconds: 100) or an app-owned DurationToken. '
+    'Will be removed in a future registry revision.',
+  )
+  static const transitionFast = DurationToken('{{valuePrefix}}.transition.fast');
+
+  /// Slow animation duration (300ms).
+  @Deprecated(
+    'Use Duration(milliseconds: 300) or an app-owned DurationToken. '
+    'Will be removed in a future registry revision.',
+  )
+  static const transitionSlow = DurationToken('{{valuePrefix}}.transition.slow');
+
+  static const skeletonPulseDuration = DurationToken(
+    '{{valuePrefix}}.skeleton.pulse-duration',
+  );
+}

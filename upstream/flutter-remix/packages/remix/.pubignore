@@ -1,0 +1,6 @@
+pubspec_overrides.yaml
+.vscode/*
+.cursor/*
+docs/*
+test/*
+tool/*

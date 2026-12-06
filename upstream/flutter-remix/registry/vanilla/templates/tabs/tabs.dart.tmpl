@@ -1,0 +1,191 @@
+import 'package:flutter/widgets.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+import 'package:remix/remix.dart';
+
+import '../theme/effects.dart';
+import '../theme/tokens.dart';
+
+part 'tabs.g.dart';
+
+/// The looks this application offers for a tab strip.
+///
+/// Pass the same value to the bar and to each tab.
+enum {{typePrefix}}TabsVariant {
+  /// The default: a recessed `muted` list, with the current tab lifted onto
+  /// the page color.
+  filled,
+
+  /// No list surface; the current tab is marked by a `foreground` underline.
+  line,
+}
+
+/// The application's tab-strip recipe.
+///
+/// A 36px strip with a 3px inset, hugging its tabs. [{{typePrefix}}TabsVariant.filled]
+/// is a recessed `muted` list with large corners; [{{typePrefix}}TabsVariant.line] has
+/// no surface of its own.
+///
+/// The strip does not scroll. Put a scroll view **outside** the bar: Flutter's
+/// tab-bar semantics role requires every direct semantics child to be a tab, so
+/// a scroll view inside it trips an assertion.
+///
+/// ```dart
+/// SingleChildScrollView(
+///   scrollDirection: Axis.horizontal,
+///   child: {{typePrefix}}TabBar(child: Row(children: tabs)),
+/// )
+/// ```
+///
+/// `RemixTabs`, which owns selection and roving focus, has no styler and no
+/// recipe. Wrap the bar and the views in it directly:
+///
+/// ```dart
+/// RemixTabs(
+///   selectedTabId: tab,
+///   onChanged: (id) => setState(() => tab = id),
+///   child: Column(
+///     crossAxisAlignment: CrossAxisAlignment.start,
+///     children: [
+///       {{typePrefix}}TabBar(
+///         child: Row(mainAxisSize: MainAxisSize.min, children: [
+///           {{typePrefix}}Tab(tabId: 'account', label: 'Account'),
+///           {{typePrefix}}Tab(tabId: 'billing', label: 'Billing'),
+///         ]),
+///       ),
+///       {{typePrefix}}TabView(tabId: 'account', child: accountPanel),
+///       {{typePrefix}}TabView(tabId: 'billing', child: billingPanel),
+///     ],
+///   ),
+/// )
+/// ```
+@MixWidget(target: RemixTabBar.new)
+TabBarStyler {{valuePrefix}}TabBarStyle({
+  {{typePrefix}}TabsVariant variant = .filled,
+  TabBarStyler style = const TabBarStyler.create(),
+}) {
+  final list = TabBarStyler()
+      .direction(.horizontal)
+      .mainAxisSize(.min)
+      .crossAxisAlignment(.center)
+      .height({{typePrefix}}Tokens.controlMd)
+      .padding(.all(_listInset));
+
+  return switch (variant) {
+    .filled =>
+      list
+          .color({{typePrefix}}Tokens.muted())
+          .borderRadius(.all({{typePrefix}}Tokens.radiusLg())),
+    .line => list,
+  }.merge(style);
+}
+
+/// The application's Tab recipe.
+///
+/// `textSm` at medium weight, 60% `foreground` until hovered or current
+/// (`mutedForeground` in the dark theme). In the filled list the current tab is
+/// lifted onto the page color with a small shadow; in the dark theme onto a
+/// faint `input` well with an `input` outline, since the dark page is darker
+/// than the list. In the line list it is underlined in `foreground` instead.
+@MixWidget(target: RemixTab.new)
+TabStyler {{valuePrefix}}TabStyle({
+  {{typePrefix}}TabsVariant variant = .filled,
+  TabStyler style = const TabStyler.create(),
+}) {
+  return _content(
+        // 60% `foreground`, or `mutedForeground` in the dark theme: 4.5:1 on
+        // the `muted` list.
+        {{valuePrefix}}ByBrightness(
+          light: {{valuePrefix}}Tint({{typePrefix}}Tokens.foreground, 0.6),
+          dark: {{typePrefix}}Tokens.mutedForeground,
+        )(),
+      )
+      .direction(.horizontal)
+      .mainAxisSize(.min)
+      .mainAxisAlignment(.center)
+      .crossAxisAlignment(.center)
+      // The list's height less its inset, so a tab fills the list edge to edge.
+      .minHeight({{typePrefix}}Tokens.controlMd - 2 * _listInset)
+      .padding(
+        .symmetric(horizontal: {{typePrefix}}Tokens.s2, vertical: {{typePrefix}}Tokens.s1),
+      )
+      .spacing({{typePrefix}}Tokens.s1_5)
+      .label(.style({{typePrefix}}Tokens.textSm.mix()).fontWeight(FontWeight.w500))
+      .icon(.size({{typePrefix}}Tokens.icon))
+      .merge(switch (variant) {
+        // The outline is transparent at rest, so the dark theme's current
+        // outline paints a pixel the tab already owns.
+        .filled =>
+          TabStyler()
+              .borderRadius(.all({{typePrefix}}Tokens.radiusMd()))
+              .border(
+                .all(.color(_transparent).width({{typePrefix}}Tokens.strokeHairline)),
+              )
+              .onSelected(
+                _content({{typePrefix}}Tokens.foreground())
+                    .color(
+                      {{valuePrefix}}ByBrightness(
+                        light: {{typePrefix}}Tokens.background,
+                        dark: _darkCurrentFill,
+                      )(),
+                    )
+                    // None in the light theme, `input` in the dark one.
+                    .border(
+                      .all(
+                        .color({{valuePrefix}}Tint({{typePrefix}}Tokens.input, 0, dark: 1)()),
+                      ),
+                    )
+                    .shadows({{typePrefix}}Shadow.sm.box),
+              ),
+        // The underline's space is held at rest in a transparent edge, so
+        // choosing a tab does not reflow the strip. No radius: Flutter cannot
+        // round a box whose edges differ.
+        .line =>
+          TabStyler()
+              .border(
+                .bottom(
+                  .color(_transparent).width({{typePrefix}}Tokens.strokeIndicator),
+                ),
+              )
+              .onSelected(
+                _content(
+                  {{typePrefix}}Tokens.foreground(),
+                ).border(.bottom(.color({{typePrefix}}Tokens.foreground()))),
+              ),
+      })
+      .onHovered(_content({{typePrefix}}Tokens.foreground()))
+      .onFocusVisible(.containerEffects({{valuePrefix}}FocusRing()))
+      // Declared last so it wins; the ring is cleared because a disabled tab
+      // that still rings reads as reachable.
+      .onDisabled(
+        TabStyler()
+            .containerEffects(.outline(.style(.none)))
+            .wrap(.opacity({{typePrefix}}Tokens.disabledOpacity)),
+      )
+      .merge(style);
+}
+
+/// The panel a tab reveals. It owns the 8px gap between the strip and the
+/// content.
+@MixWidget(target: RemixTabView.new)
+TabViewStyler {{valuePrefix}}TabViewStyle({
+  TabViewStyler style = const TabViewStyler.create(),
+}) => TabViewStyler().padding(.top({{typePrefix}}Tokens.s2)).merge(style);
+
+/// The list's inset around its tabs.
+const _listInset = 3.0;
+
+const _transparent = Color(0x00000000);
+
+/// The dark current tab's `input` at 30%, blended over the `muted` list here
+/// rather than painted translucent: the tab's shadow is a decoration shadow,
+/// which Flutter paints under the whole box and would darken a translucent fill.
+final _darkCurrentFill = ContextToken<Color>(
+  (context) => Color.alphaBlend(
+    {{valuePrefix}}Tint({{typePrefix}}Tokens.input, 0.3).resolve(context),
+    {{typePrefix}}Tokens.muted.resolve(context),
+  ),
+);
+
+/// One content color for the label and the icons.
+TabStyler _content(Color foreground) =>
+    TabStyler().label(.color(foreground)).icon(.color(foreground));

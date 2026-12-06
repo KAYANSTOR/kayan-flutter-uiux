@@ -1,0 +1,338 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading <minimum-sdk-copy>/test/animate_list_test.dart
+00:00 +0: <minimum-sdk-copy>/test/extensions_test.dart: NumDurationExtensions
+00:00 +1: <minimum-sdk-copy>/test/extensions_test.dart: OffsetCopyWithExtensions
+00:00 +2: <minimum-sdk-copy>/test/animate_presence_test.dart: initially absent never mounts child and disposes without work
+00:03 +3: <minimum-sdk-copy>/test/animate_list_test.dart: AnimateList: core
+00:03 +4: <minimum-sdk-copy>/test/animate_list_test.dart: AnimateList: core
+00:03 +5: <minimum-sdk-copy>/test/animate_list_test.dart: AnimateList: core
+00:03 +6: <minimum-sdk-copy>/test/animate_presence_test.dart: exit wait holds progress; reentry cancels removal
+00:03 +7: <minimum-sdk-copy>/test/animate_presence_test.dart: interrupted directions continue without jumps and use proportional time
+00:03 +8: <minimum-sdk-copy>/test/animate_presence_test.dart: retains last visible child and state despite hidden replacement
+00:04 +9: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:04 +10: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:04 +11: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:04 +12: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +13: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +14: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +15: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +16: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +17: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: effect rebuilds do not accumulate controller status listeners
+00:05 +18: <minimum-sdk-copy>/test/animate_presence_test.dart: duration defaults to 300ms independently from effect defaults
+00:05 +19: <minimum-sdk-copy>/test/effect_animation_lifecycle_test.dart: zero-duration effects have finite animation values
+00:05 +20: <minimum-sdk-copy>/test/animate_presence_test.dart: negative timing is rejected before mounting a child
+00:05 +21: <minimum-sdk-copy>/test/reverse_curve_test.dart: reverse curve matches SDK across turns, endpoints and rebuilds
+00:05 +22: <minimum-sdk-copy>/test/reverse_curve_test.dart: reverse curve matches SDK across turns, endpoints and rebuilds
+00:07 +23: <minimum-sdk-copy>/test/effect_builder_dependencies_test.dart: toggle builder updates inherited dependencies without toggling
+00:07 +24: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +25: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +26: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +27: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +28: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +29: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +30: <minimum-sdk-copy>/test/init_playback_test.dart: typed void onInit can return false to veto automatic playback
+00:07 +31: <minimum-sdk-copy>/test/init_playback_test.dart: true overrides autoPlay false and respects the initial delay
+00:07 +32: <minimum-sdk-copy>/test/init_playback_test.dart: void tear-off, incidental values and async results retain autoPlay
+00:08 +33: <minimum-sdk-copy>/test/init_playback_test.dart: explicit autoPlay updates replace the initial decision without another onInit
+00:08 +34: <minimum-sdk-copy>/test/init_playback_test.dart: decision survives rebuild, changed duration and hot reload on the same controller
+00:08 +35: <minimum-sdk-copy>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:08 +36: <minimum-sdk-copy>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:08 +37: <minimum-sdk-copy>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:08 +37: <minimum-sdk-copy>/test/init_playback_test.dart: controller replacement resets decisions and external controllers skip onInit
+[flutter_animate_plus] Animate.onInit is not called when used with Animate.controller
+00:08 +38: <minimum-sdk-copy>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:08 +39: <minimum-sdk-copy>/test/value_notifier_transform_test.dart: transformer maps initial and updated notifier values
+00:08 +40: <minimum-sdk-copy>/test/implicit_animate_test.dart: targets use independent clocks and interrupt without jumps
+00:09 +41: <minimum-sdk-copy>/test/implicit_animate_test.dart: targets use independent clocks and interrupt without jumps
+00:09 +42: <minimum-sdk-copy>/test/implicit_animate_test.dart: targets use independent clocks and interrupt without jumps
+00:09 +43: <minimum-sdk-copy>/test/implicit_animate_test.dart: targets use independent clocks and interrupt without jumps
+00:09 +44: <minimum-sdk-copy>/test/implicit_animate_test.dart: targets use independent clocks and interrupt without jumps
+00:09 +45: <minimum-sdk-copy>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:09 +46: <minimum-sdk-copy>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:09 +47: <minimum-sdk-copy>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:10 +48: <minimum-sdk-copy>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:10 +49: <minimum-sdk-copy>/test/scroll_unbounded_test.dart: unbounded scroll preserves progress without a finite end
+00:10 +50: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +51: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +52: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +53: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +54: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +55: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +56: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +57: <minimum-sdk-copy>/test/repeat_adapter_test.dart: time-zero callbacks mount before playback and pauses have no ticker
+00:10 +58: <minimum-sdk-copy>/test/initial_frame_test.dart: pre-rendered zero duration keeps deferred callbacks and control
+00:10 +59: <minimum-sdk-copy>/test/initial_frame_test.dart: pre-rendered zero duration keeps deferred callbacks and control
+00:10 +60: <minimum-sdk-copy>/test/initial_frame_test.dart: pre-rendered zero duration keeps deferred callbacks and control
+00:10 +61: <minimum-sdk-copy>/test/initial_frame_test.dart: pre-rendered zero duration keeps deferred callbacks and control
+00:11 +62: <minimum-sdk-copy>/test/initial_frame_test.dart: pre-rendered zero duration keeps deferred callbacks and control
+00:11 +63: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +64: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +65: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +66: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +67: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +68: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +69: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +70: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +71: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +72: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +73: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +74: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +75: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +76: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +77: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +78: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +79: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +80: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +81: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +82: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +83: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +84: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +85: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +86: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +87: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +88: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +89: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +90: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +91: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:11 +92: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.horizontal and remain stable while scrolling
+00:12 +93: <minimum-sdk-copy>/test/scroll_anchor_test.dart: anchors use viewport geometry on Axis.vertical and remain stable while scrolling
+00:12 +94: <minimum-sdk-copy>/test/scroll_anchor_test.dart: outside a viewport returns null; invalid inputs fail clearly
+00:12 +95: <minimum-sdk-copy>/test/zero_delay_test.dart: zero delay callbacks run after the first build
+00:13 +96: <minimum-sdk-copy>/test/zero_delay_test.dart: zero delay callbacks run after the first build
+00:13 +97: <minimum-sdk-copy>/test/spring_adapter_test.dart: default mount is settled with no ticker or completion
+00:13 +98: <minimum-sdk-copy>/test/spring_adapter_test.dart: default mount is settled with no ticker or completion
+00:13 +99: <minimum-sdk-copy>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:13 +100: <minimum-sdk-copy>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:14 +101: <minimum-sdk-copy>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:14 +102: <minimum-sdk-copy>/test/playback_issues_test.dart: #150 paused declarative loop does not emit invalid warnings
+00:14 +103: <minimum-sdk-copy>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:14 +104: <minimum-sdk-copy>/test/size_effect_test.dart: pixel width changes layout and preserves natural height
+00:14 +104: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:14 +105: <minimum-sdk-copy>/test/spring_adapter_test.dart: overshoot remains safe for fade and velocity is zero on clipped plateau
+00:14 +106: <minimum-sdk-copy>/test/spring_adapter_test.dart: overshoot remains safe for fade and velocity is zero on clipped plateau
+00:14 +107: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+00:14 +108: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:14 +109: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after complete close (reset: false)
+00:14 +110: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:14 +110: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:14 +111: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +111: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:15 +112: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +112: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: false)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:15 +113: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +113: <minimum-sdk-copy>/test/playback_issues_test.dart: #144 seven targets after partial close (reset: true)
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+00:15 +114: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +115: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +116: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +117: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +118: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +119: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +120: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +121: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +122: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +123: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +124: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +125: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:15 +126: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:16 +127: <minimum-sdk-copy>/test/adapters_test.dart: scroll begin zero uses start and clamps overscroll
+00:16 +128: <minimum-sdk-copy>/test/spring_adapter_test.dart: reentrant target replacement keeps the newest run
+00:16 +129: <minimum-sdk-copy>/test/adapters_test.dart: equal scroll bounds produce a finite step
+00:16 +130: <minimum-sdk-copy>/test/adapters_test.dart: equal scroll bounds produce a finite step
+00:16 +131: <minimum-sdk-copy>/test/adapters_test.dart: equal scroll bounds produce a finite step
+00:16 +132: <minimum-sdk-copy>/test/adapters_test.dart: animated adapters follow frame time and can reattach
+00:16 +133: <minimum-sdk-copy>/test/adapters_test.dart: animated zero-duration adapter reaches target immediately
+00:17 +134: <minimum-sdk-copy>/test/preset_effects_test.dart: every new preset is available in declarative and extension syntax
+00:17 +135: <minimum-sdk-copy>/test/preset_effects_test.dart: existing extension variations match declarative base-effect values
+00:17 +136: <minimum-sdk-copy>/test/preset_effects_test.dart: directional slide endpoints match their documented origins and exits
+00:17 +137: <minimum-sdk-copy>/test/preset_effects_test.dart: all named presets render their endpoints and midpoint
+00:18 +138: <minimum-sdk-copy>/test/animate_defaults_test.dart: nested defaults resolve explicit, previous and local precedence
+00:18 +139: <minimum-sdk-copy>/test/animate_defaults_test.dart: nested defaults resolve explicit, previous and local precedence
+00:19 +140: <minimum-sdk-copy>/test/animate_defaults_test.dart: nested defaults resolve explicit, previous and local precedence
+00:19 +140: <minimum-sdk-copy>/test/core_test.dart: warn
+[flutter_animate_plus] testing warn()
+00:19 +141: <minimum-sdk-copy>/test/animate_defaults_test.dart: nested defaults resolve explicit, previous and local precedence
+00:19 +142: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +143: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +144: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +145: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +146: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +147: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +148: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +149: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +150: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +151: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +152: <minimum-sdk-copy>/test/sliver_effects_test.dart: list keeps geometry and next section fixed
+00:19 +153: <minimum-sdk-copy>/test/effects/toggle_test.dart: ToggleEffect: core
+00:19 +154: <minimum-sdk-copy>/test/effects/toggle_test.dart: ToggleEffect: core
+00:19 +155: <minimum-sdk-copy>/test/effects/toggle_test.dart: ToggleEffect: core
+00:19 +156: <minimum-sdk-copy>/test/effects/toggle_test.dart: ToggleEffect: core
+00:19 +157: <minimum-sdk-copy>/test/effects/toggle_test.dart: ToggleEffect: core
+00:20 +158: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.ltr transformHitTests=false
+00:20 +159: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=false TextDirection.ltr transformHitTests=true
+00:20 +160: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=false
+00:20 +161: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.rtl transformHitTests=true
+00:20 +162: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=false
+00:20 +163: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.horizontal reverse=true TextDirection.ltr transformHitTests=true
+00:20 +164: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=false
+00:20 +165: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.rtl transformHitTests=true
+00:20 +166: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.ltr transformHitTests=false
+00:20 +167: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=false TextDirection.ltr transformHitTests=true
+00:20 +168: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.rtl transformHitTests=false
+00:20 +169: <minimum-sdk-copy>/test/sliver_effects_test.dart: physical move and local pointer coordinates: Axis.vertical reverse=true TextDirection.rtl transformHitTests=true
+00:21 +170: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:21 +171: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +172: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +173: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +174: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +175: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +176: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +177: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +178: <minimum-sdk-copy>/test/effects/then_test.dart: ThenEffect: core
+00:22 +179: <minimum-sdk-copy>/test/effects/elevation_test.dart: ElevationEffect: core
+00:23 +180: <minimum-sdk-copy>/test/effects/elevation_test.dart: ElevationEffect: core
+00:23 +181: <minimum-sdk-copy>/test/effects/box_shadow_test.dart: BoxShadowEffect: core
+00:24 +182: <minimum-sdk-copy>/test/effects/custom_test.dart: CustomEffect: core
+00:24 +183: <minimum-sdk-copy>/test/effects/shake_test.dart: ShakeEffect: shake
+00:24 +184: <minimum-sdk-copy>/test/effects/slide_test.dart: SlideEffect: slide
+00:24 +185: <minimum-sdk-copy>/test/effects/slide_test.dart: SlideEffect: slide
+00:24 +186: <minimum-sdk-copy>/test/effects/slide_test.dart: SlideEffect: slide
+00:24 +187: <minimum-sdk-copy>/test/effects/slide_test.dart: SlideEffect: slideX
+00:24 +188: <minimum-sdk-copy>/test/effects/slide_test.dart: SlideEffect: slideY
+00:25 +189: <minimum-sdk-copy>/test/effects/flip_test.dart: FlipEffect: flip
+00:26 +190: <minimum-sdk-copy>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+00:26 +191: <minimum-sdk-copy>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+00:26 +192: <minimum-sdk-copy>/test/effects/scale_test.dart: ScaleEffect: filtering remains opt-in across presets
+00:26 +193: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blur
+00:26 +194: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blur
+00:26 +195: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blur
+00:26 +196: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blur
+00:26 +197: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blur
+00:26 +198: <minimum-sdk-copy>/test/effects/saturate_test.dart: SaturateEffect: saturate
+00:26 +199: <minimum-sdk-copy>/test/effects/saturate_test.dart: SaturateEffect: saturate
+00:27 +200: <minimum-sdk-copy>/test/effects/callback_test.dart: CallbackEffect: callback twice while fading
+00:27 +201: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blurX
+00:27 +202: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blurX
+00:27 +203: <minimum-sdk-copy>/test/effects/blur_test.dart: BlurEffect: blurY
+00:27 +204: <minimum-sdk-copy>/test/effects/crossfade_test.dart: CrossfadeEffect: core
+00:29 +205: <minimum-sdk-copy>/test/effects/folow_path_test.dart: BlurEffect: blur
+00:31 +206: <minimum-sdk-copy>/test/effects/folow_path_test.dart: BlurEffect: blur
+00:31 +207: <minimum-sdk-copy>/test/effects/align_test.dart: AlignEffect: align
+00:31 +208: <minimum-sdk-copy>/test/effects/swap_test.dart: SwapEffect: core
+00:31 +209: <minimum-sdk-copy>/test/effects/swap_test.dart: SwapEffect: fade out/in using swap
+00:31 +210: <minimum-sdk-copy>/test/effects/move_test.dart: MoveEffect: move
+00:32 +211: <minimum-sdk-copy>/test/effects/effect_test.dart: Effect: inherit duration
+00:32 +212: <minimum-sdk-copy>/test/effects/effect_test.dart: Effect: inherit duration
+00:32 +213: <minimum-sdk-copy>/test/effects/effect_test.dart: Effect: inherit duration
+00:32 +214: <minimum-sdk-copy>/test/effects/rotate_test.dart: RotateEffect: core
+00:32 +215: <minimum-sdk-copy>/test/effects/fade_test.dart: FadeEffect: core
+00:32 +216: <minimum-sdk-copy>/test/effects/visibility_test.dart: VisibilityEffect: maintain = true
+00:32 +217: <minimum-sdk-copy>/test/effects/visibility_test.dart: VisibilityEffect: maintain = false
+00:32 +218: <minimum-sdk-copy>/test/effects/visibility_test.dart: VisibilityEffect: hide
+00:32 +219: <minimum-sdk-copy>/test/effects/visibility_test.dart: VisibilityEffect: show
+00:35 +220: <minimum-sdk-copy>/test/effects/tint_test.dart: TintEffect: tint
+00:35 +221: <minimum-sdk-copy>/test/effects/tint_test.dart: TintEffect: tint
+00:35 +222: <minimum-sdk-copy>/test/effects/tint_test.dart: TintEffect: tint
+00:35 +223: <minimum-sdk-copy>/test/effects/tint_test.dart: TintEffect: tint
+00:35 +224: <minimum-sdk-copy>/test/animation_adapter_test.dart: source progress, replacement, detach and ownership
+00:35 +225: <minimum-sdk-copy>/test/animation_adapter_test.dart: source progress, replacement, detach and ownership
+00:35 +226: <minimum-sdk-copy>/test/lifecycle_test.dart: disposing cancels delayed playback
+00:35 +227: <minimum-sdk-copy>/test/lifecycle_test.dart: disposing cancels delayed playback
+00:35 +228: <minimum-sdk-copy>/test/animation_adapter_test.dart: clamps source overshoot and rejects non-finite progress
+00:35 +229: <minimum-sdk-copy>/test/lifecycle_test.dart: unmounting leaves external controller usable without callbacks
+00:35 +230: <minimum-sdk-copy>/test/lifecycle_test.dart: replacing external controller removes previous status listener
+00:35 +231: <minimum-sdk-copy>/test/lifecycle_test.dart: controllers can switch internal to external to internal
+00:35 +232: <minimum-sdk-copy>/test/lifecycle_test.dart: an updated target cancels pending delayed playback
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:35 +233: <minimum-sdk-copy>/test/lifecycle_test.dart: zero-duration callbacks run init then play then complete
+00:35 +234: <minimum-sdk-copy>/test/lifecycle_test.dart: onPlay can still stop playback before it advances
+00:35 +235: <minimum-sdk-copy>/test/lifecycle_test.dart: onPlay can replace playback with a repeating animation
+00:35 +236: <minimum-sdk-copy>/test/lifecycle_test.dart: initial target ignores global delay
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.target
+00:35 +237: <minimum-sdk-copy>/test/lifecycle_test.dart: initial value ignores global delay when autoplaying
+[flutter_animate_plus] Animate.delay has no effect when used with Animate.value
+00:35 +238: <minimum-sdk-copy>/test/lifecycle_test.dart: autoplay updates start and stop an existing animation
+00:35 +239: All tests passed!

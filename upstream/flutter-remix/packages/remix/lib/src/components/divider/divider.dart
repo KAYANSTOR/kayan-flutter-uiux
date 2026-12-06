@@ -1,0 +1,13 @@
+library remix_divider;
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:mix/mix.dart';
+import 'package:mix_annotations/mix_annotations.dart';
+
+import '../../utilities/remix_style.dart';
+
+part 'divider_spec.dart';
+part 'divider_style.dart';
+part 'divider_widget.dart';
+part 'divider.g.dart';

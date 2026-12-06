@@ -1,0 +1,411 @@
+name: remix_workspace
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dev_dependencies:
+  melos: ^8.5.0
+  flutter_lints: ^6.0.0
+  # Read by tool/check_registry_icons.dart; keep within registry/icons.yaml.
+  lucide_flutter: ^1.47.0
+  analyzer: ^10.2.0
+  build_runner: ^2.10.1
+  pub_semver: ^2.2.0
+  test: ^1.31.0
+  yaml: ^3.1.3
+
+workspace:
+  - apps/dashboard
+  - apps/dashboard_heroui
+  - apps/demo
+  - apps/naked_ui_example
+  - apps/playground
+  - apps/widgetbook_vanilla
+  - packages/naked_ui
+  - packages/remix
+  - packages/remix_cli
+  - packages/remix_ui_fonts
+  - packages/remix_ui_icons
+  - registry_source
+
+melos:
+  packages:
+    - apps/*
+    - packages/*
+    - registry_source
+
+  # No `command.bootstrap.environment` here on purpose. It rewrites one
+  # `environment:` into every package it manages, and this workspace has two
+  # legitimate floors: published libraries and application-owned Fortal source
+  # run on Mix's Flutter 3.41, while the dev toolchain (analyzer, via
+  # build_runner) needs meta 1.18 and therefore Flutter 3.44. Melos offers no
+  # per-package exemption, so a single managed value could only be wrong for
+  # one group.
+  # tool/check_toolchain.dart owns both floors and enforces them instead.
+
+  command:
+    version:
+      # The aggregate workspace changelog is not published and duplicates the
+      # per-package ones, so a `melos version` run should not create it.
+      workspaceChangelog: false
+
+    bootstrap:
+      # Every dependency that more than one workspace pubspec declares takes
+      # its constraint from here, so one edit plus `dart run melos bootstrap`
+      # moves it everywhere; that keeps the Fortal authoring source analyzed
+      # against the same Mix as Remix. Unlike `environment` above, this is safe
+      # to manage centrally: melos skips any package that does not already
+      # declare the dependency (see `_updateDependencies` in melos), so the
+      # apps keep resolving Mix transitively and never gain a direct dependency.
+      # A dependency that only one pubspec declares stays local to it.
+      #
+      # Bootstrap never rewrites the root pubspec, which is not a melos
+      # package. tool/check_dependency_constraints.dart holds the root and
+      # every member to these values, and fails on a shared dependency missing
+      # from this list.
+      #
+      # Workspace packages are listed too. Workspace resolution always uses the
+      # local source, but these hosted constraints keep each manifest
+      # deployable outside the workspace. Release versioning runs with
+      # `--no-dependent-constraints`, so a floor moves only when edited here.
+      #
+      # Keep these at the versions actually exercised by CI. Declaring an older
+      # floor than we test would claim support for a Mix we never build against.
+      # tool/check_consumer_mix.dart verifies the hosted Remix consumer
+      # contract; Fortal registry generation copies its floors from the default
+      # registry rather than publishing this internal manifest.
+      dependencies:
+        # Remix uses 2.5.0's reversible animation configs for child transitions.
+        mix: ^2.5.0
+        mix_annotations: ^2.2.0-beta.1
+        mix_chart: ^0.0.1
+        crypto: ^3.0.7
+        pub_semver: ^2.2.0
+        yaml: ^3.1.3
+        naked_ui: ^2.0.0-rc.4
+        remix: ^1.0.0-beta.15
+        remix_ui_icons: ^1.0.0-beta.1
+        remix_ui_fonts: ^0.1.0
+        lucide_flutter: ^1.47.0
+        widgetbook: ^3.25.0
+        widgetbook_annotation: ^3.11.0
+      dev_dependencies:
+        analyzer: ^10.2.0
+        widgetbook_generator: ^3.24.0
+        build_runner: ^2.10.1
+        meta: ^1.18.0
+        mix_generator: ^2.3.0
+        remix_cli: ^1.0.0-beta.1
+        test: ^1.31.0
+
+  scripts:
+    # Prepare release is the supported way to bump Remix. registry_source is
+    # the internal authoring and specification package whose source derives the
+    # remote presets, so release automation must not version it.
+    generate:
+      description: Regenerate Remix sources
+      # registry_source's generator resolves package:remix, so it must not build
+      # while remix is rewriting its own lib/.
+      exec:
+        command: dart run build_runner build
+        concurrency: 1
+        orderDependents: true
+      packageFilters:
+        scope: [remix, registry_source]
+
+    generate:check:
+      description: Regenerate Remix sources and fail only on generated drift
+      exec:
+        command: dart run $MELOS_ROOT_PATH/tool/check_generated.dart
+        concurrency: 1
+        orderDependents: true
+      # Installed-source applications regenerate their own adapters. This also
+      # checks dashboard's explicit chat closure, not the full Fortal catalog.
+      packageFilters:
+        scope:
+          [
+            remix,
+            registry_source,
+            playground,
+            dashboard,
+            dashboard_heroui,
+            demo,
+            widgetbook_vanilla,
+          ]
+
+    test:flutter:
+      exec: flutter test --reporter=failures-only
+      description: Run flutter test
+      packageFilters:
+        dirExists: test
+        flutter: true
+
+    test:calendar-civil:
+      description: Verify skipped civil dates in Pacific/Apia
+      env:
+        TZ: Pacific/Apia
+      exec: flutter test --no-pub test/src/naked_calendar_civil_dates_test.dart test/utilities/civil_date_range_test.dart test/src/naked_range_calendar_test.dart --reporter=failures-only
+      packageFilters:
+        scope: [naked_ui]
+
+    test:cli:
+      description: Run the pure-Dart remix_cli test suite
+      exec:
+        command: dart test
+        concurrency: 1
+      packageFilters:
+        scope: remix_cli
+
+    version:align:check:
+      steps:
+        - dart test test/tool/check_version_alignment_test.dart
+        - dart run tool/check_version_alignment.dart
+      description: Verify the registry's remix, remix_ui_fonts, and every icon library's remix_ui_icons floors match the packages
+
+    mix:consumer:check:
+      run: dart run tool/check_consumer_mix.dart
+      description: Verify consumer tests resolve the declared hosted Mix release
+
+    toolchain:check:
+      run: dart run tool/check_toolchain.dart
+      description: Verify every package declares the melos-managed toolchain floor
+
+    material:check:
+      steps:
+        - dart test test/tool/check_material_independence_test.dart
+        - dart run tool/check_material_independence.dart
+      description: Verify published Flutter libraries and preset sources contain no direct Material usage
+
+    open-code:check:
+      steps:
+        - dart test test/tool/check_open_code_test.dart
+        - dart test test/tool/open_code_lifecycle_test.dart
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item search_field
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --source checkout
+        - dart run tool/check_open_code.dart --preset fortal --source checkout
+        - dart run tool/check_open_code.dart --preset heroui --source checkout
+      description: Install every item from all presets against the Remix checkout
+
+    open-code:release:check:
+      steps:
+        - dart run tool/check_open_code.dart --source hosted --install batch --independent none
+        - dart run tool/check_open_code.dart --preset fortal --source hosted --install batch --independent none
+        - dart run tool/check_open_code.dart --preset heroui --source hosted --install batch --independent none
+      description: Fast hosted check of all presets (three registry inits total)
+
+    open-code:release:check:vanilla:
+      run: dart run tool/check_open_code.dart --source hosted
+      description: Verify Vanilla against published runtimes
+
+    open-code:release:check:fortal:
+      run: dart run tool/check_open_code.dart --preset fortal --source hosted
+      description: Verify Fortal against published runtimes
+
+    open-code:release:check:heroui:
+      run: dart run tool/check_open_code.dart --preset heroui --source hosted
+      description: Verify HeroUI against published runtimes
+
+    open-code:registry:build:
+      run: dart run tool/build_registry.dart
+      description: Derive every remote preset from analyzer-checked package source
+
+    open-code:registry:check:
+      steps:
+        - dart test test/tool/build_registry_test.dart
+        - dart run tool/build_registry.dart --check
+        - dart run tool/check_registry_icons.dart
+      description: Test preset derivation and fail on committed registry drift
+
+    open-code:apps:check:
+      run: dart run tool/check_consumer_apps.dart
+      description: Verify the workspace consumers' installed source still mirrors the registry
+
+    vanilla:scale:check:
+      steps:
+        - dart test test/tool/check_vanilla_scale_test.dart
+        - dart run tool/check_vanilla_scale.dart
+      description: Fail on numeric literals off Vanilla's spacing and type scale
+
+    icons:generate:
+      run: uv run --frozen --project packages/remix_ui_icons/tool/icons python packages/remix_ui_icons/tool/icons/generate.py
+      description: Regenerate the RemixIcons font, Dart API, and migration guide from the Vector UI masters
+
+    icons:check:
+      steps:
+        - uv run --frozen --project packages/remix_ui_icons/tool/icons python -m unittest discover -s packages/remix_ui_icons/tool/icons -p 'test_*.py'
+        - uv run --frozen --project packages/remix_ui_icons/tool/icons python packages/remix_ui_icons/tool/icons/check.py
+      description: Verify the icon manifest, codepoint lock, generated artifacts, glyph rasters, and API gate
+
+    constraints:check:
+      run: dart run tool/check_dependency_constraints.dart
+      description: Verify shared dependency constraints match the melos bootstrap config
+
+    analyze:
+      run: dart analyze
+      description: Analyze every workspace package
+
+    format:check:
+      # The analyzer does not check formatting, so nothing else here would.
+      # Generated sources are covered too, which is why this runs after
+      # `generate:check` rather than before it.
+      run: dart format --output=none --set-exit-if-changed .
+      description: Verify every Dart source matches the formatter
+
+    # `ci` runs the scripts below in sequence. CI runs those scripts as
+    # parallel jobs. The `icons`, `icons-tree-shake`, and `cli-windows` jobs are CI-only.
+    #
+    # tool/check_ci_coverage.dart fails when a `ci` step and the workflow's
+    # `melos run` list drift, and runs inside `ci:checks`.
+    #
+    # Group by cost, not by theme. The open-code presets are separate steps
+    # purely because each takes 15 to 25 minutes and they are independent.
+    ci:
+      steps:
+        - ci:checks
+        - ci:codegen
+        - ci:cli
+        - ci:flutter
+        - ci:open-code:vanilla
+        - ci:open-code:fortal
+        - ci:open-code:heroui
+        - ci:open-code:icons
+      description: >-
+        Verify generated sources, docs, the Fortal specification, HeroUI parity,
+        tests, and the open-code consumer boundary
+
+    ci:checks:
+      steps:
+        - ci:coverage:check
+        - toolchain:check
+        - constraints:check
+        - analyze
+        - release:test
+        - version:align:check
+        - mix:consumer:check
+        - material:check
+        - docs:check
+        - fortal:check
+        - heroui:parity:check
+        - open-code:registry:check
+        - vanilla:scale:check
+      description: >-
+        Every cheap contract checker; seconds in total, so they share one job
+
+    release:test:
+      run: dart test test/tool/release_packages_test.dart
+      description: Verify release tag validation, changelogs, and GitHub Releases
+
+    ci:codegen:
+      steps:
+        - generate:check
+        - format:check
+      description: >-
+        Regenerate Remix sources, then fail on generated or formatting drift
+
+    ci:cli:
+      steps:
+        - test:cli
+        - dart test test/tool/registry_consumer_cli_test.dart
+        - open-code:apps:check
+      description: The pure-Dart CLI suite and the workspace consumer mirrors
+
+    ci:flutter:
+      steps:
+        - test:flutter
+        - test:calendar-civil
+      description: Every Flutter package test suite and skipped civil-date regressions
+
+    # Fresh consumers use checkout Remix (and remix_ui_fonts for Vanilla) with
+    # hosted supporting packages.
+    # The release check separately requires the published Remix version.
+    ci:open-code:vanilla:
+      steps:
+        - dart run tool/check_open_code.dart --source checkout --item ownership
+        - dart test test/tool/check_open_code_test.dart
+        - dart test test/tool/open_code_lifecycle_test.dart
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --source checkout
+      description: Install every Vanilla-preset item against the Remix checkout
+
+    ci:open-code:fortal:
+      steps:
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --preset fortal --source checkout
+      description: Install every Fortal-preset item against the Remix checkout
+
+    ci:open-code:heroui:
+      steps:
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item search_field
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item dashboard_shell
+        - dart run tool/check_open_code.dart --preset heroui --source checkout --item dashboard_demo
+        - dart run tool/check_open_code.dart --preset heroui --source checkout
+      description: Install every HeroUI item against the Remix checkout
+
+    ci:open-code:icons:
+      steps:
+        - dart run tool/check_open_code.dart --source checkout --item icons --icon-library rounded
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_demo --icon-library rounded
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_demo --icon-library rounded
+        - dart run tool/check_open_code.dart --source checkout --item icons --icon-library lucide
+        - dart run tool/check_open_code.dart --source checkout --item dashboard_demo --icon-library lucide
+        - dart run tool/check_open_code.dart --preset fortal --source checkout --item dashboard_demo --icon-library lucide
+      description: >-
+        Install icon aliases and both dashboards under Rounded and Lucide;
+        full preset runs cover the default Outline library
+
+    ci:coverage:check:
+      run: dart run tool/check_ci_coverage.dart
+      description: Fail when `melos run ci` and the CI workflow disagree
+
+    fortal:check:
+      steps:
+        - dart test test/tool/check_fortal_test.dart test/tool/fortal_palettes_test.dart
+        - dart run tool/check_fortal.dart
+        - dart run registry_source/tool/fortal_palettes/generate.dart --check
+      description: Verify Fortal's owned specification, API catalog, and palette generation
+
+    heroui:parity:check:
+      exec: dart run tool/heroui_parity/check.dart
+      description: Verify the pinned HeroUI reference, token inventory, and item mapping
+      packageFilters:
+        scope: registry_source
+
+    docs:catalog:
+      run: dart run tool/generate_fortal_catalog.dart
+      description: Regenerate the Fortal widget catalog from its owned specification
+
+    docs:cli:
+      run: dart run tool/generate_cli_reference.dart
+      description: Regenerate the CLI reference from remix_cli's argument parsers
+
+    skills:index:
+      run: dart run tool/generate_skills_index.dart
+      description: Regenerate skills/index.yaml, the file list remix skills install reads at a pin
+
+    docs:check:
+      # The Fortal catalog is rendered from the same specification
+      # `fortal:check` holds against the recipes, the CLI reference from
+      # remix_cli's parsers, and the skills manifest from the skill
+      # directories, so a stale page is drift, not a doc edit.
+      steps:
+        - dart test test/tool/install_pins_test.dart
+        - dart test test/tool/docs_registry_commands_test.dart
+        - dart run tool/validate_docs.dart
+        - dart run tool/generate_fortal_catalog.dart --check
+        - dart test test/tool/generate_cli_reference_test.dart
+        - dart run tool/generate_cli_reference.dart --check
+        - dart test test/tool/generate_skills_index_test.dart
+        - dart run tool/generate_skills_index.dart --check
+        - python3 tool/check_example_hosts.py
+        - python3 -m unittest discover -s tool -p 'test_example_hosts.py'
+        - python3 tool/check_tutorial_assets.py
+        - python3 -m unittest discover -s tool -p 'test_tutorial_assets.py'
+      description: Validate docs and install commands; reject retired APIs and catalog, CLI reference, or skills manifest drift

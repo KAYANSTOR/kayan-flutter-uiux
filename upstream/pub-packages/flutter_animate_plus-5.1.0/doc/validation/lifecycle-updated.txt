@@ -1,0 +1,16 @@
+00:00 +0: loading <checkout>/test/lifecycle_test.dart
+00:00 +0: disposing cancels delayed playback
+00:00 +1: unmounting leaves external controller usable without callbacks
+00:00 +2: replacing external controller removes previous status listener
+00:00 +3: controllers can switch internal to external to internal
+00:00 +4: an updated target cancels pending delayed playback
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.target[0m
+00:00 +5: zero-duration callbacks run init then play then complete
+00:00 +6: onPlay can still stop playback before it advances
+00:00 +7: onPlay can replace playback with a repeating animation
+00:00 +8: initial target ignores global delay
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.target[0m
+00:00 +9: initial value ignores global delay when autoplaying
+[48;5;229m[38;5;0m[flutter_animate_plus] Animate.delay has no effect when used with Animate.value[0m
+00:00 +10: autoplay updates start and stop an existing animation
+00:00 +11: All tests passed!

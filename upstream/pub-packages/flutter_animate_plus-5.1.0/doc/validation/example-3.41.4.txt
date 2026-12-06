@@ -1,0 +1,8 @@
+00:00 +0: loading <minimum-sdk-workspace>/example/test/example_test.dart
+00:00 +0: navigation adapts and replay recreates the selected demo
+00:19 +1: adapter value survives a parent rebuild
+00:20 +2: catalog supports narrow constraints
+00:21 +3: all demos fit 320.0 by 640.0
+00:26 +4: all demos fit 844.0 by 390.0
+00:29 +5: all demos fit 768.0 by 1024.0
+00:31 +6: All tests passed!

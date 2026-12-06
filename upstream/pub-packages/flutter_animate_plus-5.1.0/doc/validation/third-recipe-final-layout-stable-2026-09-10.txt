@@ -1,0 +1,14 @@
+00:00 +0: loading <checkout>/example/test/playback_recipes_test.dart
+00:00 +0: initially hidden presence disposes before being shown
+00:00 +1: entry waits 500ms; exit retains the child until its 300ms fade completes
+00:00 +2: interruption cancels pending entry and continues from current opacity
+00:00 +3: disposing cancels delayed entry and exit timers
+00:00 +4: spring retargets within effect bounds and disposes while active
+00:00 +5: spring recipe follows reduced motion and resumes on the next target
+00:00 +6: implicit selection retargets without jumping
+00:00 +7: onInit can decide to play without returning a boolean
+00:00 +8: single fade reverses to visible instead of composing opacity layers
+00:00 +9: zero shimmer padding preserves exact 86px layout
+00:00 +10: idle shimmer has no scheduled frames during pause and cancels on dispose
+00:00 +11: entry delay and retained exit are neither interactive nor semantic
+00:00 +12: All tests passed!

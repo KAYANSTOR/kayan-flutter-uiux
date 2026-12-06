@@ -1,0 +1,20 @@
+name: example
+description: "O'Mesh Examples App - Showcaseing usage example on flutter"
+publish_to: 'none'
+version: 0.0.0+1
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+  mesh:
+    path: ../
+  mix: ^1.4.4
+  syntax_highlight: ^0.5.0
+  url_launcher: ^6.3.0
+  widget_mask: ^1.0.0+0
+
+flutter:
+  uses-material-design: false
