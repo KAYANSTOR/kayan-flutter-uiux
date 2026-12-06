@@ -1,4 +1,5 @@
 library;
+export 'src/advanced.dart';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
@@ -79,4 +80,5 @@ class _ParticlePainter extends CustomPainter {
   bool shouldRepaint(covariant _ParticlePainter oldDelegate) =>
     progress != oldDelegate.progress || color != oldDelegate.color || count != oldDelegate.count;
 }
+
 

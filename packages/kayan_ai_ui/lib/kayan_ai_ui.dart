@@ -1,4 +1,5 @@
 library;
+export 'src/advanced.dart';
 import 'package:flutter/material.dart';
 import 'package:kayan_motion/kayan_motion.dart';
 import 'package:kayan_ui/kayan_ui.dart';
@@ -81,4 +82,5 @@ class _KayanFloatingAssistantState extends State<KayanFloatingAssistant> {
         child: KayanAgentOrb(state: widget.state, label: widget.label, onTap: widget.onTap)))]);
   });
 }
+
 

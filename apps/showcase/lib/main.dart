@@ -6,6 +6,8 @@ import 'package:kayan_effects/kayan_effects.dart';
 import 'package:kayan_ai_ui/kayan_ai_ui.dart';
 import 'package:kayan_icons/kayan_icons.dart';
 
+import 'template_gallery.dart';
+
 void main() => runApp(const ShowcaseApp());
 class ShowcaseApp extends StatefulWidget {
   const ShowcaseApp({super.key});
@@ -57,6 +59,7 @@ class _ShowcasePageState extends State<ShowcasePage> {
             padding: const EdgeInsets.all(24), child: Text(tr('محتوى النافذة','Sheet content'))))),
         const SizedBox(height: 12),
         KayanCard(child: KayanField(label: tr('اسم المستخدم','Username'))),
+        KayanSwipeConfirm(label: tr('اسحب للتأكيد','Swipe to confirm'), confirmLabel: tr('تأكيد','Confirm'), onConfirm: () => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('تم التأكيد','Confirmed'))))),
         KayanAnimatedIcon(selected: selected, label: tr('المفضلة','Favorite'),
           inactive: Icons.favorite_border, active: Icons.favorite,
           onPressed: () => setState(() => selected = !selected)),
@@ -67,6 +70,7 @@ class _ShowcasePageState extends State<ShowcasePage> {
         KayanReveal(visible: visible, child: KayanCard(child: Text(tr('عنصر متحرك','Animated content')))),
         KayanPress(label: tr('اضغط','Press'), onTap: () => setState(() => visible = !visible),
           child: KayanCard(child: Text(tr('تفاعل الضغط','Press interaction')))),
+        SizedBox(height: 100, child: KayanMesh(enabled: glass, a: s.primaryContainer, b: s.secondaryContainer, c: s.tertiaryContainer, child: Center(child: Text(tr('تدرج GPU','GPU gradient'))))),
         SwitchListTile(title: Text(tr('الزجاج','Glass')), value: glass,
           onChanged: (v) => setState(() => glass = v)),
         SizedBox(height: 140, child: KayanGradient(colors: [s.primaryContainer,s.tertiaryContainer],
@@ -86,13 +90,16 @@ class _ShowcasePageState extends State<ShowcasePage> {
           statusLabel: tr('جارٍ الكتابة','Writing')),
         SizedBox(height: 160, child: KayanFloatingAssistant(state: state,
           label: tr('المساعد','Assistant'), onTap: () => setState(() => state = KayanAgentState.thinking))),
+        KayanWaveform(samples: const [0,.3,.6,.9,.5,.2,0], label: tr('موجة تجريبية','Demo waveform')),
       ]),
+      KayanTemplateGallery(arabic: widget.arabic),
     ];
     return KayanAdaptiveNavigation(index: index, onSelected: (v) => setState(() => index = v),
       destinations: [
         NavigationDestination(icon: const Icon(KayanIcons.home), label: tr('المكونات','Components')),
         NavigationDestination(icon: const Icon(Icons.animation), label: tr('الحركة','Motion')),
         NavigationDestination(icon: const Icon(KayanIcons.assistant), label: tr('المساعد','Assistant')),
+        NavigationDestination(icon: const Icon(Icons.dashboard_customize_outlined), label: tr('القوالب','Templates')),
       ], child: SafeArea(child: Column(children: [
         Row(children: [const SizedBox(width: 16), const Expanded(child: Text('Kayan Showcase')),
           IconButton(tooltip: tr('اللغة','Language'), onPressed: widget.onLocale, icon: const Icon(Icons.language)),
@@ -102,4 +109,5 @@ class _ShowcasePageState extends State<ShowcasePage> {
       ])));
   }
 }
+
 

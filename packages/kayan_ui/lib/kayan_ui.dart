@@ -1,4 +1,5 @@
 library;
+export 'src/advanced.dart';
 import 'package:flutter/material.dart';
 
 abstract final class KayanSpace {
@@ -134,4 +135,5 @@ class KayanAdaptiveNavigation extends StatelessWidget {
       destinations: destinations, selectedIndex: index, onDestinationSelected: onSelected));
   });
 }
+
 
