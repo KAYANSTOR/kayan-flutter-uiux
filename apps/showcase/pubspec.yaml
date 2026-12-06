@@ -27,4 +27,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/kayan_success.json
+    - assets/rive_rating.riv
+    - assets/RIVE_LICENSE.txt
 
