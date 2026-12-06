@@ -20,4 +20,5 @@ jobs:
             scripts
       - run: python3 scripts/validate_skills.py
       - run: python3 scripts/select_skills.py 'rtl buttons'
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
 

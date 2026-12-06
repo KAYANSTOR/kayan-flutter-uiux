@@ -1,0 +1,36 @@
+name: License inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['packages/**', 'apps/**', 'scripts/audit_runtime_licenses.py', '.github/workflows/license-inventory.yml']
+  pull_request:
+    paths: ['packages/**', 'apps/**', 'scripts/audit_runtime_licenses.py', '.github/workflows/license-inventory.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            packages
+            apps
+            scripts
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+        working-directory: apps/showcase
+      - run: flutter pub deps --json > .dart_tool/runtime-deps.json
+        working-directory: apps/showcase
+      - run: python3 scripts/audit_runtime_licenses.py apps/showcase > license-inventory.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependency-license-inventory
+          path: license-inventory.json
+          if-no-files-found: error
