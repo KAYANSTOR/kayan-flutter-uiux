@@ -84,6 +84,7 @@ class _KayanFrameProbeState extends State<KayanFrameProbe> {
         child: Text(_running
           ? tr('إيقاف قياس الإطارات', 'Stop frame capture')
           : tr('قياس الإطارات — 15 ثانية', 'Capture frames — 15 seconds')),
+      ),
       if (_report != null) SelectableText(_report!, textDirection: TextDirection.ltr),
     ]);
   }
