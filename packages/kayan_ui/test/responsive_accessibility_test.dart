@@ -43,14 +43,17 @@ void main() {
   testWidgets('primary control satisfies touch target and label guidelines',
       (tester) async {
     final semantics = tester.ensureSemantics();
-    addTearDown(semantics.dispose);
-    await tester.pumpWidget(MaterialApp(
+    try {
+      await tester.pumpWidget(MaterialApp(
       theme: kayanTheme(brightness: Brightness.light),
       home: Scaffold(body: Center(
         child: KayanButton(label: 'حفظ', onPressed: () {}),
       )),
     ));
     await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
-    await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+      await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+    } finally {
+      semantics.dispose();
+    }
   });
 }
