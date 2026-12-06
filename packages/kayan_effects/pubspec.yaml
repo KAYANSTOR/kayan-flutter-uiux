@@ -3,11 +3,12 @@ description: Kayan reusable Flutter effects toolkit.
 version: 0.1.0
 publish_to: none
 environment:
-  sdk: '>=3.5.0 <4.0.0'
-  flutter: '>=3.27.0'
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.1'
 dependencies:
   flutter:
     sdk: flutter
+  liquid_glass_renderer: 1.0.0-dev.3
 dev_dependencies:
   flutter_test:
     sdk: flutter
